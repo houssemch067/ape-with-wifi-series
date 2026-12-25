@@ -3,7 +3,5 @@ __pycache__/
 voices/*.onnx
 output/.voice_cache/
 output/test_preview/
-output/shorts/*.mp4
-output/episodes/*.mp4
 output/releases/*.zip
 *_temp.wav
