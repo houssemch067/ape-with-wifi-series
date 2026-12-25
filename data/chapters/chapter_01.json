@@ -1,0 +1,880 @@
+{
+  "chapter_id": 1,
+  "chapter_title": "Everyday Scams You Legally Fall For",
+  "full_episode": {
+    "ep_id": "EP01",
+    "youtube_title": "9 Everyday Scams We All Pretend Are Normal (Animated)",
+    "thumbnail_headline": "LEGAL ROBBERY?!",
+    "thumbnail_sub": "9 SCAMS YOU PAY DAILY",
+    "thumbnail_pose": "panic",
+    "intro_beats": [
+      {
+        "speaker": "milo",
+        "pose": "coffee_stare",
+        "expression": "deadpan",
+        "sfx": "pop",
+        "visual": "title_card",
+        "visual_data": {
+          "headline": "LEGAL ROBBERY 101",
+          "sub": "9 scams dressed up in a Patagonia vest"
+        },
+        "line": "Welcome to Ape With WiFi, where today we examine how modern corporations figured out that mugging people in dark alleys is illegal, so they invented checkout screens instead."
+      },
+      {
+        "speaker": "chadwick",
+        "pose": "smug_glasses",
+        "expression": "smirk",
+        "sfx": "kaching",
+        "visual": "price_tag",
+        "visual_data": {
+          "old": "EXTORTION",
+          "new": "$4.99 FEE",
+          "caption": "NOW 100% TAX DEDUCTIBLE"
+        },
+        "line": "Whoa, Milo, 'mugging' is such an ugly word. We prefer 'frictionless value extraction via mandatory convenience enhancers.'"
+      },
+      {
+        "speaker": "grug",
+        "pose": "caveman_buttons",
+        "expression": "manic",
+        "sfx": "buzz",
+        "visual": "brain_meter",
+        "visual_data": {
+          "title": "WALLET DEFENSE",
+          "value": "3%",
+          "label": "GLOWING BUTTONS WINNING"
+        },
+        "line": "Grug evolved to spot saber-tooth tiger in tall grass, not spot tiny 'decline protection plan' checkbox in size-four gray font!"
+      },
+      {
+        "speaker": "chloe",
+        "pose": "skeptic_arms",
+        "expression": "deadpan",
+        "sfx": "ding",
+        "visual": "radar",
+        "visual_data": {
+          "title": "SCAM RADAR",
+          "blip": "9 DIRECT HITS"
+        },
+        "line": "Translation: you paid nine dollars for airport tap water twice last month. Roll the tape."
+      }
+    ],
+    "outro_beats": [
+      {
+        "speaker": "milo",
+        "pose": "pointer",
+        "expression": "exhausted",
+        "sfx": "thud",
+        "visual": "receipt",
+        "visual_data": {
+          "title": "MODERN LIFE BILL",
+          "items": [
+            ["Guilt Tips", "$42"],
+            ["PDF Air Fee", "$38"],
+            ["Magenta Ink", "$89"]
+          ],
+          "total": "$169"
+        },
+        "line": "So there you have it: nine completely legal shakedowns draining your checking account one polite little checkbox at a time."
+      },
+      {
+        "speaker": "grug",
+        "pose": "panic",
+        "expression": "wide_shock",
+        "sfx": "slap",
+        "visual": "equation",
+        "visual_data": {
+          "left": "PAYCHECK",
+          "op": "-",
+          "right": "FEES",
+          "result": "ICE SOUP"
+        },
+        "line": "Grug burying debit card under boulder! Returning to shiny seashell economy immediately!"
+      },
+      {
+        "speaker": "milo",
+        "pose": "shrug",
+        "expression": "smirk",
+        "sfx": "ding",
+        "visual": "vs_card",
+        "visual_data": {
+          "left": "HIDDEN FEES",
+          "right": "SUBSCRIBE FREE",
+          "winner": "right"
+        },
+        "line": "Before you move back into a cave, hit subscribe. It is genuinely the last button on the internet that won't spin around and demand a twenty-five percent gratuity."
+      }
+    ],
+    "description": "Why does a $40 concert ticket turn into $97 at checkout? Why won't your printer scan a black-and-white tax form without magenta ink? And why does every self-serve muffin counter feel like a psychological hostage situation?\n\nIn Chapter 01 of Ape With WiFi, Milo, Grug (his 300,000-year-old caveman brain), Chadwick, and Chloe break down 9 everyday legal scams we've all somehow accepted as normal—from Ticketmaster 'convenience' fees and $9 airport water cartels to gym cancellation dungeons and hotel resort fees overlooking an Arby's dumpster.\n\nSubscribe to @ApeWithWiFi for new animated episodes & daily Shorts!\nTagline: 300,000-year-old cave brain. 5G problems.\n\n#animation #comedy #behavioralpsychology #personalfinance #everydayscams #apewithwifi",
+    "tags": [
+      "ape with wifi",
+      "everyday scams",
+      "hidden fees comedy",
+      "animated commentary",
+      "tipping culture",
+      "ticketmaster fees",
+      "printer ink scam",
+      "behavioral economics",
+      "funny animation",
+      "sam onella style"
+    ]
+  },
+  "shorts": [
+    {
+      "id": "S001",
+      "chapter_id": 1,
+      "day": 1,
+      "slot": "09:00 EST",
+      "title": "Why The iPad Tip Screen Is A Psychological Hostage Crisis #shorts",
+      "hook_badge": "LEGAL ROBBERY #1",
+      "palette": "crimson_alert",
+      "description": "Your 300,000-year-old caveman brain was not built to hit 'No Tip' under direct eye contact. Watch the full episode on @ApeWithWiFi! #shorts #animation #comedy #tipping",
+      "pinned_comment": "Be honest: what's the dumbest thing an iPad ever asked you to tip 25% for?",
+      "tags": ["shorts", "animation", "comedy", "ipad tip", "tipping culture", "psychology"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "panic",
+          "expression": "wide_shock",
+          "sfx": "scratch",
+          "visual": "ipad_tip",
+          "visual_data": {
+            "title": "ADD A TIP?",
+            "opt1": "30%",
+            "opt2": "50%",
+            "opt3": "FIRSTBORN"
+          },
+          "line": "The second a barista spins that glowing white iPad around and says, 'It's just gonna ask you one quick question,' you aren't buying a cold muffin anymore—you're in a hostage negotiation."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "receipt",
+          "visual_data": {
+            "title": "SELF-SERVE CAFE",
+            "items": [
+              ["Muffin", "$4"],
+              ["Eye Contact", "$3"],
+              ["Shame Tax", "$2"]
+            ],
+            "total": "$9"
+          },
+          "line": "Look, I grabbed a pre-wrapped blueberry scone from twelve inches behind me! Naturally, the default tip buttons start at thirty percent or co-signing my Honda Civic."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "buzz",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "TRIBAL SHAME",
+            "value": "99%",
+            "label": "CUSTOM TIP HIDDEN"
+          },
+          "line": "Tiny 'No Tip' button microscopic! Cashier staring straight into soul! Grug panic-tap forty percent so village not exile Grug!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "rimshot",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "YOUR SPINE",
+            "right": "WHITE IPAD",
+            "winner": "right"
+          },
+          "line": "Congrats, you just tipped three bucks for zero table service because an iPad squinted at you."
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "exhausted",
+          "sfx": "whoosh",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "EVERY MORNING",
+            "points": [
+              ["8:01", "Swear Off Tips"],
+              ["8:04", "Fold Instantly"],
+              ["8:05", "Regret"]
+            ]
+          },
+          "line": "And your spine evaporates all over again tomorrow morning right at..."
+        }
+      ]
+    },
+    {
+      "id": "S002",
+      "chapter_id": 1,
+      "day": 1,
+      "slot": "14:00 EST",
+      "title": "Ticketmaster Charging You A Fee To Email Yourself A PDF #shorts",
+      "hook_badge": "LEGAL ROBBERY #2",
+      "palette": "emerald_money",
+      "description": "Nothing humbles the human spirit like paying an $18 'digital convenience fee' so a server doesn't pull a hamstring. #shorts #comedy #animation #concerts",
+      "pinned_comment": "What's the worst ticket fee jump you've ever seen on the final checkout screen?",
+      "tags": ["shorts", "animation", "ticketmaster", "hidden fees", "comedy", "money"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "mind_blown",
+          "expression": "angry",
+          "sfx": "slap",
+          "visual": "receipt",
+          "visual_data": {
+            "title": "CHECKOUT MATH",
+            "items": [
+              ["Concert Seat", "$40"],
+              ["PDF Sweat Fee", "$29"],
+              ["Fee For Fee", "$18"]
+            ],
+            "total": "$87"
+          },
+          "line": "A forty-dollar concert ticket mutating into eighty-seven dollars at checkout because a website charged you a 'convenience fee' to email a barcode to your own phone."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "pie_chart",
+          "visual_data": {
+            "title": "TICKET BREAKDOWN",
+            "slices": [
+              ["ACTUAL BAND", 35],
+              ["MADE-UP FEES", 65]
+            ]
+          },
+          "line": "Hey, those electrons worked very hard traveling through Wi-Fi! Plus, wait till you see our seven-dollar 'processing the convenience fee' surcharge."
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "squint",
+          "sfx": "pop",
+          "visual": "equation",
+          "visual_data": {
+            "left": "ZERO HUMANS",
+            "op": "+",
+            "right": "1 AUTO-EMAIL",
+            "result": "$29 FEE"
+          },
+          "line": "Whose convenience am I paying for when the alternative is walking forty miles to the stadium box office, which is closed?"
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "wide_shock",
+          "sfx": "buzz",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "TICKET CART",
+            "header": "01:12 LEFT!",
+            "body": "Pay double or lose seat forever!"
+          },
+          "line": "Scary red countdown clock ticking! Grug already texted group chat we going! Grug mash 'Pay Now' in blind terror!"
+        },
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "exhausted",
+          "sfx": "whoosh",
+          "visual": "radar",
+          "visual_data": {
+            "title": "BLOOD PRESSURE",
+            "blip": "CRITICAL SPIKE"
+          },
+          "line": "Which is why nothing ages you ten years faster than witnessing..."
+        }
+      ]
+    },
+    {
+      "id": "S003",
+      "chapter_id": 1,
+      "day": 1,
+      "slot": "19:30 EST",
+      "title": "Why Your Printer Refuses To Print Black Text Without Magenta #shorts",
+      "hook_badge": "LEGAL ROBBERY #3",
+      "palette": "amber_gold",
+      "description": "Printer ink costs more per ounce than Dom Pérignon and human blood, and the machine knows you're desperate. #shorts #animation #techsatire #comedy",
+      "pinned_comment": "Have you ever bought a whole new cheap printer just because it cost less than replacement ink?",
+      "tags": ["shorts", "animation", "printer ink", "tech comedy", "scams", "funny"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "angry",
+          "sfx": "buzz",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "PRINTER OS",
+            "header": "FATAL ERROR",
+            "body": "Low Magenta! Black text forbidden."
+          },
+          "line": "Your home printer flat-out refusing to print a black-and-white return label because it's having an emotional breakdown over running low on *magenta*."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "manic",
+          "sfx": "kaching",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "COST PER GALLON",
+            "bars": [
+              ["CHAMPAGNE", 22],
+              ["SPACE FUEL", 48],
+              ["CYAN INK", 98]
+            ]
+          },
+          "line": "See, we sell you the plastic printer for thirty-nine bucks, then charge eighty-five dollars for three thimbles of squid juice with a microchip DRM lock!"
+        },
+        {
+          "speaker": "grug",
+          "pose": "panic",
+          "expression": "angry",
+          "sfx": "thud",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "CAVEMAN RAGE",
+            "value": "100%",
+            "label": "FETCHING HEAVY ROCK"
+          },
+          "line": "Black cartridge full! Paper white! Why glowing plastic box demand pinkberry potion to draw dark letters?!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "ding",
+          "visual": "price_tag",
+          "visual_data": {
+            "old": "$85 INK REFILL",
+            "new": "$39 NEW PRINTER",
+            "caption": "MATH HAS LEFT EARTH"
+          },
+          "line": "Fun fact: that 'empty' cartridge still holds thirty percent of its ink—the chip just decided your wallet looked too comfortable."
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "deadpan",
+          "sfx": "scratch",
+          "visual": "red_flag",
+          "visual_data": {
+            "title": "TECH BETRAYAL",
+            "quote": "\"PC Load Letter? What does that mean?!\""
+          },
+          "line": "Which explains why grown adults still lose their sanity dealing with..."
+        }
+      ]
+    },
+    {
+      "id": "S004",
+      "chapter_id": 1,
+      "day": 2,
+      "slot": "09:00 EST",
+      "title": "The TSA & Hudson News $9 Airport Water Cartel #shorts",
+      "hook_badge": "LEGAL ROBBERY #4",
+      "palette": "cobalt_tech",
+      "description": "Confiscate your tap water at Checkpoint A, sell it back for $9.49 at Gate B. Seamless vertical integration! #shorts #animation #travel #comedy",
+      "pinned_comment": "Do you bring an empty bottle through TSA or pay the $9 dehydration ransom like Milo?",
+      "tags": ["shorts", "animation", "airport", "travel humor", "scams", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "shrug",
+          "expression": "wide_shock",
+          "sfx": "slap",
+          "visual": "funnel",
+          "visual_data": {
+            "title": "AIRPORT CARTEL",
+            "steps": [
+              "CONFISCATE H2O",
+              "SALT PRETZELS",
+              "$9 TAP WATER"
+            ]
+          },
+          "line": "Airport security confiscating your sealed bottle of tap water like it's liquid plutonium, only so a kiosk forty feet away can sell you that exact water back for nine dollars."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "price_tag",
+          "visual_data": {
+            "old": "$0.99 GROCERY",
+            "new": "$9.49 GATE B12",
+            "caption": "ARTISANAL TERMINAL ICE"
+          },
+          "line": "Supply and demand, baby! Where else are you gonna hydrate past security—cup your hands under the automatic dysentery faucet in Bathroom C?"
+        },
+        {
+          "speaker": "grug",
+          "pose": "panic",
+          "expression": "exhausted",
+          "sfx": "buzz",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "THIRST PANIC",
+            "value": "96%",
+            "label": "TONGUE LIKE SANDPAPER"
+          },
+          "line": "Air inside metal sky-tube drier than Sahara! Grug trade half paycheck for lukewarm plastic Fiji bottle!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "smirk",
+          "sfx": "rimshot",
+          "visual": "ipad_tip",
+          "visual_data": {
+            "title": "SELF-CHECKOUT TIP?",
+            "opt1": "18%",
+            "opt2": "22%",
+            "opt3": "25%"
+          },
+          "line": "And best of all, the unmanned self-checkout kiosk at Hudson News still asks you for a twenty percent tip."
+        },
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "deadpan",
+          "sfx": "whoosh",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "DIGNITY",
+            "right": "HYDRATION",
+            "winner": "right"
+          },
+          "line": "Yet every holiday flight, you march right back into..."
+        }
+      ]
+    },
+    {
+      "id": "S005",
+      "chapter_id": 1,
+      "day": 2,
+      "slot": "14:00 EST",
+      "title": "Hotel 'Resort Fees' At A Motel Facing An Arby's Dumpster #shorts",
+      "hook_badge": "LEGAL ROBBERY #5",
+      "palette": "slate_teal",
+      "description": "Nothing says 'luxury resort destination' like paying $55/night extra for slow Wi-Fi and one rusty elliptical. #shorts #animation #hotels #comedy",
+      "pinned_comment": "What's the most ridiculous excuse a hotel front desk ever gave you for a 'destination fee'?",
+      "tags": ["shorts", "animation", "hotel fees", "resort fee", "travel scams", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "squint",
+          "sfx": "scratch",
+          "visual": "receipt",
+          "visual_data": {
+            "title": "HOTEL CHECK-IN",
+            "items": [
+              ["Room Rate", "$99"],
+              ["Resort Fee", "$58"],
+              ["Resort Tax", "$19"]
+            ],
+            "total": "$176"
+          },
+          "line": "Booking a 'ninety-nine-dollar' hotel room online, then arriving at the front desk to discover a mandatory fifty-eight-dollar daily 'resort fee' at a motel facing an Arby's dumpster."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "ding",
+          "visual": "title_card",
+          "visual_data": {
+            "headline": "VIP AMENITIES!",
+            "sub": "1 rusty dumbbell + 2kbps Wi-Fi"
+          },
+          "line": "Whoa, that resort fee unlocks world-class perks! Free local landline calls to 1997, one damp pool towel, and access to a treadmill that smells like burnt toast."
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "pop",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "WHY SPLIT THE PRICE?",
+            "bars": [
+              ["RESORT VIBES", 2],
+              ["FAKE SEARCH RANK", 98]
+            ]
+          },
+          "line": "They only chop the real price in half so their listing cheats its way to the top of 'Sort By Lowest Price.'"
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "exhausted",
+          "sfx": "thud",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "11:45 PM CHECK-IN",
+            "points": [
+              ["0m", "Spot Fee"],
+              ["1m", "Too Tired"],
+              ["2m", "Tap Card"]
+            ]
+          },
+          "line": "It midnight! Suitcase heavy! Grug not sleeping on sidewalk over fifty-eight shells, Grug surrender!"
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "deadpan",
+          "sfx": "whoosh",
+          "visual": "radar",
+          "visual_data": {
+            "title": "VACATION BUDGET",
+            "blip": "AMBUSHED"
+          },
+          "line": "Which is why every vacation inevitably begins with the heartbreak of..."
+        }
+      ]
+    },
+    {
+      "id": "S006",
+      "chapter_id": 1,
+      "day": 2,
+      "slot": "19:30 EST",
+      "title": "1 Click To Start A Free Trial, 14 Quests To Cancel It #shorts",
+      "hook_badge": "LEGAL ROBBERY #6",
+      "palette": "violet_brain",
+      "description": "Joining takes 0.4 seconds via FaceID. Canceling requires solving three riddles from a cyber-sphinx during Eastern business hours. #shorts #animation #ux #comedy",
+      "pinned_comment": "What forgotten subscription quietly drained $12.99/month from you the longest before you noticed?",
+      "tags": ["shorts", "animation", "free trial", "subscriptions", "dark patterns", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "mind_blown",
+          "expression": "wide_shock",
+          "sfx": "pop",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "1-TAP SIGNUP",
+            "right": "14-PAGE CANCEL",
+            "winner": "right"
+          },
+          "line": "Starting a seven-day free trial with one accidental FaceID blink, then discovering that canceling requires mailing a notarized parchment scroll to a P.O. box in Cyprus."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "manic",
+          "sfx": "kaching",
+          "visual": "funnel",
+          "visual_data": {
+            "title": "RETENTION MAZE",
+            "steps": [
+              "HIDE BUTTON",
+              "6 GUILT POPUPS",
+              "CALL FAX LINE"
+            ]
+          },
+          "line": "Wait—are you *sure* you want to Pause, Snooze, or Keep Paying? Notice how 'Keep Paying' is neon green and 'Continue Canceling' looks like dead dust!"
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "buzz",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "BANK ALERT",
+            "header": "-$79.99 CHARGED",
+            "body": "Annual PDF Scanner Pro renewed!"
+          },
+          "line": "Grug swore Grug set calendar reminder! Reminder rang during nap! Grug swipe away and buy whole year of meditation app Grug never open!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "smirk",
+          "sfx": "ding",
+          "visual": "pie_chart",
+          "visual_data": {
+            "title": "APP REVENUE MODEL",
+            "slices": [
+              ["ACTIVE USERS", 18],
+              ["PEOPLE WHO FORGOT", 82]
+            ]
+          },
+          "line": "Eighty percent of subscription startups aren't tech companies—they're just digital couch cushions eating your forgotten twelve ninety-nines."
+        },
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "exhausted",
+          "sfx": "whoosh",
+          "visual": "equation",
+          "visual_data": {
+            "left": "1 FREE PDF",
+            "op": "+",
+            "right": "ADHD",
+            "result": "$156 GONE"
+          },
+          "line": "And somehow next Tuesday you'll fall straight back into..."
+        }
+      ]
+    },
+    {
+      "id": "S007",
+      "chapter_id": 1,
+      "day": 3,
+      "slot": "09:00 EST",
+      "title": "Airlines Charging $42 Extra For A Chair On The Plane #shorts",
+      "hook_badge": "LEGAL ROBBERY #7",
+      "palette": "crimson_alert",
+      "description": "You already bought a plane ticket, yet somehow sitting in an actual chair without getting crushed between two linebackers costs extra. #shorts #animation #airlines #comedy",
+      "pinned_comment": "Do you pay the seat ransom or gamble on Middle Seat Roulette at check-in?",
+      "tags": ["shorts", "animation", "airlines", "travel comedy", "hidden fees", "funny"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "shrug",
+          "expression": "angry",
+          "sfx": "scratch",
+          "visual": "receipt",
+          "visual_data": {
+            "title": "FLIGHT CHECKOUT",
+            "items": [
+              ["Airfare", "$149"],
+              ["Actual Chair", "$42"],
+              ["Backpack Oxygen", "$55"]
+            ],
+            "total": "$246"
+          },
+          "line": "Airlines charging you forty-two extra dollars just to reserve a basic chair on the airplane you already paid a hundred and fifty dollars to fly inside."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "price_tag",
+          "visual_data": {
+            "old": "INCLUDED SEAT",
+            "new": "+$42 AISLE",
+            "caption": "KNEECAP SURVIVAL UPGRADE"
+          },
+          "line": "Oh, skipping seat selection? Bold! Enjoy Row 34B, a non-reclining middle wedge four inches from the lavatory door between two dudes eating hard-boiled eggs!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "pop",
+          "visual": "equation",
+          "visual_data": {
+            "left": "180 TICKETS",
+            "op": "=",
+            "right": "180 CHAIRS",
+            "result": "WHY EXTRA?!"
+          },
+          "line": "What was the base ticket going to get me if I didn't pick a seat—strapping me to the landing gear like a kayak?"
+        },
+        {
+          "speaker": "grug",
+          "pose": "panic",
+          "expression": "wide_shock",
+          "sfx": "buzz",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "CLAUSTROPHOBIA",
+            "value": "97%",
+            "label": "PAYING THE RANSOM"
+          },
+          "line": "Seat map covered in tiny dollar signs! Only two free middle squares left! Grug pay forty-two bucks to protect femurs!"
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "exhausted",
+          "sfx": "whoosh",
+          "visual": "title_card",
+          "visual_data": {
+            "headline": "PAGE 4 OF 7",
+            "sub": "Next up: $65 carry-on ransom"
+          },
+          "line": "Which is why booking any cheap flight instantly traps you in..."
+        }
+      ]
+    },
+    {
+      "id": "S008",
+      "chapter_id": 1,
+      "day": 3,
+      "slot": "14:00 EST",
+      "title": "Why Canceling A Gym Membership Is A Final Boss Fight #shorts",
+      "hook_badge": "LEGAL ROBBERY #8",
+      "palette": "amber_gold",
+      "description": "You signed up online in pajamas at 1 AM, yet canceling requires hand-delivering a certified letter to a manager who only spawns on solar eclipses. #shorts #animation #gym #comedy",
+      "pinned_comment": "Know anyone who literally canceled their whole credit card just to escape a gym membership?",
+      "tags": ["shorts", "animation", "gym membership", "comedy", "everyday scams", "relatable"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "wide_shock",
+          "sfx": "thud",
+          "visual": "funnel",
+          "visual_data": {
+            "title": "GYM ESCAPE QUEST",
+            "steps": [
+              "IN-PERSON ONLY",
+              "MANAGER ON BREAK",
+              "CERTIFIED MAIL"
+            ]
+          },
+          "line": "Trying to cancel a nineteen-dollar gym membership and realizing the contract was engineered by medieval dungeon architects who only accept certified mail during a lunar eclipse."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "slap",
+          "visual": "red_flag",
+          "visual_data": {
+            "title": "CLAUSE 47-B",
+            "quote": "\"Only Greg can cancel, and Greg works Tuesdays 11:02-11:04 AM\""
+          },
+          "line": "Yeah bro, you joined online in thirty seconds, high on January motivation, but cancellations require wet-ink blood signatures witnessed by our regional shaman, Greg."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "exhausted",
+          "sfx": "buzz",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "THE GUILT TAX",
+            "points": [
+              ["Jan", "Lift 2x"],
+              ["Apr", "Avoid Post Office"],
+              ["Nov", "-$220 Gone"]
+            ]
+          },
+          "line": "Going to post office scarier than losing nineteen dollars! Plus maybe Grug start six-pack arc *next* Monday!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "ding",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "GYM CAPACITY MATH",
+            "bars": [
+              ["TREADMILLS", 12],
+              ["PAYING GHOSTS", 99]
+            ]
+          },
+          "line": "If every paying member actually showed up on the same evening, the building would violate six fire codes and collapse into a sinkhole."
+        },
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "deadpan",
+          "sfx": "whoosh",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "BANK APP",
+            "header": "ANNUAL FEE -$59",
+            "body": "Equipment maintenance for ghosts"
+          },
+          "line": "Which is why reporting your debit card stolen feels easier than..."
+        }
+      ]
+    },
+    {
+      "id": "S009",
+      "chapter_id": 1,
+      "day": 3,
+      "slot": "19:30 EST",
+      "title": "Cashiers Offering A 2-Year Warranty On A $12 Toaster #shorts",
+      "hook_badge": "LEGAL ROBBERY #9",
+      "palette": "emerald_money",
+      "description": "Are you prepared to financially recover if your $12 USB cable tragically passes away in 2028? #shorts #animation #retail #comedy",
+      "pinned_comment": "Have you ever actually successfully claimed a $6 store protection plan in your entire life?",
+      "tags": ["shorts", "animation", "extended warranty", "retail humor", "scams", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "skeptic_arms",
+          "expression": "squint",
+          "sfx": "scratch",
+          "visual": "price_tag",
+          "visual_data": {
+            "old": "$12 TOASTER",
+            "new": "+$7.99 PLAN",
+            "caption": "66% OF THE TOASTER'S VALUE"
+          },
+          "line": "A teenager in a blue retail polo looking you dead in the eye and asking if you want an eight-dollar protection plan on a twelve-dollar toaster."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "manic",
+          "sfx": "kaching",
+          "visual": "pie_chart",
+          "visual_data": {
+            "title": "WARRANTY PROFIT",
+            "slices": [
+              ["CLAIMS PAID", 6],
+              ["PURE CORPORATE GRAVY", 94]
+            ]
+          },
+          "line": "Hey, life comes at you fast! What if lightning strikes your bagel slot on day four hundred? Wait—lightning is an Act of God, that's excluded."
+        },
+        {
+          "speaker": "grug",
+          "pose": "panic",
+          "expression": "wide_shock",
+          "sfx": "buzz",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "LOSS AVERSION",
+            "value": "88%",
+            "label": "FEARING EXPLODING TOAST"
+          },
+          "line": "Cashier sound so worried when Grug say no! Like toaster cursed to catch fire second Grug walk through parking lot!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "pointer",
+          "expression": "deadpan",
+          "sfx": "rimshot",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "SAVE RECEIPT 2 YRS",
+            "right": "BUY NEW TOASTER",
+            "winner": "right"
+          },
+          "line": "Even if it broke, you know you lost the thermal paper receipt inside a coat pocket forty-five seconds after leaving the store."
+        },
+        {
+          "speaker": "milo",
+          "pose": "shrug",
+          "expression": "smirk",
+          "sfx": "whoosh",
+          "visual": "radar",
+          "visual_data": {
+            "title": "CHECKOUT BOSS",
+            "blip": "FEARMONGERING DETECTED"
+          },
+          "line": "And yet every trip to an electronics store still ends with..."
+        }
+      ]
+    }
+  ]
+}

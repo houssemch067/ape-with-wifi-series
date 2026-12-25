@@ -1,0 +1,836 @@
+{
+  "chapter_id": 10,
+  "chapter_title": "Modern Survival Guide for Overthinkers",
+  "full_episode": {
+    "ep_id": "EP10",
+    "youtube_title": "9 Reasons Your Caveman Brain Overthinks Everything In 2026 (Animated)",
+    "thumbnail_headline": "TYPING... \"K.\"",
+    "thumbnail_sub": "OVERTHINKER SURVIVAL GUIDE",
+    "thumbnail_pose": "coffee_stare",
+    "intro_beats": [
+      {
+        "speaker": "milo",
+        "pose": "coffee_stare",
+        "expression": "exhausted",
+        "sfx": "pop",
+        "visual": "title_card",
+        "visual_data": {
+          "headline": "OVERTHINKER SURVIVAL",
+          "sub": "Running doom simulations in HD"
+        },
+        "line": "Welcome to the season finale of Ape With WiFi. If you have ever spent forty minutes decoding the emotional subtext of a thumbs-up emoji or read nineteen Reddit threads before buying a twelve-dollar spatula, pull up a chair—your amygdala is among friends."
+      },
+      {
+        "speaker": "grug",
+        "pose": "caveman_buttons",
+        "expression": "manic",
+        "sfx": "buzz",
+        "visual": "radar",
+        "visual_data": {
+          "title": "THREAT SIMULATOR",
+          "blip": "BOSS TYPED \"SURE.\""
+        },
+        "line": "Boss put period after 'sure'! No exclamation mark! Pack cardboard box! Practice living off pinecones under highway overpass!"
+      },
+      {
+        "speaker": "chloe",
+        "pose": "skeptic_arms",
+        "expression": "deadpan",
+        "sfx": "ding",
+        "visual": "vs_card",
+        "visual_data": {
+          "left": "YOUR 47 DOOM SCENARIOS",
+          "right": "WHAT ACTUALLY HAPPENS",
+          "winner": "right"
+        },
+        "line": "Ninety-seven percent of the disasters your skull rendered in IMAX this year never happened—and the other three percent weren't fixed by worrying."
+      }
+    ],
+    "outro_beats": [
+      {
+        "speaker": "milo",
+        "pose": "pointer",
+        "expression": "smirk",
+        "sfx": "pop",
+        "visual": "brain_meter",
+        "visual_data": {
+          "title": "CAVEMAN SOFTWARE",
+          "value": "v1.0",
+          "label": "DOING ITS WEIRD BEST"
+        },
+        "line": "Your brain isn't broken—it's just running three-hundred-thousand-year-old survival software on 5G fiber-optic caffeine. Drink a glass of tap water, buy the second-cheapest toaster, and forgive Grug for mashing the panic button."
+      },
+      {
+        "speaker": "milo",
+        "pose": "shrug",
+        "expression": "smirk",
+        "sfx": "ding",
+        "visual": "title_card",
+        "visual_data": {
+          "headline": "DON'T OVERTHINK IT",
+          "sub": "Hit subscribe in under 2 seconds"
+        },
+        "line": "And don't open forty Reddit tabs deciding whether to subscribe—just tap the button so we can survive modern WiFi together."
+      }
+    ],
+    "description": "Why do three pulsing 'typing...' bubbles drop your blood pressure through the floor? Why do you only get life-changing motivation at 1:47 AM, scroll Netflix until your tacos freeze, and panic whenever life is actually calm? Here is the complete animated survival guide for modern overthinkers.\n\n#animation #overthinking #psychology #anxietyhumor #comedy #apewithwifi",
+    "tags": [
+      "animation",
+      "overthinking",
+      "psychology",
+      "decision fatigue",
+      "imposter syndrome",
+      "comedy",
+      "ape with wifi"
+    ]
+  },
+  "shorts": [
+    {
+      "id": "S082",
+      "chapter_id": 10,
+      "day": 28,
+      "slot": "09:00 EST",
+      "title": "Watching Someone Type For 4 Minutes Just To Send 'Ok' #shorts",
+      "hook_badge": "OVERTHINKER #1",
+      "palette": "cobalt_tech",
+      "description": "Three pulsing gray dots appear. Disappear. Reappear for three minutes. Then they hit you with 'sounds good.' #shorts #animation #relatable",
+      "pinned_comment": "What deleted paragraph do you assume they erased before sending 'lol yeah'?",
+      "tags": ["shorts", "animation", "texting", "overthinking", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "panic",
+          "expression": "wide_shock",
+          "sfx": "scratch",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "MESSAGES",
+            "header": "TYPING... (4 MIN)",
+            "body": "Final message received: \"k\""
+          },
+          "line": "Staring at three pulsing typing bubbles vanish and reappear for four straight minutes only to receive the letter 'k' should violate the Geneva Convention."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "buzz",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "CORTISOL SPIKE",
+            "value": "99%",
+            "label": "DRAFTING OUR EULOGY"
+          },
+          "line": "Dots stopped pulsing! They wrote whole breakup manifesto, deleted it, and chose cold violence! Hold breath until lungs explode!"
+        },
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "deadpan",
+          "sfx": "pop",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "UNCERTAINTY STRESS",
+            "bars": [
+              ["Known Bad News", 45],
+              ["Ambiguous Gray Dots", 96]
+            ]
+          },
+          "line": "Neuroscience shows uncertain anticipation fires your amygdala harder than actual bad news—so that mystery ellipsis hijacks your threat detector."
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "ding",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "SECRET HATRED ESSAY",
+            "right": "TYPED 1 LETTER & GOT SNACK",
+            "winner": "right"
+          },
+          "line": "They hit one accidental spacebar in line at Chipotle and pocketed their phone, Milo."
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "exhausted",
+          "sfx": "rimshot",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "MY REPLY DELAY",
+            "points": [
+              ["0m", "Read It"],
+              ["14m", "Fake Cool"],
+              ["15m", "Typo"]
+            ]
+          },
+          "line": "Great, now I have to wait eleven minutes before replying so I don't look desperate, because—"
+        }
+      ]
+    },
+    {
+      "id": "S083",
+      "chapter_id": 10,
+      "day": 28,
+      "slot": "14:00 EST",
+      "title": "Scrolling Netflix For 45 Minutes Until Your Dinner Gets Cold #shorts",
+      "hook_badge": "OVERTHINKER #2",
+      "palette": "crimson_alert",
+      "description": "Ten thousand movies at your fingertips, piping-hot takeout on the coffee table, and 45 minutes later you're rewatching The Office in cold grease. #shorts #animation #funny",
+      "pinned_comment": "Why is it physically impossible to take the FIRST bite of food until the exact right video starts playing?",
+      "tags": ["shorts", "animation", "netflix", "psychology", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "exhausted",
+          "sfx": "thud",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "DINNER & A MOVIE",
+            "points": [
+              ["7:00p", "Hot Fries"],
+              ["7:42p", "Still Scrolling"],
+              ["7:45p", "Cold Sadness"]
+            ]
+          },
+          "line": "Refusing to take one bite of hot takeout until you pick the perfect show—then scrolling forty minutes until your fries turn into damp cardboard—is modern torture."
+        },
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "deadpan",
+          "sfx": "pop",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "SATISFACTION VS OPTIONS",
+            "bars": [
+              ["3 Cable Channels", 82],
+              ["14,000 Streaming Titles", 19]
+            ]
+          },
+          "line": "Psychologist Barry Schwartz calls this the paradox of choice: beyond a handful of options, every pick feels like mourning thirteen thousand better alternatives."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "buzz",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "DECISION BATTERY",
+            "value": "1%",
+            "label": "PREFRONTAL CORTEX FRIED"
+          },
+          "line": "Two-hour thriller too heavy! Sitcom too loud! Documentary requires reading! Burrito freezing—abort to episode we watched twelve times!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "smirk",
+          "sfx": "ding",
+          "visual": "pie_chart",
+          "visual_data": {
+            "title": "STREAMING TIME SPENT",
+            "slices": [
+              ["Watching Autoplay Trailers", 78],
+              ["Watching Actual Movie", 22]
+            ]
+          },
+          "line": "You essentially pay twenty-two dollars a month for an interactive poster-browsing simulator."
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "deadpan",
+          "sfx": "rimshot",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "NEW MASTERPIECE",
+            "right": "2009 SITCOM RERUN",
+            "winner": "right"
+          },
+          "line": "And the second that rerun ends, you're right back on the couch, proving once again that—"
+        }
+      ]
+    },
+    {
+      "id": "S084",
+      "chapter_id": 10,
+      "day": 28,
+      "slot": "19:30 EST",
+      "title": "Why 'Ok.' With A Period Feels Like A Death Threat #shorts",
+      "hook_badge": "OVERTHINKER #3",
+      "palette": "violet_brain",
+      "description": "'Okay!' = best friends. 'kk' = breezy. 'Ok.' with a full stop? Why are you testifying against me in federal court? #shorts #animation #psychology",
+      "pinned_comment": "Rank these from friendliest to scariest: 'Okay!' / 'kk' / 'Sounds good' / 'Ok.' / thumbs-up reaction.",
+      "tags": ["shorts", "animation", "texting", "psychology", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "panic",
+          "expression": "wide_shock",
+          "sfx": "slap",
+          "visual": "red_flag",
+          "visual_data": {
+            "title": "DIGITAL AGGRESSION",
+            "quote": "\"Ok.\" (Full period. Zero emoji.)"
+          },
+          "line": "Receiving a text that just says capital-O, lowercase-k, full period feels less like confirmation and more like a mob boss ordering an air strike."
+        },
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "deadpan",
+          "sfx": "pop",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "PERCEIVED HOSTILITY STUDY",
+            "bars": [
+              ["\"Ok\" (No Period)", 18],
+              ["\"Ok.\" (With Period)", 89]
+            ]
+          },
+          "line": "Binghamton University linguists proved readers rate one-word texts ending in periods as significantly less sincere—because punctuation replaced vocal tone."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "buzz",
+          "visual": "equation",
+          "visual_data": {
+            "left": "NO EXCLAMATION",
+            "op": "+",
+            "right": "HARD DOT",
+            "result": "WE ARE FIRED"
+          },
+          "line": "Why manager waste extra thumb tap to place angry dot?! Review every Slack message we sent since November!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "ding",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "BOOMER DAD KEYBOARD",
+            "header": "DOUBLE-SPACE AUTO-DOT",
+            "body": "Love you. Dinner at 6. Ok."
+          },
+          "line": "Anyone born before 1982 treats periods like normal grammar, Milo—not psychological shrapnel."
+        },
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "exhausted",
+          "sfx": "rimshot",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "NORMAL GRAMMAR",
+            "right": "3 EXCLAMATION MARKS!!!",
+            "winner": "right"
+          },
+          "line": "Still, unless you cushion every email with three exclamation marks, my brain never forgets that—"
+        }
+      ]
+    },
+    {
+      "id": "S085",
+      "chapter_id": 10,
+      "day": 29,
+      "slot": "09:00 EST",
+      "title": "Imposter Syndrome: Thinking You Scammed Your Way Into Adulthood #shorts",
+      "hook_badge": "OVERTHINKER #4",
+      "palette": "slate_teal",
+      "description": "Competent people lie awake terrified they're frauds, while actual clueless frauds launch podcasts with zero hesitation. #shorts #animation #psychology",
+      "pinned_comment": "Do you ever finish a project successfully and immediately think 'whew, tricked them again, next week they'll catch me'?",
+      "tags": ["shorts", "animation", "impostersyndrome", "work", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "wide_shock",
+          "sfx": "scratch",
+          "visual": "radar",
+          "visual_data": {
+            "title": "FRAUD POLICE RADAR",
+            "blip": "HR KNOWS YOU GOOGLED IT"
+          },
+          "line": "Getting praised at work when you suffer from imposter syndrome feels like three kids in a trench coat waiting for HR to yank the fedora off."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "buzz",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "SECRET FRAUD METER",
+            "value": "98%",
+            "label": "WE JUST COPY-PASTED STACKOVERFLOW"
+          },
+          "line": "They called us 'expert' on Zoom! If they check browser history and see 'how calculate percentage,' they lock us in dungeon!"
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "ANXIOUS EXPERTS",
+            "right": "DUNNING-KRUGER CHAD",
+            "winner": "right"
+          },
+          "line": "Meanwhile I read half a Wikipedia summary on quantum finance this morning and booked a keynote speech!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "ding",
+          "visual": "equation",
+          "visual_data": {
+            "left": "SELF-DOUBT",
+            "op": "=",
+            "right": "KNOWING WHAT YOU LACK",
+            "result": "ACTUAL COMPETENCE"
+          },
+          "line": "Real con artists never lose sleep wondering if they're qualified—worrying you're an imposter proves you have standards."
+        },
+        {
+          "speaker": "milo",
+          "pose": "shrug",
+          "expression": "smirk",
+          "sfx": "rimshot",
+          "visual": "pie_chart",
+          "visual_data": {
+            "title": "EVERY ADULT ON EARTH",
+            "slices": [
+              ["Googling It Quietly", 97],
+              ["Actually Knows", 3]
+            ]
+          },
+          "line": "Turns out adulthood is just eight billion people improvising quietly, even though nobody tells you that—"
+        }
+      ]
+    },
+    {
+      "id": "S086",
+      "chapter_id": 10,
+      "day": 29,
+      "slot": "14:00 EST",
+      "title": "Googling A Mild Headache At 1 AM (RIP According To WebMD) #shorts",
+      "hook_badge": "OVERTHINKER #5",
+      "palette": "crimson_alert",
+      "description": "You drank zero water and stared at screens for 14 hours, yet two clicks on a symptom checker says you have 19th-century lighthouse scurvy. #shorts #animation #funny",
+      "pinned_comment": "Rule #1 of being alive: NEVER Google a weird twitch after 11:30 PM.",
+      "tags": ["shorts", "animation", "webmd", "overthinking", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "panic",
+          "expression": "wide_shock",
+          "sfx": "scratch",
+          "visual": "funnel",
+          "visual_data": {
+            "title": "1 AM SYMPTOM SEARCH",
+            "steps": [
+              "LEFT EYELID TWITCH",
+              "CLICK PAGE 2 RESULTS",
+              "DRAFT LAST WILL"
+            ]
+          },
+          "line": "Googling a mild left-eyelid twitch at 1:15 AM takes roughly ninety seconds to escalate from dry eyes to terminal Victorian whaling fever."
+        },
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "deadpan",
+          "sfx": "pop",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "SEARCH CLICK RANKING",
+            "bars": [
+              ["\"Drink Water\" (Boring)", 9],
+              ["\"Rare Parasite\" (Clicks!)", 98]
+            ]
+          },
+          "line": "Cyberchondria happens because search algorithms rank high-engagement worst-case medical pages right alongside mundane dehydration without weighting probability."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "buzz",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "SYMPTOM CHECKER",
+            "header": "DIAGNOSIS MATCH",
+            "body": "Either mild fatigue or exploding spleen"
+          },
+          "line": "Heart beating faster now—that's symptom number four! Delete browser history immediately so family remembers us fondly!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "ding",
+          "visual": "receipt",
+          "visual_data": {
+            "title": "TODAY'S BODY INPUTS",
+            "items": [
+              ["Iced Coffee", "4 Cups"],
+              ["Posture", "Shrimp Curve"],
+              ["Plain Water", "0 Oz"]
+            ],
+            "total": "DEHYDRATED"
+          },
+          "line": "You drank four iced espressos, sat folded like a boiled prawn for nine hours, and consumed zero vegetables."
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "exhausted",
+          "sfx": "rimshot",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "RARE CURSE",
+            "right": "1 GLASS OF WATER",
+            "winner": "right"
+          },
+          "line": "One glass of tap water cured me completely, yet tomorrow night I'll completely forget that—"
+        }
+      ]
+    },
+    {
+      "id": "S087",
+      "chapter_id": 10,
+      "day": 29,
+      "slot": "19:30 EST",
+      "title": "Why You Only Get Motivation To Fix Your Life At 1:47 AM #shorts",
+      "hook_badge": "OVERTHINKER #6",
+      "palette": "violet_brain",
+      "description": "At 1:47 AM in bed, tomorrow-you is going to learn Mandarin, run 6 miles, and reorganize the garage. At 7:30 AM, snooze wins. #shorts #animation #relatable",
+      "pinned_comment": "1:47 AM Me writes checks that 7:30 AM Me has zero intention of cashing.",
+      "tags": ["shorts", "animation", "motivation", "psychology", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "mind_blown",
+          "expression": "manic",
+          "sfx": "whoosh",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "AMBITION CLOCK",
+            "points": [
+              ["2:00p", "Potato"],
+              ["1:47a", "Olympic God"],
+              ["7:30a", "Snooze x6"]
+            ]
+          },
+          "line": "At 1:47 AM staring at your bedroom ceiling, you become dead certain tomorrow is the morning you learn Mandarin, meal-prep salmon, and run ten miles."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "buzz",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "MIDNIGHT DOPAMINE",
+            "value": "100%",
+            "label": "ZERO EFFORT REQUIRED NOW"
+          },
+          "line": "New era starts at sunrise! Download Duolingo, set five alarms, throw away chips—Wait, too late to run right now, so free victory chemicals!"
+        },
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "deadpan",
+          "sfx": "pop",
+          "visual": "equation",
+          "visual_data": {
+            "left": "BIG PLANS",
+            "op": "+",
+            "right": "BEDTIME EXCUSE",
+            "result": "RISK-FREE EUPHORIA"
+          },
+          "line": "Because nobody expects you to deadlift or file taxes at two in the morning, fantasizing delivers full reward dopamine with zero immediate friction."
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "smirk",
+          "sfx": "ding",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "1:47 AM FANTASY",
+            "right": "FUTURE-YOU'S PROBLEM",
+            "winner": "right"
+          },
+          "line": "Brain scans show humans literally process 'Tomorrow Me' in the exact same neural region as a complete stranger."
+        },
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "exhausted",
+          "sfx": "thud",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "ALARM (7:15 AM)",
+            "header": "MANDARIN & JOGGING!",
+            "body": "Dismissed in 0.2 seconds"
+          },
+          "line": "So Night Me dumps impossible chores onto Morning Me, who hits snooze until midnight reminds you that—"
+        }
+      ]
+    },
+    {
+      "id": "S088",
+      "chapter_id": 10,
+      "day": 30,
+      "slot": "09:00 EST",
+      "title": "The Pure Euphoria When Someone Else Cancels Plans First #shorts",
+      "hook_badge": "OVERTHINKER #7",
+      "palette": "emerald_money",
+      "description": "Tuesday you said 'OMG yes let's hang Friday!' Friday at 6 PM you're praying for a minor snowstorm so nobody leaves the house. #shorts #animation #introvert",
+      "pinned_comment": "Be honest: how hard do you fake disappointment with 'Aww no worries!! Feel better!!' while doing a backflip in sweatpants?",
+      "tags": ["shorts", "animation", "introvert", "canceledplans", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "mind_blown",
+          "expression": "smirk",
+          "sfx": "ding",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "GROUP CHAT",
+            "header": "\"Rain check tonight?\"",
+            "body": "Instant spiritual enlightenment"
+          },
+          "line": "Nothing on Earth hits harder than the pure, uncut narcotic rush of a friend texting 'hey, can we reschedule tonight?' twenty minutes before you had to put on jeans."
+        },
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "deadpan",
+          "sfx": "pop",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "EXCITEMENT FOR FRIDAY PLANS",
+            "bars": [
+              ["Tuesday At Noon", 94],
+              ["Friday At 6:15 PM", 3]
+            ]
+          },
+          "line": "Behavioral scientists call this affective forecasting error: Tuesday-you predicted high Friday energy without factoring in forty hours of human exhaustion."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "kaching",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "GUILT-FREE JOMO",
+            "value": "100%",
+            "label": "SWEATPANTS STAY ON"
+          },
+          "line": "They canceled first! Zero flaking guilt! Type 'aww bummer, next week for sure!' before they change mind!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "smirk",
+          "sfx": "whoosh",
+          "visual": "pie_chart",
+          "visual_data": {
+            "title": "BOTH FRIENDS SECRETLY",
+            "slices": [
+              ["Hoping The Other Cancels", 100],
+              ["Wanting Loud Bar", 0]
+            ]
+          },
+          "line": "Half of adult friendships are just two tired people playing chicken until somebody blames a migraine."
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "smirk",
+          "sfx": "rimshot",
+          "visual": "title_card",
+          "visual_data": {
+            "headline": "5 FREE HOURS UNLOCKED",
+            "sub": "Time to stare at wall in peace"
+          },
+          "line": "You didn't just gain an evening—you survived without leaving your couch, proving beyond doubt that—"
+        }
+      ]
+    },
+    {
+      "id": "S089",
+      "chapter_id": 10,
+      "day": 30,
+      "slot": "14:00 EST",
+      "title": "Reading 40 Reddit Threads Before Buying A $14 Toaster #shorts",
+      "hook_badge": "OVERTHINKER #8",
+      "palette": "amber_gold",
+      "description": "Spend $18 on lukewarm delivery tacos in 4 seconds? Easy. Buy a $14 toaster without 3 hours of r/BuyItForLife research? Impossible. #shorts #animation #funny",
+      "pinned_comment": "What cheap everyday object sent you down a 3-hour Reddit review rabbit hole?",
+      "tags": ["shorts", "animation", "reddit", "overthinking", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "squint",
+          "sfx": "pop",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "$26 UBER EATS (2 SEC)",
+            "right": "$14 TOASTER (4 HOURS)",
+            "winner": "right"
+          },
+          "line": "Blowing twenty-six dollars on lukewarm delivery burritos takes two seconds, yet buying a fourteen-dollar toaster requires four hours of forensic Reddit investigation."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "wide_shock",
+          "sfx": "buzz",
+          "visual": "funnel",
+          "visual_data": {
+            "title": "REDDIT RABBIT HOLE",
+            "steps": [
+              "GOOGLE \"BEST $14 TOASTER\"",
+              "ENTER r/TOASTERENTHUSIASTS",
+              "PRICE $420 JAPANESE KILN"
+            ]
+          },
+          "line": "Wait! Username 'BreadLord99' says fourteen-dollar model has weak crumb tray! Must import four-hundred-dollar vintage Tokyo steam oven!"
+        },
+        {
+          "speaker": "milo",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "whoosh",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "MAXIMIZER PARALYSIS",
+            "value": "96%",
+            "label": "FEAR OF SUBOPTIMAL PICK"
+          },
+          "line": "Psychologists split shoppers into satisficers, who grab 'good enough,' and maximizers, who burn eighty dollars of free time chasing two dollars of optimization."
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "ding",
+          "visual": "red_flag",
+          "visual_data": {
+            "title": "NICHE SUBREDDIT RULE",
+            "quote": "\"Anything under $300 is literal garbage.\""
+          },
+          "line": "Never ask an internet hobbyist forum for a budget pick—they think every flashlight under two hundred bucks is unusable trash."
+        },
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "exhausted",
+          "sfx": "rimshot",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "SHOPPING CART",
+            "header": "TAB CLOSED",
+            "body": "Bought nothing. Eating raw bread."
+          },
+          "line": "Four hours later I closed all thirty tabs and ate un-toasted bread over the sink, because—"
+        }
+      ]
+    },
+    {
+      "id": "S090",
+      "chapter_id": 10,
+      "day": 30,
+      "slot": "19:30 EST",
+      "title": "Why Your Caveman Brain Panics Whenever Life Is Peaceful #shorts",
+      "hook_badge": "OVERTHINKER #9",
+      "palette": "slate_teal",
+      "description": "Bills paid, inbox clear, quiet Sunday afternoon—and suddenly your chest goes 'wait... what horrible deadline did I forget?!' #shorts #animation #psychology",
+      "pinned_comment": "Anyone else sit down to relax and immediately get hit with 'WAIT, WHAT DID I FORGET TO DO?!'",
+      "tags": ["shorts", "animation", "psychology", "overthinking", "peace"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "wide_shock",
+          "sfx": "scratch",
+          "visual": "radar",
+          "visual_data": {
+            "title": "SUNDAY PEACE RADAR",
+            "blip": "TOO QUIET... PANIC!"
+          },
+          "line": "Sitting on a sunny couch with every bill paid and zero unread emails somehow triggers a terrifying suspicion that you forgot a felony court date."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "buzz",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "SILENCE ALARM",
+            "value": "97%",
+            "label": "BUSHES TOO QUIET = LEOPARD!"
+          },
+          "line": "Jungle never this quiet unless sabertooth crouching behind rock! Invent problem fast—did we leave stove on in 2022?!"
+        },
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "deadpan",
+          "sfx": "pop",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "EVOLUTIONARY SURVIVAL",
+            "bars": [
+              ["Chill Optimist Caveman", 12],
+              ["Paranoid Overthinker", 95]
+            ]
+          },
+          "line": "Evolution didn't select for happiness—it selected for paranoid ancestors who mistook rustling leaves for tigers, leaving your nervous system addicted to scanning."
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "smirk",
+          "sfx": "ding",
+          "visual": "equation",
+          "visual_data": {
+            "left": "0 REAL PROBLEMS",
+            "op": "+",
+            "right": "BORED AMYGDALA",
+            "result": "INVENTED CRISIS"
+          },
+          "line": "When chronic stress becomes your baseline, actual safety feels suspiciously unfamiliar."
+        },
+        {
+          "speaker": "milo",
+          "pose": "shrug",
+          "expression": "smirk",
+          "sfx": "rimshot",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "FAKE TIGER",
+            "right": "ENJOY YOUR SUNDAY",
+            "winner": "right"
+          },
+          "line": "Take one deep breath and tell Grug there is no leopard behind the sofa—otherwise you never escape the fact that—"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,876 @@
+{
+  "chapter_id": 2,
+  "chapter_title": "Brain Glitches & Dumb Psychology Tricks",
+  "full_episode": {
+    "ep_id": "EP02",
+    "youtube_title": "9 Dumb Brain Glitches Controlling Your Life Every Day (Animated)",
+    "thumbnail_headline": "BRAIN.EXE CRASHED!",
+    "thumbnail_sub": "9 GLITCHES YOU DO DAILY",
+    "thumbnail_pose": "mind_blown",
+    "intro_beats": [
+      {
+        "speaker": "milo",
+        "pose": "pointer",
+        "expression": "deadpan",
+        "sfx": "pop",
+        "visual": "title_card",
+        "visual_data": {
+          "headline": "CAVEMAN OS v1.0",
+          "sub": "Zero firmware updates since 300,000 BC"
+        },
+        "line": "Welcome back to Ape With WiFi. Today we are auditing the three pounds of electrified tapioca pudding inside your skull—and spoiler alert, the warranty expired in the Pleistocene."
+      },
+      {
+        "speaker": "grug",
+        "pose": "caveman_buttons",
+        "expression": "manic",
+        "sfx": "buzz",
+        "visual": "brain_meter",
+        "visual_data": {
+          "title": "RAM ALLOCATION",
+          "value": "98%",
+          "label": "2014 AWKWARD HANDSHAKE"
+        },
+        "line": "Grug forget where car keys are, forget neighbor name, forget password—but Grug remember *exact* voice crack from seventh-grade talent show in 8K!"
+      },
+      {
+        "speaker": "chadwick",
+        "pose": "smug_glasses",
+        "expression": "smirk",
+        "sfx": "kaching",
+        "visual": "price_tag",
+        "visual_data": {
+          "old": "$8.50 MEDIUM",
+          "new": "$9.00 BUCKET",
+          "caption": "GOTCHA WITH A DECOY"
+        },
+        "line": "And marketers love your buggy wetware! One fake medium price tag and you'll buy a wheelbarrow of salted styrofoam thinking you robbed us."
+      },
+      {
+        "speaker": "chloe",
+        "pose": "skeptic_arms",
+        "expression": "smirk",
+        "sfx": "ding",
+        "visual": "radar",
+        "visual_data": {
+          "title": "COGNITIVE BIAS",
+          "blip": "9 BUGS ACTIVE"
+        },
+        "line": "Buckle up. Here are nine factory defects running your daily decisions while you pretend you have free will."
+      }
+    ],
+    "outro_beats": [
+      {
+        "speaker": "milo",
+        "pose": "coffee_stare",
+        "expression": "exhausted",
+        "sfx": "thud",
+        "visual": "pie_chart",
+        "visual_data": {
+          "title": "DAILY BRAIN POWER",
+          "slices": [
+            ["USEFUL THOUGHTS", 11],
+            ["3AM CRINGE + GLITCHES", 89]
+          ]
+        },
+        "line": "So the next time you walk into the kitchen, forget why you exist, and check your empty pocket for a phantom vibration—don't panic. You're just running caveman hardware on 5G."
+      },
+      {
+        "speaker": "grug",
+        "pose": "mind_blown",
+        "expression": "wide_shock",
+        "sfx": "pop",
+        "visual": "equation",
+        "visual_data": {
+          "left": "1 VIDEO",
+          "op": "=",
+          "right": "PHD IN BRAIN",
+          "result": "DUNNING-KRUGER!"
+        },
+        "line": "Grug watched whole six-minute cartoon! Grug basically neurosurgeon now! Fetch Grug bone saw!"
+      },
+      {
+        "speaker": "milo",
+        "pose": "pointer",
+        "expression": "smirk",
+        "sfx": "ding",
+        "visual": "vs_card",
+        "visual_data": {
+          "left": "DOOMSCROLLING",
+          "right": "HIT SUBSCRIBE",
+          "winner": "right"
+        },
+        "line": "Put the bone saw down and hit subscribe instead—at least give your dopamine button something productive to smash at two in the morning."
+      }
+    ],
+    "description": "Why does walking through a doorway wipe your short-term memory like Men in Black? Why does your brain wait until 3:14 AM to replay an awkward wave from 2017? And how does a $8.50 medium popcorn trick you into buying a $9 tub the size of a hot tub?\n\nIn Chapter 02 of Ape With WiFi, Milo, Grug, Chadwick, and Chloe unpack 9 absurd brain glitches and behavioral psychology traps controlling your daily life—including the Doorway Effect, Spotlight Effect, Sunk Cost Fallacy, Phantom Vibration Syndrome, Revenge Bedtime Procrastination, the IKEA Effect, and Mount Stupid on the Dunning-Kruger curve.\n\nSubscribe to @ApeWithWiFi for weekly animated anthology episodes and daily Shorts!\nTagline: 300,000-year-old cave brain. 5G problems.\n\n#animation #psychology #comedy #cognitivescience #apewithwifi #brainhacks",
+    "tags": [
+      "ape with wifi",
+      "brain glitches",
+      "psychology tricks",
+      "cognitive biases",
+      "doorway effect",
+      "revenge bedtime procrastination",
+      "dunning kruger animated",
+      "funny psychology animation",
+      "casually explained style",
+      "behavioral economics"
+    ]
+  },
+  "shorts": [
+    {
+      "id": "S010",
+      "chapter_id": 2,
+      "day": 4,
+      "slot": "09:00 EST",
+      "title": "Why Your Brain Replays 2017 Cringe Memories At 3:14 AM #shorts",
+      "hook_badge": "BRAIN GLITCH #1",
+      "palette": "violet_brain",
+      "description": "Your brain can't remember where you put your passport, yet stores every awkward 'you too!' in lossless IMAX 8K. #shorts #animation #psychology #relatable",
+      "pinned_comment": "Drop the oldest random cringe memory your brain still forces you to rewatch at 3 AM:",
+      "tags": ["shorts", "animation", "psychology", "3am thoughts", "cringe", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "panic",
+          "expression": "wide_shock",
+          "sfx": "scratch",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "BRAIN CINEMA",
+            "header": "3:14 AM PREMIERE",
+            "body": "2017 Waiter 'You Too' Incident (4K)"
+          },
+          "line": "Your brain waiting until 3:14 AM on a workday to project an IMAX director's cut of the time you told a waiter 'you too' after he said enjoy your lasagna."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "buzz",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "SURVIVAL THREAT?",
+            "value": "99%",
+            "label": "TRIBE MIGHT EXILE US"
+          },
+          "line": "Grug running nightly threat simulation! If Grug review awkward high-five forty thousand times, maybe tribe not banish Grug to wolves!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "pop",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "WHO REMEMBERS IT?",
+            "bars": [
+              ["THAT WAITER", 0],
+              ["YOU AT 3 AM", 100]
+            ]
+          },
+          "line": "That waiter forgot your face before he reached the breadsticks. You're literally haunting yourself."
+        },
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "exhausted",
+          "sfx": "thud",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "TAX PASSWORDS",
+            "right": "9TH GRADE VOICE CRACK",
+            "winner": "right"
+          },
+          "line": "Yet my hippocampus deleted every password I own just to keep that humiliation stored in Dolby Atmos."
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "deadpan",
+          "sfx": "whoosh",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "TONIGHT'S SCHEDULE",
+            "points": [
+              ["11pm", "Yawn"],
+              ["12am", "Lights Out"],
+              ["3am", "IMAX Shame"]
+            ]
+          },
+          "line": "Which guarantees that right as you drift off tonight, you'll get ambushed by..."
+        }
+      ]
+    },
+    {
+      "id": "S011",
+      "chapter_id": 2,
+      "day": 4,
+      "slot": "14:00 EST",
+      "title": "Why Walking Through A Doorway Wipes Your Entire Memory #shorts",
+      "hook_badge": "BRAIN GLITCH #2",
+      "palette": "cobalt_tech",
+      "description": "Psychologists call it the Doorway Effect. Your brain treats every doorframe like a browser tab crash. #shorts #animation #psychology #comedy",
+      "pinned_comment": "How many times a week do you walk back to the previous room just to 'reload your save file'?",
+      "tags": ["shorts", "animation", "doorway effect", "psychology", "adhd", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "shrug",
+          "expression": "wide_shock",
+          "sfx": "pop",
+          "visual": "title_card",
+          "visual_data": {
+            "headline": "404 MISSION LOST",
+            "sub": "Staring into the open fridge for clues"
+          },
+          "line": "Walking through a single doorway and having your entire short-term memory wiped cleaner than a shady billionaire's hard drive before a subpoena."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "wide_shock",
+          "sfx": "slap",
+          "visual": "funnel",
+          "visual_data": {
+            "title": "EVENT BOUNDARY BUG",
+            "steps": [
+              "NEED SCISSORS",
+              "CROSS DOORFRAME",
+              "DELETE EVERYTHING"
+            ]
+          },
+          "line": "New cave room! New predators! Grug dump old cave-room file in trash to scan kitchen for bears! Wait... why Grug holding sock?"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "pointer",
+          "expression": "deadpan",
+          "sfx": "ding",
+          "visual": "equation",
+          "visual_data": {
+            "left": "NEW ROOM",
+            "op": "=",
+            "right": "NEW CHAPTER",
+            "result": "RAM CLEARED"
+          },
+          "line": "Neuroscientists call it an 'event boundary'—your brain treats doorframes like closing a browser tab without saving."
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "squint",
+          "sfx": "rimshot",
+          "visual": "radar",
+          "visual_data": {
+            "title": "SIMS PLAYER",
+            "blip": "ACTION CANCELED"
+          },
+          "line": "So you just stand in the pantry like a lagging Sims character whose player canceled 'Grab Scissors' mid-stride."
+        },
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "smirk",
+          "sfx": "whoosh",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "RELOADING SAVE",
+            "points": [
+              ["0s", "Retrace Steps"],
+              ["4s", "Remember!"],
+              ["8s", "Forget Again"]
+            ]
+          },
+          "line": "And five minutes from now, you'll get up from your chair and immediately experience..."
+        }
+      ]
+    },
+    {
+      "id": "S012",
+      "chapter_id": 2,
+      "day": 4,
+      "slot": "19:30 EST",
+      "title": "The Spotlight Effect: Nobody Is Looking At Your Bad Haircut #shorts",
+      "hook_badge": "BRAIN GLITCH #3",
+      "palette": "slate_teal",
+      "description": "You feel like the main character under an interrogation lamp, while everyone else is panicking about their own mustard stain. #shorts #animation #psychology #anxiety",
+      "pinned_comment": "Is realizing nobody actually notices your embarrassing moments terrifying or weirdly freeing?",
+      "tags": ["shorts", "animation", "spotlight effect", "social anxiety", "psychology", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "panic",
+          "expression": "wide_shock",
+          "sfx": "buzz",
+          "visual": "radar",
+          "visual_data": {
+            "title": "PUBLIC PARANOIA",
+            "blip": "40 EYES ON YOU?!"
+          },
+          "line": "The unshakable delusion that forty strangers in Trader Joe's are forensically studying the tiny coffee dribble on your shirt like it's the Zapruder film."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "scratch",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "MAIN CHARACTER EGO",
+            "value": "100%",
+            "label": "EVERYONE JUDGING HAIR"
+          },
+          "line": "Abort mission! Cashier smirked! Lady by avocados whispered! Whole village mocking Grug crooked sideburns!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "pop",
+          "visual": "pie_chart",
+          "visual_data": {
+            "title": "STRANGERS' THOUGHTS",
+            "slices": [
+              ["THEIR OWN ANXIETY", 99],
+              ["YOUR SHIRT STAIN", 1]
+            ]
+          },
+          "line": "Cornell psychologists tested this with an aggressive Barry Manilow T-shirt—over seventy-five percent of people in the room didn't even notice it existed."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "ding",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "YOU TRIPPING",
+            "right": "MY OWN REFLECTION",
+            "winner": "right"
+          },
+          "line": "Can confirm, bro—you could get abducted by an eagle right next to me and I'd still be checking my biceps in the freezer glass."
+        },
+        {
+          "speaker": "milo",
+          "pose": "shrug",
+          "expression": "smirk",
+          "sfx": "whoosh",
+          "visual": "title_card",
+          "visual_data": {
+            "headline": "YOU'RE INVISIBLE!",
+            "sub": "Until tomorrow morning..."
+          },
+          "line": "It's weirdly liberating, right up until tomorrow morning when you step outside gripped by..."
+        }
+      ]
+    },
+    {
+      "id": "S013",
+      "chapter_id": 2,
+      "day": 5,
+      "slot": "09:00 EST",
+      "title": "Finishing A Terrible Movie Just Because You Paid $14 (Sunk Cost) #shorts",
+      "hook_badge": "BRAIN GLITCH #4",
+      "palette": "crimson_alert",
+      "description": "You already lost $14. Why are you donating two irredeemable hours of your finite lifespan as a tip? #shorts #animation #psychology #sunkcost",
+      "pinned_comment": "What movie, show, or game did you hate-finish purely out of Sunk Cost stubbornness?",
+      "tags": ["shorts", "animation", "sunk cost fallacy", "psychology", "behavioral economics", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "exhausted",
+          "sfx": "thud",
+          "visual": "equation",
+          "visual_data": {
+            "left": "$14 GONE",
+            "op": "+",
+            "right": "2 HRS PAIN",
+            "result": "\"VALUE\"?!"
+          },
+          "line": "Torturing yourself through the final ninety minutes of an unwatchable garbage movie purely because you already wasted fourteen dollars and forty minutes on the first act."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "angry",
+          "sfx": "buzz",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "SUNK COST GRIP",
+            "value": "95%",
+            "label": "REFUSE TO ADMIT LOSS"
+          },
+          "line": "If Grug walk out now, fourteen dollars wasted! If Grug stay and suffer eye-bleed, fourteen dollars *used*! Caveman economics flawless!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "pointer",
+          "expression": "deadpan",
+          "sfx": "slap",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "LOSE $14 ONLY",
+            "right": "LOSE $14 + TUESDAY",
+            "winner": "left"
+          },
+          "line": "The fourteen bucks left your bank account either way. Staying is like eating poisoned shrimp so you don't waste the cocktail sauce."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "funnel",
+          "visual_data": {
+            "title": "SAME TRAP WORKS ON",
+            "steps": [
+              "BAD MOVIES",
+              "DEAD CRYPTO",
+              "TOXIC EXES"
+            ]
+          },
+          "line": "And people don't stop at movies—they keep funding doomed startups and six-year situationships using that exact shrimp logic!"
+        },
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "deadpan",
+          "sfx": "whoosh",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "FRIDAY NIGHT",
+            "points": [
+              ["20m", "This Sucks"],
+              ["80m", "Too Deep In"],
+              ["2h", "Soul Gone"]
+            ]
+          },
+          "line": "Which is the exact mental trap locking you right back into..."
+        }
+      ]
+    },
+    {
+      "id": "S014",
+      "chapter_id": 2,
+      "day": 5,
+      "slot": "14:00 EST",
+      "title": "How An $8.50 Medium Popcorn Tricks You Into Spending $9 #shorts",
+      "hook_badge": "BRAIN GLITCH #5",
+      "palette": "amber_gold",
+      "description": "Nobody on earth is supposed to buy the Medium. The Medium is a paid actor hired to make the $9 Bucket look like a heist. #shorts #animation #marketing #psychology",
+      "pinned_comment": "Where else have you spotted an obvious 'Decoy Medium' size in the wild? (Coffee shops? iPhones?)",
+      "tags": ["shorts", "animation", "decoy pricing", "marketing tricks", "psychology", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "wide_shock",
+          "sfx": "pop",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "POPCORN MENU TRAP",
+            "bars": [
+              ["SMALL $5.00", 35],
+              ["MED $8.50", 85],
+              ["LARGE $9.00", 90]
+            ]
+          },
+          "line": "Movie theaters pricing a medium popcorn at eight fifty and a large tub the size of a baby bathtub at nine dollars so you feel like Warren Buffett spending nine bucks on corn."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "manic",
+          "sfx": "kaching",
+          "visual": "price_tag",
+          "visual_data": {
+            "old": "$0.38 OF KERNELS",
+            "new": "$9.00 STEAL!",
+            "caption": "DECOY EFFECT DEPLOYED"
+          },
+          "line": "Nobody is supposed to buy the medium! The medium is a decoy wingman we planted on the menu to make nine-dollar livestock feed look like a clearance bargain!"
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "ding",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "BARGAIN DOPAMINE",
+            "value": "100%",
+            "label": "GRUG OUTSMARTED CINEMA!"
+          },
+          "line": "Only fifty cents more for twice as much yellow crunch?! Cinema manager idiot! Grug fleece theater!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "rimshot",
+          "visual": "receipt",
+          "visual_data": {
+            "title": "YOUR \"GENIUS\" DEAL",
+            "items": [
+              ["Wanted Small", "$5"],
+              ["Decoy Upgrade", "+$4"],
+              ["Stomachache", "Free"]
+            ],
+            "total": "$9"
+          },
+          "line": "You walked in wanting a five-dollar snack, spent nine dollars, and ate half a trough before the trailers ended."
+        },
+        {
+          "speaker": "milo",
+          "pose": "shrug",
+          "expression": "smirk",
+          "sfx": "whoosh",
+          "visual": "radar",
+          "visual_data": {
+            "title": "WALLET HACKED",
+            "blip": "DECOY DETECTED"
+          },
+          "line": "And every Friday night at the concession stand, your brain still falls straight for..."
+        }
+      ]
+    },
+    {
+      "id": "S015",
+      "chapter_id": 2,
+      "day": 5,
+      "slot": "19:30 EST",
+      "title": "Phantom Vibration Syndrome: Your Thigh Is Hallucinating Texts #shorts",
+      "hook_badge": "BRAIN GLITCH #6",
+      "palette": "cobalt_tech",
+      "description": "89% of smartphone owners hallucinate pocket vibrations because our nervous systems are hooked on notification roulette. #shorts #animation #psychology #tech",
+      "pinned_comment": "Have you ever felt your pocket vibrate while literally holding your phone in your hand?",
+      "tags": ["shorts", "animation", "phantom vibration", "phone addiction", "psychology", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "mind_blown",
+          "expression": "wide_shock",
+          "sfx": "buzz",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "LEFT THIGH",
+            "header": "BZZT! BZZT!",
+            "body": "Error: Phone is on the kitchen counter"
+          },
+          "line": "Swearing on your life that your phone just vibrated against your left thigh when your phone is literally sitting ten feet away on the coffee table."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "scratch",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "DOPAMINE ITCH",
+            "value": "94%",
+            "label": "MAYBE CRUSH TEXTED?!"
+          },
+          "line": "Denim seam brushed leg hair! Could be wind—OR could be urgent group-chat meme! Grug slap pocket immediately just in case!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "pointer",
+          "expression": "deadpan",
+          "sfx": "pop",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "UNDERGRAD STUDY",
+            "bars": [
+              ["NORMAL NERVES", 11],
+              ["PHANTOM BUZZERS", 89]
+            ]
+          },
+          "line": "Studies show eighty-nine percent of smartphone users hallucinate vibrations because your nervous system rewired trouser friction into a slot machine alert."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "equation",
+          "visual_data": {
+            "left": "FAKE BUZZ",
+            "op": "->",
+            "right": "CHECK SCREEN",
+            "result": "40m SCROLL"
+          },
+          "line": "Silicon Valley didn't even need a microchip implant—we trained your femoral nerve to send push notifications for free!"
+        },
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "exhausted",
+          "sfx": "whoosh",
+          "visual": "radar",
+          "visual_data": {
+            "title": "POCKET CHECK",
+            "blip": "FALSE ALARM #19"
+          },
+          "line": "Which explains why twelve times an hour you catch yourself experiencing..."
+        }
+      ]
+    },
+    {
+      "id": "S016",
+      "chapter_id": 2,
+      "day": 6,
+      "slot": "09:00 EST",
+      "title": "Staying Up Till 2:30 AM Out Of Pure Spite (Revenge Bedtime) #shorts",
+      "hook_badge": "BRAIN GLITCH #7",
+      "palette": "violet_brain",
+      "description": "All day belongs to your boss and chores, so your caveman brain steals back free time from Tomorrow You at 2 AM. #shorts #animation #sleep #relatable",
+      "pinned_comment": "What time is it where you're watching this right now, and when is your alarm set for?",
+      "tags": ["shorts", "animation", "revenge bedtime procrastination", "sleep", "psychology", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "exhausted",
+          "sfx": "pop",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "ENERGY PARADOX",
+            "points": [
+              ["3pm", "Comatose"],
+              ["11pm", "Wide Awake"],
+              ["2:30am", "Trebuchet Wiki"]
+            ]
+          },
+          "line": "Being so exhausted at 4 PM that you almost fall asleep on your keyboard, then staying awake until 2:30 AM reading Wikipedia articles about medieval siege trebuchets out of pure spite."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "angry",
+          "sfx": "slap",
+          "visual": "equation",
+          "visual_data": {
+            "left": "SLEEP NOW",
+            "op": "=",
+            "right": "INSTANT WORK",
+            "result": "NEVER SLEEP!"
+          },
+          "line": "If Grug close eyes now, time-travel straight to morning alarm and spreadsheets! Nighttime only hours Grug own! Grug watch guy restore rusty anvil!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "ding",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "PUNISH YOUR BOSS",
+            "right": "DESTROY 7AM YOU",
+            "winner": "right"
+          },
+          "line": "Psychologists call it 'revenge bedtime procrastination,' except the only person getting mugged is seven-A.M. you."
+        },
+        {
+          "speaker": "milo",
+          "pose": "panic",
+          "expression": "wide_shock",
+          "sfx": "buzz",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "ALARM CLOCK",
+            "header": "ALARM IN 3H 41M",
+            "body": "Good luck tomorrow, idiot."
+          },
+          "line": "And checking the countdown toast that says 'Alarm set for three hours and forty-one minutes' hurts worse than a kidney stone."
+        },
+        {
+          "speaker": "milo",
+          "pose": "shrug",
+          "expression": "exhausted",
+          "sfx": "whoosh",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "LESSON LEARNED?",
+            "value": "0%",
+            "label": "REPEAT TONIGHT"
+          },
+          "line": "Yet after swearing all morning you'll sleep early, tonight always ends with..."
+        }
+      ]
+    },
+    {
+      "id": "S017",
+      "chapter_id": 2,
+      "day": 6,
+      "slot": "14:00 EST",
+      "title": "The IKEA Effect: Loving Furniture You Built Backward #shorts",
+      "hook_badge": "BRAIN GLITCH #8",
+      "palette": "emerald_money",
+      "description": "Add one tiny Allen wrench and three spare wooden dowels, and your brain convinces you crooked particleboard belongs in the Louvre. #shorts #animation #psychology #ikea",
+      "pinned_comment": "How many Mystery Spare Screws were left on the carpet the last time you built furniture?",
+      "tags": ["shorts", "animation", "ikea effect", "psychology", "behavioral economics", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "smirk",
+          "sfx": "thud",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "PRO OAK SHELF",
+            "right": "MY WOBBLY BILLY",
+            "winner": "right"
+          },
+          "line": "Spending four sweaty hours assembling a particleboard nightstand backward with a tiny hex wrench and immediately deciding it's a priceless masterpiece worthy of the Louvre."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "ding",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "CRAFTSMAN PRIDE",
+            "value": "100%",
+            "label": "4 SPARE SCREWS IGNORED"
+          },
+          "line": "Drawer only open halfway and left leg tilt twelve degrees, but Grug bled knuckle for this shelf! Shelf is Grug biological son now!"
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "funnel",
+          "visual_data": {
+            "title": "CAKE MIX SECRET",
+            "steps": [
+              "REMOVE POWDER EGG",
+              "MAKE USER CRACK EGG",
+              "SALES EXPLODE"
+            ]
+          },
+          "line": "That's the IKEA Effect! Instant cake mixes flopped in the fifties until marketers forced people to crack one real egg so they'd feel like master pastry chefs!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "pop",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "VALUATION DELUSION",
+            "bars": [
+              ["BUYER OFFER", 12],
+              ["BUILDER PRICE", 88]
+            ]
+          },
+          "line": "Your brain literally mistakes wasted sweat for craftsmanship so it doesn't have to admit you suffered for junk."
+        },
+        {
+          "speaker": "milo",
+          "pose": "shrug",
+          "expression": "deadpan",
+          "sfx": "whoosh",
+          "visual": "price_tag",
+          "visual_data": {
+            "old": "$29 FLATPACK",
+            "new": "$300 ON FB MARKET",
+            "caption": "\"CUSTOM HANDCRAFTED\""
+          },
+          "line": "Which is why Harvard researchers named an entire cognitive bias after..."
+        }
+      ]
+    },
+    {
+      "id": "S018",
+      "chapter_id": 2,
+      "day": 6,
+      "slot": "19:30 EST",
+      "title": "Watching 1 YouTube Tutorial And Thinking You're An Expert #shorts",
+      "hook_badge": "BRAIN GLITCH #9",
+      "palette": "amber_gold",
+      "description": "Welcome to Peak 'Mount Stupid' on the Dunning-Kruger curve, right before your bathroom floods. #shorts #animation #psychology #dunningkruger",
+      "pinned_comment": "What DIY project humbled you off 'Mount Stupid' the fastest?",
+      "tags": ["shorts", "animation", "dunning kruger", "diy fail", "psychology", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "mind_blown",
+          "expression": "manic",
+          "sfx": "scratch",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "MOUNT STUPID ARC",
+            "points": [
+              ["4m", "Watch Video"],
+              ["12m", "Rip Out Pipe"],
+              ["14m", "Indoor Geyser"]
+            ]
+          },
+          "line": "Watching one four-minute YouTube tutorial at 1.5x speed and immediately believing you are qualified to rip every pressurized copper pipe out of your bathroom wall."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "slap",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "DUNNING-KRUGER SPIKE",
+            "bars": [
+              ["ACTUAL SKILL", 4],
+              ["CONFIDENCE", 99]
+            ]
+          },
+          "line": "Plumber want two hundred shells?! Guy in video twist wrench twice! Grug master tradesman! Stand back while Grug unscrew main valve!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "buzz",
+          "visual": "equation",
+          "visual_data": {
+            "left": "0 SKILL",
+            "op": "=",
+            "right": "0 CLUE WHY HARD",
+            "result": "INDOOR POOL"
+          },
+          "line": "Welcome to Mount Stupid on the Dunning-Kruger curve—when you know so little about a job that you don't even know how thirty things can explode."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "receipt",
+          "visual_data": {
+            "title": "EMERGENCY PLUMBER",
+            "items": [
+              ["Normal Fix", "$200"],
+              ["Fixing YOUR Fix", "$950"],
+              ["Drywall Tears", "$400"]
+            ],
+            "total": "$1550"
+          },
+          "line": "Oh, contractors charge double when the homeowner 'already started it'—it's practically a luxury yacht fund!"
+        },
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "exhausted",
+          "sfx": "whoosh",
+          "visual": "radar",
+          "visual_data": {
+            "title": "EGO CHECK",
+            "blip": "FLOOD WARNING"
+          },
+          "line": "Which is why every thousand-dollar weekend disaster starts with..."
+        }
+      ]
+    }
+  ]
+}

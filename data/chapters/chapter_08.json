@@ -1,0 +1,839 @@
+{
+  "chapter_id": 8,
+  "chapter_title": "Marketing Lies Hiding in Plain Sight",
+  "full_episode": {
+    "ep_id": "EP08",
+    "youtube_title": "9 Marketing Tricks Manipulating Your Brain Every Single Day (Animated)",
+    "thumbnail_headline": "70% AIR?!",
+    "thumbnail_sub": "9 LEGAL MARKETING LIES",
+    "thumbnail_pose": "mind_blown",
+    "intro_beats": [
+      {
+        "speaker": "milo",
+        "pose": "pointer",
+        "expression": "deadpan",
+        "sfx": "pop",
+        "visual": "title_card",
+        "visual_data": {
+          "headline": "MARKETING LIES 101",
+          "sub": "PhD psychologists vs your grocery list"
+        },
+        "line": "Welcome to Ape With WiFi. Every time you walk into a store for four-dollar milk and walk out holding thirty-eight dollars of artisanal Himalayan pretzel dust, you didn't lose self-control—you lost a rigged cage match against behavioral economists."
+      },
+      {
+        "speaker": "chadwick",
+        "pose": "smug_glasses",
+        "expression": "smirk",
+        "sfx": "kaching",
+        "visual": "price_tag",
+        "visual_data": {
+          "old": "16 OZ",
+          "new": "11.5 OZ",
+          "caption": "\"NEW SLEEK FAMILY SIZE!\""
+        },
+        "line": "Hey, we didn't shrink the cereal box, champ—we engineered a slimmer, more aerodynamic cardboard silhouette for the same low price!"
+      },
+      {
+        "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "buzz",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "BARGAIN DOPAMINE",
+            "value": "97%",
+            "label": "RED TAG MEANS VICTORY"
+          },
+          "line": "Box has shiny red sticker AND ends in ninety-nine cents! Me outsmarted corporation! Put six in cart!"
+      }
+    ],
+    "outro_beats": [
+      {
+        "speaker": "chloe",
+        "pose": "skeptic_arms",
+        "expression": "deadpan",
+        "sfx": "ding",
+        "visual": "vs_card",
+        "visual_data": {
+          "left": "MARKETING BUZZWORDS",
+          "right": "UNIT PRICE PER OUNCE",
+          "winner": "right"
+        },
+        "line": "Read the tiny price-per-ounce tag on the shelf rail, ignore every countdown clock on the internet, and remember your liver detoxes you for free."
+      },
+      {
+        "speaker": "milo",
+        "pose": "pointer",
+        "expression": "smirk",
+        "sfx": "pop",
+        "visual": "title_card",
+        "visual_data": {
+          "headline": "100% NITROGEN-FREE",
+          "sub": "Subscribe with zero shrinkflation"
+        },
+        "line": "And hit subscribe while you're here—no fake timers, no decoy tiers, and zero percent empty bag air."
+      }
+    ],
+    "description": "From chip bags that are 65% nitrogen gas to fake JavaScript countdown timers, 'Military Grade' razors built by the lowest bidder, and $95 decoy steaks designed to make $44 pasta look cheap—here are 9 marketing lies hiding in plain sight.\n\n#animation #marketing #psychology #consumerism #comedy #apewithwifi",
+    "tags": [
+      "animation",
+      "marketing lies",
+      "shrinkflation",
+      "behavioral economics",
+      "psychology",
+      "comedy",
+      "ape with wifi"
+    ]
+  },
+  "shorts": [
+    {
+      "id": "S064",
+      "chapter_id": 8,
+      "day": 22,
+      "slot": "09:00 EST",
+      "title": "How Shrinkflation Gaslights You At The Grocery Store #shorts",
+      "hook_badge": "MARKETING LIE #1",
+      "palette": "crimson_alert",
+      "description": "Your hands didn't get bigger—your peanut butter jar grew a concave dimple underneath to hide 3 missing ounces. #shorts #animation #shrinkflation",
+      "pinned_comment": "Which product's shrinkflation betrayed you the worst? Chip bags, cereal boxes, or ice cream tubs?",
+      "tags": ["shorts", "animation", "shrinkflation", "money", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "angry",
+          "sfx": "pop",
+          "visual": "pie_chart",
+          "visual_data": {
+            "title": "MODERN CHIP BAG",
+            "slices": [
+              ["Factory Nitrogen", 68],
+              ["Eleven Sad Chips", 32]
+            ]
+          },
+          "line": "Opening a six-dollar bag of chips today feels like paying luxury rent for compressed Ohio factory air with eleven tortilla shards at the bottom."
+        },
+        {
+          "speaker": "milo",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "whoosh",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "RAISING PRICE 20%",
+            "right": "SECRET BOTTOM DIMPLE",
+            "winner": "right"
+          },
+          "line": "Consumers revolt when sticker prices rise, so brands keep the jar height identical while carving a secret dome cave underneath."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "red_flag",
+          "visual_data": {
+            "title": "CORPORATE SPIN",
+            "quote": "\"Now 100 Calories Per Pack!\" (Less food)"
+          },
+          "line": "Relax, bro! That nitrogen cushion protects chip integrity, and our new 'guilt-free snack size' helps your wellness journey!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "ding",
+          "visual": "price_tag",
+          "visual_data": {
+            "old": "18 OZ ($5.49)",
+            "new": "13.5 OZ ($5.49)",
+            "caption": "33% STEALTH HIKE"
+          },
+          "line": "They deleted twenty-five percent of the food and slapped 'New Look!' over the crime scene."
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "exhausted",
+          "sfx": "rimshot",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "CHIP BAG EVOLUTION",
+            "points": [
+              ["2015", "Full"],
+              ["2026", "Half Air"],
+              ["2032", "1 Crumb"]
+            ]
+          },
+          "line": "By 2030 we'll just huff Dorito-scented oxygen straight from foil balloons, reminding you the second you rip open dinner that—"
+        }
+      ]
+    },
+    {
+      "id": "S065",
+      "chapter_id": 8,
+      "day": 22,
+      "slot": "14:00 EST",
+      "title": "Why Your Brain Still Falls For $19.99 Instead Of $20 #shorts",
+      "hook_badge": "MARKETING LIE #2",
+      "palette": "emerald_money",
+      "description": "One single penny separates $19.99 from $20.00, yet your prehistoric brain reads the first digit and throws a parade. #shorts #animation #psychology",
+      "pinned_comment": "Why does $19.99 + $7.99 shipping sound awful, while $29 with FREE shipping feels like stealing?",
+      "tags": ["shorts", "animation", "psychology", "money", "marketing"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "mind_blown",
+          "expression": "squint",
+          "sfx": "kaching",
+          "visual": "price_tag",
+          "visual_data": {
+            "old": "$20.00",
+            "new": "$19.99",
+            "caption": "SAVINGS: ONE PENNY"
+          },
+          "line": "Subtracting one single cent from twenty dollars shouldn't fool anybody over age six, yet it hijacks your wallet every afternoon."
+        },
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "deadpan",
+          "sfx": "pop",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "LEFT-DIGIT BIAS",
+            "value": "89%",
+            "label": "STOPS READING AT '1'"
+          },
+          "line": "Because we read left-to-right, your brain anchors onto the one before your prefrontal cortex finishes carrying the nine."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "buzz",
+          "visual": "equation",
+          "visual_data": {
+            "left": "$19.99",
+            "op": "=",
+            "right": "TEEN DOLLARS",
+            "result": "BASICALLY $12!"
+          },
+          "line": "Twenty dollars is scary adult money! Nineteen-ninety-nine starts with one! Practically ten bucks! Buy three!"
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "ding",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "SALES CONVERSION LIFT",
+            "bars": [
+              ["$20.00 Tag", 48],
+              ["$19.99 Charm Tag", 79]
+            ]
+          },
+          "line": "Charm pricing boosts retail volume up to twenty-four percent—all for a copper coin you wouldn't bend over to pick up!"
+        },
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "exhausted",
+          "sfx": "thud",
+          "visual": "receipt",
+          "visual_data": {
+            "title": "CHECKOUT REALITY",
+            "items": [
+              ["Item", "$19.99"],
+              ["Sales Tax", "$1.75"]
+            ],
+            "total": "$21.74"
+          },
+          "line": "Then local sales tax drags your receipt past twenty-one dollars anyway, proving once again that—"
+        }
+      ]
+    },
+    {
+      "id": "S066",
+      "chapter_id": 8,
+      "day": 22,
+      "slot": "19:30 EST",
+      "title": "Exposing Fake Website Countdown Timers (Hit Refresh!) #shorts",
+      "hook_badge": "MARKETING LIE #3",
+      "palette": "cobalt_tech",
+      "description": "'SALE ENDS IN 04:59! ONLY 2 LEFT IN STOCK!' Hit F5 in incognito mode and watch a miracle happen. #shorts #animation #scams",
+      "pinned_comment": "Have you ever panic-bought something before a timer hit zero, only to see the exact same sale the next week?",
+      "tags": ["shorts", "animation", "marketing", "tech", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "panic",
+          "expression": "wide_shock",
+          "sfx": "scratch",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "SHADY STORE",
+            "header": "03:41 REMAINING!",
+            "body": "17 people viewing this garlic press!"
+          },
+          "line": "Nothing spikes irrational panic quite like a flashing red banner screaming that seventeen strangers are fighting over your last garlic press."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "manic",
+          "sfx": "buzz",
+          "visual": "funnel",
+          "visual_data": {
+            "title": "FAKE URGENCY STACK",
+            "steps": [
+              "5-MIN CLOCK",
+              "\"2 LEFT IN STOCK!\"",
+              "SPIN-THE-WHEEL POPUP"
+            ]
+          },
+          "line": "Hurry up, king! Our midnight flash sale self-destructs in two minutes and Brenda in Toledo just added one to her cart!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "smirk",
+          "sfx": "ding",
+          "visual": "red_flag",
+          "visual_data": {
+            "title": "F5 REALITY CHECK",
+            "quote": "setInterval(resetTimer, 300000)"
+          },
+          "line": "Open a private incognito tab and hit refresh—that five-minute apocalypse magically resets to four-fifty-nine every single time."
+        },
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "deadpan",
+          "sfx": "pop",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "SCARCITY OVERRIDE",
+            "value": "94%",
+            "label": "CRITICAL THINKING MUTED"
+          },
+          "line": "Artificial scarcity short-circuits normal price comparison by convincing your panicking amygdala that five seconds of hesitation equals permanent loss."
+        },
+        {
+          "speaker": "milo",
+          "pose": "shrug",
+          "expression": "smirk",
+          "sfx": "rimshot",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "BRENDA IN TOLEDO",
+            "right": "3 LINES OF JAVASCRIPT",
+            "winner": "right"
+          },
+          "line": "Brenda in Toledo doesn't exist—she's three lines of JavaScript wearing a trench coat, deployed because—"
+        }
+      ]
+    },
+    {
+      "id": "S067",
+      "chapter_id": 8,
+      "day": 23,
+      "slot": "09:00 EST",
+      "title": "The 'UP TO 70% OFF' Store Window Trap Explained #shorts",
+      "hook_badge": "MARKETING LIE #4",
+      "palette": "amber_gold",
+      "description": "The giant red poster screamed 70% OFF. Inside, everything you actually want is full price—except one neon-green sock. #shorts #animation #shopping",
+      "pinned_comment": "Why is the ONLY item that's actually 70% off always size XXXS in radioactive traffic-cone orange?",
+      "tags": ["shorts", "animation", "shopping", "psychology", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "squint",
+          "sfx": "slap",
+          "visual": "title_card",
+          "visual_data": {
+            "headline": "ᵗᶦⁿʸ ᵘᵖ ᵗᵒ 70% OFF!",
+            "sub": "Font-size crime of the century"
+          },
+          "line": "Printing the words 'UP TO' in microscopic four-point font next to a six-foot-tall 'SEVENTY PERCENT OFF' sign should carry prison time."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "buzz",
+          "visual": "radar",
+          "visual_data": {
+            "title": "LOOT RADAR",
+            "blip": "JACKET BASICALLY FREE"
+          },
+          "line": "Giant red window numbers! Whole store practically free! Sprint inside immediately and grab that winter leather jacket!"
+        },
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "deadpan",
+          "sfx": "thud",
+          "visual": "pie_chart",
+          "visual_data": {
+            "title": "ACTUAL STORE DISCOUNTS",
+            "slices": [
+              ["Full-Price New Arrivals", 99],
+              ["1 Neon-Yellow Left Mitten", 1]
+            ]
+          },
+          "line": "Legally, retailers only need one dusty neon-chartreuse belt from 2021 marked seventy percent off in the back corner to advertise that banner storewide."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "funnel",
+          "visual_data": {
+            "title": "SUNK FOOTSTEP TRAP",
+            "steps": [
+              "LURE WITH 70% SIGN",
+              "HIDE CLEARANCE IN BACK",
+              "SELL FULL-PRICE HOODIE"
+            ]
+          },
+          "line": "Once your sneakers cross our mall threshold, sunk-cost momentum means your ego refuses to walk out empty-handed!"
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "exhausted",
+          "sfx": "rimshot",
+          "visual": "receipt",
+          "visual_data": {
+            "title": "SALE DAMAGE",
+            "items": [
+              ["Full-Price Hoodie", "$78"],
+              ["70% Off Keychain", "$3"]
+            ],
+            "total": "$81"
+          },
+          "line": "So you stroll out eighty-one dollars poorer holding a clearance rubber keychain, proving beyond doubt that—"
+        }
+      ]
+    },
+    {
+      "id": "S068",
+      "chapter_id": 8,
+      "day": 23,
+      "slot": "14:00 EST",
+      "title": "Why Milk Is Always Hidden At The Back Of Every Grocery Store #shorts",
+      "hook_badge": "MARKETING LIE #5",
+      "palette": "slate_teal",
+      "description": "Supermarkets aren't stores—they're casino mazes engineered so a $4 milk run costs $63. #shorts #animation #marketing",
+      "pinned_comment": "What's your record for 'went in for 1 item, walked out spending $___'?",
+      "tags": ["shorts", "animation", "grocerystore", "psychology", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "angry",
+          "sfx": "pop",
+          "visual": "funnel",
+          "visual_data": {
+            "title": "THE MILK GAUNTLET",
+            "steps": [
+              "BAKERY SMELL VENT",
+              "14 SNACK AISLES",
+              "MILK IN ALCATRAZ"
+            ]
+          },
+          "line": "Putting milk and eggs in the farthest back corner of every supermarket isn't bad architecture—it is a multi-billion-dollar ambush."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "CART SIZE TRICK",
+            "bars": [
+              ["1975 Cart", 35],
+              ["Modern Monster Cart", 95]
+            ]
+          },
+          "line": "We doubled shopping-cart volume so two items look lonely, blasted cinnamon vents near the door, and laid smaller floor tiles in pricey aisles so your wheels click faster and you slow down!"
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "wide_shock",
+          "sfx": "buzz",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "FORAGING INSTINCT",
+            "value": "98%",
+            "label": "EYE-LEVEL SHINY BOX"
+          },
+          "line": "Cart clicking fast! Slow down! Ooh, jalapeno waffle cones right at eyeball height! Grab two for winter survival!"
+        },
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "deadpan",
+          "sfx": "thud",
+          "visual": "receipt",
+          "visual_data": {
+            "title": "QUICK MILK RUN",
+            "items": [
+              ["Fancy Cheese", "$14"],
+              ["Gourmet Pretzels", "$49"],
+              ["Actual Milk", "$0 (Forgot)"]
+            ],
+            "total": "$63"
+          },
+          "line": "Brands literally pay slotting fees for eye-level shelves while cheap staples hide near your ankles."
+        },
+        {
+          "speaker": "milo",
+          "pose": "panic",
+          "expression": "exhausted",
+          "sfx": "scratch",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "BRAIN",
+            "header": "PARKING LOT ALERT",
+            "body": "You forgot the milk."
+          },
+          "line": "Then you drive home sixty-three dollars lighter and realize you forgot the milk, all because—"
+        }
+      ]
+    },
+    {
+      "id": "S069",
+      "chapter_id": 8,
+      "day": 23,
+      "slot": "19:30 EST",
+      "title": "Why 'Detox Cleanses' Are A Scam (You Own A Liver) #shorts",
+      "hook_badge": "MARKETING LIE #6",
+      "palette": "emerald_money",
+      "description": "Whenever an influencer tries to sell you a $64 charcoal juice to 'flush unnamed toxins,' ask them to name one single toxin. #shorts #animation #science",
+      "pinned_comment": "Ask any 'detox tea' ad WHICH specific chemical molecule it removes and watch the comment get deleted.",
+      "tags": ["shorts", "animation", "science", "scams", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "pop",
+          "visual": "red_flag",
+          "visual_data": {
+            "title": "WELLNESS BUZZWORD",
+            "quote": "\"Flushes Toxic Sludge!\" (Which ones?)"
+          },
+          "line": "Paying sixty-eight dollars for celebrity 'detox tea' to cleanse unnamed toxins is hilarious when your body already came with a built-in liver."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "manic",
+          "sfx": "kaching",
+          "visual": "equation",
+          "visual_data": {
+            "left": "LEMON WATER",
+            "op": "+",
+            "right": "LAXATIVE LEAF",
+            "result": "$68 \"CLEANSE\""
+          },
+          "line": "Bro, it's quantum alkaline activated-charcoal botanical synergy! Feel that instant three-pound cleanse?"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "ding",
+          "visual": "pie_chart",
+          "visual_data": {
+            "title": "DETOX TEA INGREDIENTS",
+            "slices": [
+              ["Dandelion Water", 55],
+              ["Senna Laxative", 45]
+            ]
+          },
+          "line": "That isn't mystical sludge leaving your aura, Chadwick—that's senna leaf giving you very expensive diarrhea."
+        },
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "squint",
+          "sfx": "whoosh",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "$68 CELERY DUST",
+            "right": "YOUR LIVER & KIDNEYS",
+            "winner": "right"
+          },
+          "line": "In actual clinical medicine, if your liver and kidneys ever stopped filtering toxins, you don't need hibiscus powder—you need an emergency ambulance."
+        },
+        {
+          "speaker": "milo",
+          "pose": "shrug",
+          "expression": "smirk",
+          "sfx": "rimshot",
+          "visual": "price_tag",
+          "visual_data": {
+            "old": "$0 TAP WATER",
+            "new": "$68 \"CLEANSE\"",
+            "caption": "SAME HYDRATION"
+          },
+          "line": "Yet slap a minimalist green leaf onto beige packaging and humans throw cash at it, proving once again that—"
+        }
+      ]
+    },
+    {
+      "id": "S070",
+      "chapter_id": 8,
+      "day": 24,
+      "slot": "09:00 EST",
+      "title": "What 'Military Grade' Actually Means (Lowest Bidder!) #shorts",
+      "hook_badge": "MARKETING LIE #7",
+      "palette": "amber_gold",
+      "description": "Civilians hear 'Military Grade' and picture Iron Man. Actual veterans hear 'Military Grade' and picture duct tape from the cheapest contractor. #shorts #animation #funny",
+      "pinned_comment": "Any veterans in the comments—what goes through your head when an ad brags that a flashlight is 'Military Grade'?",
+      "tags": ["shorts", "animation", "marketing", "militarygrade", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "smirk",
+          "sfx": "thud",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "CIVILIAN IMAGINATION",
+            "right": "LOWEST BIDDER PLASTIC",
+            "winner": "right"
+          },
+          "line": "Slapping 'Military Grade' onto a nineteen-dollar tactical phone case sounds indestructible until you ask an actual soldier what military equipment feels like."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "manic",
+          "sfx": "whoosh",
+          "visual": "title_card",
+          "visual_data": {
+            "headline": "TACTICAL RAZOR 9000",
+            "sub": "Forged from aerospace buzzwords!"
+          },
+          "line": "Machined from genuine aircraft-grade aluminum and certified to classified MIL-STD drop specs for elite backyard burger flipping!"
+        },
+        {
+          "speaker": "milo",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "pop",
+          "visual": "red_flag",
+          "visual_data": {
+            "title": "PROCUREMENT TRANSLATION",
+            "quote": "\"Cheapest factory that met minimum spec\""
+          },
+          "line": "In government defense procurement, mil-spec simply means the absolute cheapest bulk contractor bid that cleared bare-minimum survival paperwork without catching fire."
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "smirk",
+          "sfx": "ding",
+          "visual": "equation",
+          "visual_data": {
+            "left": "\"AIRCRAFT ALUMINUM\"",
+            "op": "=",
+            "right": "6061 ALLOY",
+            "result": "BIKE FRAME METAL"
+          },
+          "line": "And 'aircraft-grade aluminum' usually just means standard 6061 alloy—the exact same metal inside a folding lawn chair."
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "exhausted",
+          "sfx": "rimshot",
+          "visual": "price_tag",
+          "visual_data": {
+            "old": "$6 FLASHLIGHT",
+            "new": "$49 \"TACTICAL\"",
+            "caption": "MATTE BLACK TAX"
+          },
+          "line": "Paint any six-dollar spatula matte black and charge forty bucks extra, because nobody realizes that—"
+        }
+      ]
+    },
+    {
+      "id": "S071",
+      "chapter_id": 8,
+      "day": 24,
+      "slot": "14:00 EST",
+      "title": "Paying $6 For Bottled Water Pumped From A City Tap #shorts",
+      "hook_badge": "MARKETING LIE #8",
+      "palette": "cobalt_tech",
+      "description": "Draw a snowy mountain on a plastic bottle, omit that it came from a municipal pipe near Detroit, and mark it up 2,000%. #shorts #animation #money",
+      "pinned_comment": "Do you read the tiny 'Source: Municipal Water Supply' print on the back of bottled water?",
+      "tags": ["shorts", "animation", "water", "marketing", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "mind_blown",
+          "expression": "wide_shock",
+          "sfx": "kaching",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "PRICE PER GALLON",
+            "bars": [
+              ["Gasoline ($3.60)", 18],
+              ["Airport Bottled Water ($32)", 98]
+            ]
+          },
+          "line": "Paying five dollars for bottled water means spending roughly ten times the price of unleaded gasoline for filtered tap water in disposable plastic."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "pop",
+          "visual": "title_card",
+          "visual_data": {
+            "headline": "GLACIER PEAK PURE",
+            "sub": "*Bottled from Wichita city pipe #4"
+          },
+          "line": "Look at the snowy Alps on our label, bro! Every sip whispers pristine virgin waterfall!"
+        },
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "deadpan",
+          "sfx": "whoosh",
+          "visual": "pie_chart",
+          "visual_data": {
+            "title": "U.S. BOTTLED WATER SOURCES",
+            "slices": [
+              ["Filtered Municipal Tap", 64],
+              ["Actual Springs", 36]
+            ]
+          },
+          "line": "Nearly two-thirds of American bottled water is just municipal city water run through carbon filtration with trace salt added back."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "buzz",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "PACKAGING HYPNOSIS",
+            "value": "91%",
+            "label": "BLUE FONT TASTES COLDER"
+          },
+          "line": "Kitchen sink water boring! Square Norwegian bottle has iceberg drawing! Tastes twenty times wetter!"
+        },
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "exhausted",
+          "sfx": "thud",
+          "visual": "receipt",
+          "visual_data": {
+            "title": "COST BREAKDOWN",
+            "items": [
+              ["Actual Water", "$0.002"],
+              ["Plastic & Ad Hype", "$4.998"]
+            ],
+            "total": "$5.00"
+          },
+          "line": "You aren't buying mountain water—you're funding a plastic bottle factory with terrific graphic design, which proves that—"
+        }
+      ]
+    },
+    {
+      "id": "S072",
+      "chapter_id": 8,
+      "day": 24,
+      "slot": "19:30 EST",
+      "title": "Why Restaurants Put A $95 Steak Nobody Buys On The Menu #shorts",
+      "hook_badge": "MARKETING LIE #9",
+      "palette": "violet_brain",
+      "description": "The chef doesn't even want you to order the $95 gold-leaf tomahawk—it's just sitting there to make $42 pasta look responsible. #shorts #animation #psychology",
+      "pinned_comment": "Notice how fancy menus ALSO delete the '$' dollar signs so the numbers stop triggering financial pain?",
+      "tags": ["shorts", "animation", "psychology", "restaurants", "marketing"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "smirk",
+          "sfx": "pop",
+          "visual": "receipt",
+          "visual_data": {
+            "title": "MENU ANCHOR TRAP",
+            "items": [
+              ["Decoy Wagyu Steak", "98"],
+              ["Target Truffle Pasta", "44"],
+              ["Sad House Salad", "26"]
+            ],
+            "total": "NO $ SIGNS"
+          },
+          "line": "Putting a ninety-eight-dollar Wagyu tomahawk in the top-right box of a restaurant menu isn't meant to sell steak—it's meant to sell forty-four-dollar noodles."
+        },
+        {
+          "speaker": "milo",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "whoosh",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "PRICE ANCHORING",
+            "value": "95%",
+            "label": "$44 FEELS FRUGAL NOW"
+          },
+          "line": "Behavioral economists call this decoy anchoring: shocking your eyeballs with ninety-eight first instantly reframes overpriced flour and butter as sensible."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "red_flag",
+          "visual_data": {
+            "title": "MENU ENGINEERING",
+            "quote": "\"44\" instead of \"$44.00\" (8% higher spend)"
+          },
+          "line": "Plus we deleted every single dollar sign on the page! Cornell hospitality researchers proved naked numbers numb the pain of paying!"
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "buzz",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "98 STEAK (SCARY)",
+            "right": "44 MACARONI (GENIUS!)",
+            "winner": "right"
+          },
+          "line": "Me skipped ninety-eight-point meat! Me saved fifty-four points ordering forty-four-point truffle macaroni! Financial wizard!"
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "exhausted",
+          "sfx": "rimshot",
+          "visual": "equation",
+          "visual_data": {
+            "left": "$3 PASTA",
+            "op": "+",
+            "right": "DECOY STEAK",
+            "result": "$44 \"BARGAIN\""
+          },
+          "line": "Congratulations, you just paid forty-four bucks for three dollars of boiled wheat, all because—"
+        }
+      ]
+    }
+  ]
+}

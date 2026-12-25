@@ -1,0 +1,843 @@
+{
+  "chapter_id": 9,
+  "chapter_title": "Fake Productivity & Hustle Bro Myths",
+  "full_episode": {
+    "ep_id": "EP09",
+    "youtube_title": "9 Hustle Bro & Fake Productivity Myths Wasting Your Life (Animated)",
+    "thumbnail_headline": "3:45 AM ICE BATH?!",
+    "thumbnail_sub": "9 FAKE HUSTLE MYTHS",
+    "thumbnail_pose": "smug_glasses",
+    "intro_beats": [
+      {
+        "speaker": "milo",
+        "pose": "coffee_stare",
+        "expression": "deadpan",
+        "sfx": "pop",
+        "visual": "title_card",
+        "visual_data": {
+          "headline": "HUSTLE BRO SCIENCE",
+          "sub": "Performing work vs actually doing work"
+        },
+        "line": "Welcome to Ape With WiFi. Somewhere along the timeline, answering emails in sweatpants wasn't enough—now a twenty-two-year-old in a rented Lamborghini says you're a failure unless you dunk your skull in frozen pond water at 3:45 AM."
+      },
+      {
+        "speaker": "chadwick",
+        "pose": "smug_glasses",
+        "expression": "manic",
+        "sfx": "kaching",
+        "visual": "timeline",
+        "visual_data": {
+          "title": "CEO GRINDSET ROUTINE",
+          "points": [
+            ["3:30a", "Ice Plunge"],
+            ["5:00a", "Sun-Stare"],
+            ["10:15a", "Nap At Dad's Firm"]
+          ]
+        },
+        "line": "While you were REM-sleeping like a brokie, Milo, I red-lighted my mitochondria, manifested seven figures, and filmed twelve shirtless reels about discipline!"
+      },
+      {
+        "speaker": "chloe",
+        "pose": "skeptic_arms",
+        "expression": "deadpan",
+        "sfx": "ding",
+        "visual": "vs_card",
+        "visual_data": {
+          "left": "FILMING ROUTINES",
+          "right": "ACTUAL OUTPUT",
+          "winner": "right"
+        },
+        "line": "Notice how people doing actual deep work never have four spare hours every morning to set up tripods in their bathtub."
+      }
+    ],
+    "outro_beats": [
+      {
+        "speaker": "milo",
+        "pose": "pointer",
+        "expression": "smirk",
+        "sfx": "pop",
+        "visual": "equation",
+        "visual_data": {
+          "left": "8 HOURS SLEEP",
+          "op": "+",
+          "right": "1 UGLY TO-DO LIST",
+          "result": "99% OF SUCCESS"
+        },
+        "line": "Close your seventeen color-coded productivity dashboards, get eight hours of sleep like a normal mammal, and do the one annoying task you've been dodging since Tuesday."
+      },
+      {
+        "speaker": "milo",
+        "pose": "shrug",
+        "expression": "smirk",
+        "sfx": "ding",
+        "visual": "title_card",
+        "visual_data": {
+          "headline": "NO $997 MASTERCLASS",
+          "sub": "Just hit subscribe for free"
+        },
+        "line": "And hit subscribe—I promise never to sell you a nine-hundred-ninety-seven-dollar PDF from a leased Dubai balcony."
+      }
+    ],
+    "description": "From 4 AM ice baths filmed in 9 PM sunlight to $997 guru courses, spending 6 hours picking custom Notion icons instead of working, and 300-page self-help books that repeat one fortune cookie—here are 9 fake productivity and hustle-culture myths exposed.\n\n#animation #productivity #hustleculture #psychology #comedy #apewithwifi",
+    "tags": [
+      "animation",
+      "fake productivity",
+      "hustle culture satire",
+      "comedy",
+      "psychology",
+      "notion",
+      "ape with wifi"
+    ]
+  },
+  "shorts": [
+    {
+      "id": "S073",
+      "chapter_id": 9,
+      "day": 25,
+      "slot": "09:00 EST",
+      "title": "The Absurdity Of 4 AM Ice-Bath Hustle Routines #shorts",
+      "hook_badge": "HUSTLE MYTH #1",
+      "palette": "cobalt_tech",
+      "description": "If your morning routine takes four and a half hours before you open a single spreadsheet, you don't have a routine—you have a spa hobby. #shorts #animation #comedy",
+      "pinned_comment": "Ever check the wall clock behind a '4:00 AM grindset' influencer and see 1:30 PM sunlight outside the window?",
+      "tags": ["shorts", "animation", "morningroutine", "hustle", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "deadpan",
+          "sfx": "pop",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "INFLUENCER MORNING",
+            "points": [
+              ["3:45a", "Ice Tub"],
+              ["5:30a", "Gratitude"],
+              ["9:10a", "0 Work Done"]
+            ]
+          },
+          "line": "Waking up at 3:45 AM to submerge yourself in patio ice cubes doesn't make you a billionaire—it just makes you cold and sleepy by noon."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "manic",
+          "sfx": "slap",
+          "visual": "title_card",
+          "visual_data": {
+            "headline": "OUTWORK EVERYONE",
+            "sub": "Mouth-tape + Himalayan salt water"
+          },
+          "line": "Bro, I journaled six pages in Sanskrit, stared directly into sunrise photons, and drank raw yak butter before the competition brushed their teeth!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "smirk",
+          "sfx": "ding",
+          "visual": "red_flag",
+          "visual_data": {
+            "title": "BACKGROUND CLOCK CHECK",
+            "quote": "Microwave behind him says 2:15 PM"
+          },
+          "line": "You went to bed at 7:30 PM like a Victorian toddler, Chadwick—that's still eight hours of sleep shifted backward for clout."
+        },
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "squint",
+          "sfx": "whoosh",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "COGNITIVE PERFORMANCE",
+            "bars": [
+              ["Sleep-Deprived 4AM", 38],
+              ["Rested 8AM Human", 94]
+            ]
+          },
+          "line": "Chronobiology shows night-owl brains forced awake at 4 AM perform cognitively like someone two beers deep."
+        },
+        {
+          "speaker": "milo",
+          "pose": "shrug",
+          "expression": "exhausted",
+          "sfx": "rimshot",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "ACTUAL WORK",
+            "right": "FILMING ICE BATHS",
+            "winner": "left"
+          },
+          "line": "Yet every January millions set 3:45 alarms anyway, forgetting that—"
+        }
+      ]
+    },
+    {
+      "id": "S074",
+      "chapter_id": 9,
+      "day": 25,
+      "slot": "14:00 EST",
+      "title": "Gurus Getting Rich By Selling Courses On How To Get Rich #shorts",
+      "hook_badge": "HUSTLE MYTH #2",
+      "palette": "emerald_money",
+      "description": "If you discovered an infinite money glitch printing $50k a month passively, why are you screaming at me in a YouTube ad for $47? #shorts #animation #scams",
+      "pinned_comment": "Rule of thumb: during a gold rush, the guy bragging loudest isn't mining gold—he's selling $997 plastic shovels.",
+      "tags": ["shorts", "animation", "scams", "finance", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "skeptic_arms",
+          "expression": "squint",
+          "sfx": "scratch",
+          "visual": "funnel",
+          "visual_data": {
+            "title": "THE GURU PYRAMID",
+            "steps": [
+              "RENT LAMBO FOR $400/HR",
+              "FILM \"SECRET SYSTEM\" AD",
+              "SELL $997 DISCORD ACCESS"
+            ]
+          },
+          "line": "Whenever a teenager standing beside a rented Miami Lamborghini begs you to buy his secret wealth blueprint for forty-seven dollars, you are the blueprint."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "price_tag",
+          "visual_data": {
+            "old": "$4,997 VALUE",
+            "new": "$997 TODAY!",
+            "caption": "ONLY 3 SPOTS LEFT (LIE)"
+          },
+          "line": "Look at my Stripe dashboard, bro! I unlocked an unsaturated AI arbitrage loophole—and out of pure generosity, I'm teaching ten thousand strangers!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "ding",
+          "visual": "pie_chart",
+          "visual_data": {
+            "title": "GURU'S ACTUAL INCOME",
+            "slices": [
+              ["Selling \"How To Get Rich\" PDFs", 99],
+              ["Doing The Thing He Teaches", 1]
+            ]
+          },
+          "line": "If a hedge fund finds a real money printer, they hire lawyers to hide it—they don't buy TikTok ads."
+        },
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "deadpan",
+          "sfx": "pop",
+          "visual": "equation",
+          "visual_data": {
+            "left": "1,000 DESPERATE DUDES",
+            "op": "x",
+            "right": "$997 COURSE",
+            "result": "HIS LAMBO SCREENSHOT"
+          },
+          "line": "Then he screenshots your tuition payment as proof his secret business works to hook the next batch."
+        },
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "smirk",
+          "sfx": "rimshot",
+          "visual": "radar",
+          "visual_data": {
+            "title": "SHOVEL SELLER RADAR",
+            "blip": "100% META-GRIFT"
+          },
+          "line": "It is a perpetual-motion machine powered by desperate clicks, reminding you that—"
+        }
+      ]
+    },
+    {
+      "id": "S075",
+      "chapter_id": 9,
+      "day": 25,
+      "slot": "19:30 EST",
+      "title": "Spending 6 Hours Decorating Notion Instead Of Working #shorts",
+      "hook_badge": "HUSTLE MYTH #3",
+      "palette": "violet_brain",
+      "description": "You didn't write a single paragraph of your report, but your Second Brain habit tracker now has custom lo-fi anime headers! #shorts #animation #relatable",
+      "pinned_comment": "How many abandoned productivity apps are currently rotting on page 3 of your phone?",
+      "tags": ["shorts", "animation", "productivity", "procrastination", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "deadpan",
+          "sfx": "pop",
+          "visual": "pie_chart",
+          "visual_data": {
+            "title": "MY 6-HOUR STUDY SESSION",
+            "slices": [
+              ["Picking Pastel Emoji Icons", 95],
+              ["Actual Studying", 5]
+            ]
+          },
+          "line": "Spending five hours building an aesthetic pastel Notion dashboard to organize a twenty-minute assignment is just procrastination wearing a tuxedo."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "buzz",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "FAKE ACCOMPLISHMENT",
+            "value": "97%",
+            "label": "DOPAMINE WITHOUT EFFORT"
+          },
+          "line": "Actual essay hard and scary! Color-coding custom folder tags easy and shiny! Press dopamine button—we practically graduated with honors!"
+        },
+        {
+          "speaker": "milo",
+          "pose": "skeptic_arms",
+          "expression": "squint",
+          "sfx": "whoosh",
+          "visual": "equation",
+          "visual_data": {
+            "left": "ANXIETY",
+            "op": "+",
+            "right": "$29 TEMPLATE",
+            "result": "PRODUCTIVE ILLUSION"
+          },
+          "line": "Psychologists call this productive procrastination: your brain dodges failure anxiety by substituting harmless meta-work that feels vaguely responsible."
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "smirk",
+          "sfx": "ding",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "18-LINKED DATABASES",
+            "right": "UGLY PAPER STICKY NOTE",
+            "winner": "right"
+          },
+          "line": "Every productive person you actually admire uses a crumpled yellow notepad with three crossed-out verbs."
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "exhausted",
+          "sfx": "thud",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "CLOCK",
+            "header": "11:58 PM DEADLINE",
+            "body": "0 words written. Dashboard looks sick."
+          },
+          "line": "Meanwhile it's midnight, my essay document is completely blank, and reality reminds me the hard way that—"
+        }
+      ]
+    },
+    {
+      "id": "S076",
+      "chapter_id": 9,
+      "day": 26,
+      "slot": "09:00 EST",
+      "title": "How The Pomodoro Timer Turns Into 5m Work, 55m Break #shorts",
+      "hook_badge": "HUSTLE MYTH #4",
+      "palette": "crimson_alert",
+      "description": "The Italian tomato timer promised 25 minutes of laser focus and a 5-minute break. Your caveman brain flipped the ratio. #shorts #animation #funny",
+      "pinned_comment": "Who else writes ONE email title and goes 'whew, I earned a quick 45-minute YouTube reward'?",
+      "tags": ["shorts", "animation", "studying", "adhd", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "smirk",
+          "sfx": "ding",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "OFFICIAL POMODORO (25/5)",
+            "right": "MY POMODORO (4/56)",
+            "winner": "right"
+          },
+          "line": "Starting a twenty-five-minute Pomodoro focus timer sounds genius until you reward yourself with a forty-eight-minute TikTok sabbatical for opening Google Docs."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "buzz",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "ACTUAL FOCUS BLOCK",
+            "points": [
+              ["0:00", "Type Title"],
+              ["0:03", "Check Timer"],
+              ["0:04", "Snack Break!"]
+            ]
+          },
+          "line": "We typed whole document title AND picked Times New Roman! Brain exhausted! Deserve little five-minute phone treat!"
+        },
+        {
+          "speaker": "milo",
+          "pose": "panic",
+          "expression": "wide_shock",
+          "sfx": "scratch",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "CONTEXT SWITCH COST",
+            "value": "23 MIN",
+            "label": "REFOCUS PENALTY"
+          },
+          "line": "UC Irvine researchers found that checking an algorithmic feed during a short break takes twenty-three minutes of cognitive residue to recover from."
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "thud",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "BREAK DOPAMINE SPIKE",
+            "bars": [
+              ["Spreadsheet", 8],
+              ["5-Min Reels Scroll", 99]
+            ]
+          },
+          "line": "Taking a phone break during deep work is like eating cake between pushups—your brain refuses to go back."
+        },
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "exhausted",
+          "sfx": "rimshot",
+          "visual": "title_card",
+          "visual_data": {
+            "headline": "RESTART AT 3:00 PM",
+            "sub": "(Wait, it's 3:02—make it 4:00)"
+          },
+          "line": "Oh look, it's 2:03, better wait for an even 3:00 PM to try again, proving once again that—"
+        }
+      ]
+    },
+    {
+      "id": "S077",
+      "chapter_id": 9,
+      "day": 26,
+      "slot": "14:00 EST",
+      "title": "Dropshipping Expectation vs Garage Full Of Plastic Junk #shorts",
+      "hook_badge": "HUSTLE MYTH #5",
+      "palette": "amber_gold",
+      "description": "Step 1: Mark up a $2 AliExpress garlic chopper to $39. Step 2: Spend $800 on Facebook ads to make two sales and three chargebacks. #shorts #animation #business",
+      "pinned_comment": "What's the dumbest dropshipped gadget an Instagram ad ever tricked you into buying?",
+      "tags": ["shorts", "animation", "dropshipping", "money", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "deadpan",
+          "sfx": "pop",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "TIKTOK AD ($10K/DAY)",
+            "right": "-$640 AD SPEND",
+            "winner": "right"
+          },
+          "line": "Every dropshipping guru promises effortless beach money selling LED posture belts, conveniently hiding the part where Meta Ads eats your rent check."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "equation",
+          "visual_data": {
+            "left": "$2 FACTORY TOY",
+            "op": "->",
+            "right": "$39 SHOPIFY SITE",
+            "result": "\"INFINITE PROFIT!\""
+          },
+          "line": "Zero inventory, bro! Find a two-dollar Shenzhen cat-hair roller, slap a luxury logo on Shopify, and charge thirty-nine ninety-nine!"
+        },
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "exhausted",
+          "sfx": "thud",
+          "visual": "receipt",
+          "visual_data": {
+            "title": "MONTH 1 P&L",
+            "items": [
+              ["Revenue (3 Sales)", "+$119"],
+              ["Facebook Ad Burn", "-$780"],
+              ["Angry Chargebacks", "-$119"]
+            ],
+            "total": "-$780"
+          },
+          "line": "Except forty thousand other teenagers watched the same video, bidding ad costs above your entire margin while packages take six weeks by cargo ship."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "wide_shock",
+          "sfx": "buzz",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "SHOPIFY",
+            "header": "REFUND DEMANDED",
+            "body": "\"Arrived melted after 47 days!\""
+          },
+          "line": "Stripe account frozen! Angry auntie in Ohio threatening lawsuit over broken galaxy projector! Delete store!"
+        },
+        {
+          "speaker": "milo",
+          "pose": "shrug",
+          "expression": "smirk",
+          "sfx": "rimshot",
+          "visual": "pie_chart",
+          "visual_data": {
+            "title": "WHO MADE MONEY",
+            "slices": [
+              ["Zuckerberg & Shopify", 98],
+              ["You", 2]
+            ]
+          },
+          "line": "Turns out the only winners were Mark Zuckerberg and the guy selling the course, reminding you that—"
+        }
+      ]
+    },
+    {
+      "id": "S078",
+      "chapter_id": 9,
+      "day": 26,
+      "slot": "19:30 EST",
+      "title": "Why Every 300-Page Self-Help Book Is Just One Sentence #shorts",
+      "hook_badge": "HUSTLE MYTH #6",
+      "palette": "slate_teal",
+      "description": "Every airport business bestseller has one fortune-cookie thesis stretched across 290 pages of fake parables about Steve Jobs. #shorts #animation #books",
+      "pinned_comment": "Summarize your least favorite 300-page self-help book in 5 words or less. Go!",
+      "tags": ["shorts", "animation", "books", "selfhelp", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "deadpan",
+          "sfx": "pop",
+          "visual": "pie_chart",
+          "visual_data": {
+            "title": "320-PAGE SELF-HELP BOOK",
+            "slices": [
+              ["1 Obvious Sentence", 3],
+              ["Anecdotes About Navy SEALs", 97]
+            ]
+          },
+          "line": "Almost every airport self-help bestseller is a single post-it note of common sense padded with two hundred ninety pages of repetitive anecdotes."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "whoosh",
+          "visual": "title_card",
+          "visual_data": {
+            "headline": "THE 5-SECOND SQUIRREL",
+            "sub": "New York Times Bestseller"
+          },
+          "line": "Chapter Fourteen: What a blind barista in Zurich taught me about sleeping when tired and doing hard things first!"
+        },
+        {
+          "speaker": "milo",
+          "pose": "skeptic_arms",
+          "expression": "squint",
+          "sfx": "thud",
+          "visual": "equation",
+          "visual_data": {
+            "left": "BLOG POST",
+            "op": "+",
+            "right": "PUBLISHER 70K WORD RULE",
+            "result": "$28 HARDCOVER FLUFF"
+          },
+          "line": "Publishers can't charge twenty-eight dollars for a three-paragraph pamphlet, so authors invent acronyms like G.R.I.T. and re-explain chapter one eleven times."
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "ding",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "SELF-HELP BUYERS",
+            "bars": [
+              ["Bought Book #14", 96],
+              ["Finished Chapter 3", 11]
+            ]
+          },
+          "line": "People don't buy self-help #12 for new information—they buy the temporary dopamine hit of feeling fixed."
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "smirk",
+          "sfx": "rimshot",
+          "visual": "red_flag",
+          "visual_data": {
+            "title": "TL;DR SPOILER",
+            "quote": "\"Put down your phone and go to sleep.\""
+          },
+          "line": "Read the table of contents in the bookstore and save twenty-eight bucks, because—"
+        }
+      ]
+    },
+    {
+      "id": "S079",
+      "chapter_id": 9,
+      "day": 27,
+      "slot": "09:00 EST",
+      "title": "Multitasking Is Just Ruining 3 Things At The Same Time #shorts",
+      "hook_badge": "HUSTLE MYTH #7",
+      "palette": "violet_brain",
+      "description": "Answering Slack during a Zoom meeting while drafting an email isn't high performance—it drops your active IQ lower than pulling an all-nighter. #shorts #animation #science",
+      "pinned_comment": "Have you ever typed a word from the podcast you were listening to straight into an email to your boss?",
+      "tags": ["shorts", "animation", "psychology", "work", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "mind_blown",
+          "expression": "wide_shock",
+          "sfx": "scratch",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "MULTITASK IQ DROP",
+            "value": "-15 PTS",
+            "label": "WORSE THAN ALL-NIGHTER"
+          },
+          "line": "Bragging on your resume that you're an elite multitasker just means you've mastered ruining three separate projects simultaneously at half speed."
+        },
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "deadpan",
+          "sfx": "pop",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "PARALLEL PROCESSING",
+            "right": "FRANTIC TAB-THRASHING",
+            "winner": "right"
+          },
+          "line": "Neurologically, human brains cannot run two language tasks in parallel—you're just rapid-fire context-switching and burning glucose on every jump."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "buzz",
+          "visual": "equation",
+          "visual_data": {
+            "left": "TRUE-CRIME PODCAST",
+            "op": "+",
+            "right": "CLIENT EMAIL",
+            "result": "\"REGARDS, THE MURDERER\""
+          },
+          "line": "Listen to murder podcast, answer Slack, AND write budget spreadsheet! Wait—why did me just email boss 'hide body in trunk'?"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "ding",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "TASK COMPLETION TIME",
+            "bars": [
+              ["1 Task At A Time", 40],
+              ["3 Open Tabs At Once", 92]
+            ]
+          },
+          "line": "Stanford studies found heavy multitaskers are actually the slowest at filtering irrelevant distractions."
+        },
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "exhausted",
+          "sfx": "thud",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "BROWSER",
+            "header": "74 TABS OPEN",
+            "body": "Laptop fan sounds like a Boeing 737"
+          },
+          "line": "Close seventy-three of those browser tabs before your skull overheats, since nobody admits that—"
+        }
+      ]
+    },
+    {
+      "id": "S080",
+      "chapter_id": 9,
+      "day": 27,
+      "slot": "14:00 EST",
+      "title": "Startup Networking Events: 40 Broke 'Founders' Pitching Each Other #shorts",
+      "hook_badge": "HUSTLE MYTH #8",
+      "palette": "amber_gold",
+      "description": "Forty guys in quarter-zip vests holding lukewarm seltzers, all claiming to be pre-revenue AI founders waiting for someone rich to walk in. #shorts #animation #startups",
+      "pinned_comment": "Translation guide: 'Stealth-Mode Pre-Revenue Founder' = unemployed with a Canva logo.",
+      "tags": ["shorts", "animation", "startups", "corporate", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "pop",
+          "visual": "pie_chart",
+          "visual_data": {
+            "title": "NETWORKING MIXER ROOM",
+            "slices": [
+              ["Broke \"Stealth CEOs\"", 99],
+              ["Actual Investors", 1]
+            ]
+          },
+          "line": "Paying thirty dollars to attend a downtown entrepreneur networking mixer usually puts you in a room where forty broke founders try to invoice each other."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "whoosh",
+          "visual": "red_flag",
+          "visual_data": {
+            "title": "LINKEDIN BIO DECODER",
+            "quote": "\"Founder @ Stealth AI | Ex-Uber Passenger\""
+          },
+          "line": "Scan my QR business card, king! We're building Uber-for-spreadsheets in stealth mode—let's hop on a synergy call!"
+        },
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "squint",
+          "sfx": "scratch",
+          "visual": "radar",
+          "visual_data": {
+            "title": "SHOULDER-PAST STARE",
+            "blip": "SCANNING FOR RICHER GUY"
+          },
+          "line": "Halfway through every handshake, their eyeballs scan over your left clavicle hunting for somebody wearing a pricier Patagonia vest."
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "smirk",
+          "sfx": "ding",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "COLD MIXER QR CODES",
+            "right": "BUILDING USEFUL STUFF",
+            "winner": "right"
+          },
+          "line": "Real mentors meet you because you shipped something impressive—not because you cornered them near the shrimp platter."
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "exhausted",
+          "sfx": "rimshot",
+          "visual": "receipt",
+          "visual_data": {
+            "title": "MIXER ROI",
+            "items": [
+              ["Ticket + Parking", "$48"],
+              ["Useful Contacts", "0"],
+              ["Spam Newsletters", "39"]
+            ],
+            "total": "PAIN"
+          },
+          "line": "Now thirty-nine strangers email me their Substack every Tuesday morning, proving once again that—"
+        }
+      ]
+    },
+    {
+      "id": "S081",
+      "chapter_id": 9,
+      "day": 27,
+      "slot": "19:30 EST",
+      "title": "'Passive Income' Hustles That Take 80 Hours A Week #shorts",
+      "hook_badge": "HUSTLE MYTH #9",
+      "palette": "emerald_money",
+      "description": "Quit your miserable 9-to-5 job for another boss so you can work 24/7 restocking vending machines for $19 profit! #shorts #animation #finance",
+      "pinned_comment": "My favorite hustle quote: 'I escaped my 40-hour 9-to-5! Now I work 95 hours a week and answer customer DMs at funerals!'",
+      "tags": ["shorts", "animation", "passiveincome", "money", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "angry",
+          "sfx": "slap",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "\"PASSIVE\" MYTH",
+            "right": "2AM VENDING REPAIR",
+            "winner": "right"
+          },
+          "line": "Calling a side hustle 'passive income' when it requires eighty hours a week of unpaid customer service is the greatest linguistic scam on social media."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "manic",
+          "sfx": "kaching",
+          "visual": "funnel",
+          "visual_data": {
+            "title": "\"EASY\" PASSIVE STACK",
+            "steps": [
+              "BUY 4 VENDING MACHINES",
+              "LAUNCH AIRBNB ARBITRAGE",
+              "SELL AI COLORING BOOKS"
+            ]
+          },
+          "line": "Escape the rat race, bro! Buy three laundromat claw machines and make money while you sleep!"
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "wide_shock",
+          "sfx": "buzz",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "AIRBNB GUEST (2:40 AM)",
+            "header": "TOILET OVERFLOWING",
+            "body": "Also a raccoon ate the Wi-Fi router"
+          },
+          "line": "Why phone screaming at three in morning?! Coin slot jammed with chewed gum and wholesale Cheetos melted in trunk!"
+        },
+        {
+          "speaker": "milo",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "pop",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "TRUE PASSIVE INCOME",
+            "bars": [
+              ["Index Funds (Needs Capital)", 95],
+              ["TikTok Side Hustles", 4]
+            ]
+          },
+          "line": "Economically, the only genuinely passive income comes from owning boring capital assets—everything else is just a second job with worse benefits."
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "exhausted",
+          "sfx": "rimshot",
+          "visual": "equation",
+          "visual_data": {
+            "left": "$38 PROFIT",
+            "op": "/",
+            "right": "60 HOURS WORK",
+            "result": "$0.63 PER HOUR"
+          },
+          "line": "Congrats on escaping your 9-to-5 to earn sixty-three cents an hour round-the-clock, which only confirms that—"
+        }
+      ]
+    }
+  ]
+}

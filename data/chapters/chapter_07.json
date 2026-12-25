@@ -1,0 +1,828 @@
+{
+  "chapter_id": 7,
+  "chapter_title": "Social Awkwardness & Human Micro-Panics",
+  "full_episode": {
+    "ep_id": "EP07",
+    "youtube_title": "9 Tiny Social Interactions That Trigger Full Caveman Panic (Animated)",
+    "thumbnail_headline": "YOU TOO?!",
+    "thumbnail_sub": "9 DAILY MICRO-PANICS",
+    "thumbnail_pose": "panic",
+    "intro_beats": [
+      {
+        "speaker": "milo",
+        "pose": "coffee_stare",
+        "expression": "deadpan",
+        "sfx": "pop",
+        "visual": "title_card",
+        "visual_data": {
+          "headline": "HUMAN MICRO-PANICS",
+          "sub": "Sabertooth adrenaline for elevator rides"
+        },
+        "line": "Welcome back to Ape With WiFi. Evolution spent three hundred thousand years wiring your nervous system to dodge apex predators, and today you wasted all of that cortisol because a waiter told you to enjoy your burrito."
+      },
+      {
+        "speaker": "grug",
+        "pose": "caveman_buttons",
+        "expression": "manic",
+        "sfx": "buzz",
+        "visual": "brain_meter",
+        "visual_data": {
+          "title": "THREAT LEVEL",
+          "value": "99%",
+          "label": "STRANGER MADE EYE CONTACT"
+        },
+        "line": "Taco man spoke unexpected syllable! Dump adrenaline into bloodstream! Sweat through hoodie! Fake own death immediately!"
+      },
+      {
+        "speaker": "chloe",
+        "pose": "skeptic_arms",
+        "expression": "deadpan",
+        "sfx": "ding",
+        "visual": "vs_card",
+        "visual_data": {
+          "left": "ACTUAL DANGER",
+          "right": "MILD AWKWARDNESS",
+          "winner": "right"
+        },
+        "line": "Nobody within four zip codes remembers what you did five minutes ago, Milo, yet you are still lying awake mourning a handshake from 2017."
+      }
+    ],
+    "outro_beats": [
+      {
+        "speaker": "milo",
+        "pose": "pointer",
+        "expression": "exhausted",
+        "sfx": "whoosh",
+        "visual": "pie_chart",
+        "visual_data": {
+          "title": "DAILY CALORIE BURN",
+          "slices": [
+            ["Walking", 12],
+            ["Acting Normal In Public", 88]
+          ]
+        },
+        "line": "So the next time you catch yourself pretending to read an urgent email inside your own calculator app just to avoid nodding at a neighbor, take comfort knowing every other primate on Earth is faking it too."
+      },
+      {
+        "speaker": "milo",
+        "pose": "shrug",
+        "expression": "smirk",
+        "sfx": "ding",
+        "visual": "title_card",
+        "visual_data": {
+          "headline": "SUBSCRIBE ZERO-CONTACT",
+          "sub": "No small talk required"
+        },
+        "line": "Hit subscribe down below—it requires zero eye contact, nobody asks how your weekend was, and you cannot accidentally tell the button 'you too.'"
+      }
+    ],
+    "description": "Why does walking out of a store without buying anything make you act like an international diamond smuggler? Why do you tip a barber 30% right after he gives you the medieval friar haircut? Here are 9 everyday social micro-panics explained by a sleep-deprived doodle and his caveman brain.\n\nChapters include: Saying 'You Too' to the waiter, waving back at the wrong person, the 40-foot door-hold hostage jog, elevator calculator texting, and hearing your own cursed voice on recording.\n\n#animation #psychology #comedy #socialanxiety #apewithwifi",
+    "tags": [
+      "animation",
+      "comedy",
+      "social awkwardness",
+      "psychology",
+      "introvert humor",
+      "micro panics",
+      "ape with wifi"
+    ]
+  },
+  "shorts": [
+    {
+      "id": "S055",
+      "chapter_id": 7,
+      "day": 19,
+      "slot": "09:00 EST",
+      "title": "Why Saying 'You Too' To A Waiter Ruins Your Whole Week #shorts",
+      "hook_badge": "MICRO-PANIC #1",
+      "palette": "crimson_alert",
+      "description": "Your mouth autopiloted two syllables and now you can never eat at that taco spot again. Here is why your brain treats minor verbal typos like felonies. #shorts #animation #relatable",
+      "pinned_comment": "What's the worst 'You too!' you've ever dropped? (Gate agent saying 'have a nice flight' destroyed me.)",
+      "tags": ["shorts", "animation", "comedy", "awkward", "psychology"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "panic",
+          "expression": "wide_shock",
+          "sfx": "scratch",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "SHAME OVERLOAD",
+            "value": "100%",
+            "label": "FATAL AUTOPILOT"
+          },
+          "line": "Telling a waiter 'you too' right after he says 'enjoy your enchiladas' legally forces your soul to vacate your body on the spot."
+        },
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "deadpan",
+          "sfx": "pop",
+          "visual": "equation",
+          "visual_data": {
+            "left": "HAVE A GOOD...",
+            "op": "+",
+            "right": "LAZY BRAIN",
+            "result": "\"YOU TOO!\""
+          },
+          "line": "Psychologists call this a cognitive script misfire—your brain predicted 'have a nice night,' pre-loaded a polite reply, and pulled the trigger early."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "buzz",
+          "visual": "radar",
+          "visual_data": {
+            "title": "TRIBE EXILE RADAR",
+            "blip": "PACK BAGS NOW"
+          },
+          "line": "We invited soup man to eat our enchiladas! Shame unbearable! Crawl into ventilation duct and start new life in Mongolia!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "thud",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "WHO ACTUALLY CARES",
+            "bars": [
+              ["The Waiter", 1],
+              ["You At 3:14 AM", 99]
+            ]
+          },
+          "line": "He hears that seventeen times a shift and already forgot your face, Milo."
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "exhausted",
+          "sfx": "rimshot",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "RECOVERY TIMELINE",
+            "points": [
+              ["0s", "Sweat"],
+              ["4y", "Cringe"],
+              ["Death", "Peace"]
+            ]
+          },
+          "line": "Doesn't matter, that restaurant is dead to me forever, simply because—"
+        }
+      ]
+    },
+    {
+      "id": "S056",
+      "chapter_id": 7,
+      "day": 19,
+      "slot": "14:00 EST",
+      "title": "The Pain Of Waving Back At Someone Waving Behind You #shorts",
+      "hook_badge": "MICRO-PANIC #2",
+      "palette": "amber_gold",
+      "description": "Nothing humbles the human ego faster than enthusiastically waving at a complete stranger meant for Jessica six feet behind you. #shorts #animation #comedy",
+      "pinned_comment": "Do you commit to the fake hair-scratch save, or just keep walking into oncoming traffic?",
+      "tags": ["shorts", "animation", "funny", "socialanxiety", "psychology"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "wide_shock",
+          "sfx": "slap",
+          "visual": "title_card",
+          "visual_data": {
+            "headline": "STOLEN WAVE",
+            "sub": "Ego assassinated in 0.4 seconds"
+          },
+          "line": "Waving back with a giant Golden Retriever grin at someone who was actually waving at the girl behind you is peak psychological warfare."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "buzz",
+          "visual": "funnel",
+          "visual_data": {
+            "title": "EMERGENCY SAVE",
+            "steps": [
+              "ABORT WAVE",
+              "SMOOTH HAIR",
+              "CHECK FAKE WATCH"
+            ]
+          },
+          "line": "Abort! Abort! Pretend hand was swatting invisible wasp or slicking back hair like cool 1950s greaser!"
+        },
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "squint",
+          "sfx": "whoosh",
+          "visual": "pie_chart",
+          "visual_data": {
+            "title": "THE HAIR-SLICK SAVE",
+            "slices": [
+              ["People Fooled", 0],
+              ["Extra Secondhand Pity", 100]
+            ]
+          },
+          "line": "Your spotlight-effect brain assumes fifty bystanders just filmed your humiliation in 4K slow motion."
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "smirk",
+          "sfx": "ding",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "FAKE HAIR SCRATCH",
+            "right": "OWNING THE WAVE",
+            "winner": "right"
+          },
+          "line": "The fake hair-scratch fools zero living humans—especially when you're wearing a winter beanie."
+        },
+        {
+          "speaker": "milo",
+          "pose": "panic",
+          "expression": "exhausted",
+          "sfx": "scratch",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "DIGNITY REMAINING",
+            "value": "-14%",
+            "label": "WITNESSES DETECTED"
+          },
+          "line": "Yet the next time someone raises a palm across a crowded parking lot, you forget the hard lesson that—"
+        }
+      ]
+    },
+    {
+      "id": "S057",
+      "chapter_id": 7,
+      "day": 19,
+      "slot": "19:30 EST",
+      "title": "When Someone Holds The Door From 40 Feet Away #shorts",
+      "hook_badge": "MICRO-PANIC #3",
+      "palette": "slate_teal",
+      "description": "Holding a door from three zip codes away isn't chivalry—it's non-consensual cardio. Meet the awkward half-jog shuffle. #shorts #animation #funny",
+      "pinned_comment": "Are you doing the awkward penguin jog or maintaining slow eye-contact dominance?",
+      "tags": ["shorts", "animation", "humor", "relatable", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "angry",
+          "sfx": "thud",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "DOOR HOLD ZONE",
+            "bars": [
+              ["Polite (6 ft)", 20],
+              ["Hostage Situation (40 ft)", 98]
+            ]
+          },
+          "line": "Holding a glass door open for someone forty-five feet away is not kindness—it is non-consensual cardio."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "ding",
+          "visual": "red_flag",
+          "visual_data": {
+            "title": "PASSIVE POWER MOVE",
+            "quote": "\"Take your time, champ!\" (Stares)"
+          },
+          "line": "Hey buddy, no rush! I'll just stand here leaning like a polite gargoyle while you perform that weird knees-together toddler trot!"
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "buzz",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "RECIPROCITY GUILT",
+            "value": "96%",
+            "label": "MUST SHUFFLE FASTER"
+          },
+          "line": "Stranger did unrequested favor! Social debt activated! Move legs faster while keeping upper torso completely rigid!"
+        },
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "exhausted",
+          "sfx": "whoosh",
+          "visual": "equation",
+          "visual_data": {
+            "left": "FAKE JOG",
+            "op": "+",
+            "right": "OUT OF BREATH",
+            "result": "CROAKED \"THANKS\""
+          },
+          "line": "You burn twelve calories doing a fake hustle-shuffle that isn't actually faster than walking, then wheeze 'appreciate ya' at his elbow."
+        },
+        {
+          "speaker": "milo",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "pop",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "CHIVALRY",
+            "right": "CARDIO EXTORTION",
+            "winner": "right"
+          },
+          "line": "And worst of all, there's a second set of lobby doors right behind him, proving once again that—"
+        }
+      ]
+    },
+    {
+      "id": "S058",
+      "chapter_id": 7,
+      "day": 20,
+      "slot": "09:00 EST",
+      "title": "Why Leaving A Store Without Buying Anything Feels Illegal #shorts",
+      "hook_badge": "MICRO-PANIC #4",
+      "palette": "violet_brain",
+      "description": "You didn't steal a single Tic-Tac, yet the second you walk toward the exit empty-handed, you start acting like Ocean's Eleven. #shorts #animation #psychology",
+      "pinned_comment": "Why do we always keep our hands awkwardly visible outside our pockets when walking past the sensors?!",
+      "tags": ["shorts", "animation", "psychology", "funny", "awkward"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "panic",
+          "expression": "squint",
+          "sfx": "scratch",
+          "visual": "radar",
+          "visual_data": {
+            "title": "FAKE GUILT RADAR",
+            "blip": "0 ITEMS STOLEN"
+          },
+          "line": "Walking out of a pharmacy without buying anything somehow turns an innocent citizen into the world's worst undercover jewel thief."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "wide_shock",
+          "sfx": "buzz",
+          "visual": "funnel",
+          "visual_data": {
+            "title": "INNOCENT WALK PROTOCOL",
+            "steps": [
+              "HANDS OUT OF POCKETS",
+              "FORGET HOW KNEES WORK",
+              "SWEAT AT GUARD"
+            ]
+          },
+          "line": "Security guard glanced near us! Hold empty palms at shoulder height! Whisper loudly 'guess they don't carry my toothpaste' to ceiling camera!"
+        },
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "deadpan",
+          "sfx": "pop",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "ILLUSION OF TRANSPARENCY",
+            "value": "93%",
+            "label": "ACTING SUSPICIOUSLY INNOCENT"
+          },
+          "line": "Psychologists call this the illusion of transparency: the harder you consciously perform innocence, the more robotic and sketchy your posture becomes."
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "ding",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "SECURITY GUARD",
+            "header": "CURRENT THOUGHT",
+            "body": "42 minutes until lunch break"
+          },
+          "line": "Actual shoplifters stroll out casually; only innocent people buy a three-dollar pack of gum as freedom ransom."
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "exhausted",
+          "sfx": "kaching",
+          "visual": "receipt",
+          "visual_data": {
+            "title": "COWARD TAX",
+            "items": [
+              ["Mint Gum", "$2.99"],
+              ["Not Looking Sketchy", "$0.00"]
+            ],
+            "total": "$2.99"
+          },
+          "line": "Which is why I own fourteen unopened packs of spearmint gum, all because—"
+        }
+      ]
+    },
+    {
+      "id": "S059",
+      "chapter_id": 7,
+      "day": 20,
+      "slot": "14:00 EST",
+      "title": "Saying 'I Love It!' Right After The Barber Ruins Your Life #shorts",
+      "hook_badge": "MICRO-PANIC #5",
+      "palette": "crimson_alert",
+      "description": "He gave you the 14th-century peasant bowl cut, spun the mirror around, and you still smiled and tipped 25%. #shorts #animation #barber",
+      "pinned_comment": "Be honest: have you EVER actually told a barber you hated the haircut in the chair?",
+      "tags": ["shorts", "animation", "comedy", "haircut", "relatable"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "mind_blown",
+          "expression": "wide_shock",
+          "sfx": "slap",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "REFERENCE PHOTO",
+            "right": "MEDIEVAL MONK",
+            "winner": "right"
+          },
+          "line": "Watching a barber shave two inches past your hairline while you sit silently under a nylon cape is the ultimate test of human cowardice."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "whoosh",
+          "visual": "title_card",
+          "visual_data": {
+            "headline": "THE BACK MIRROR",
+            "sub": "0.5 seconds to inspect your ruin"
+          },
+          "line": "Boom! Blended you up crispy, king—what do we think of the back?"
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "buzz",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "CONFRONTATION FEAR",
+            "value": "100%",
+            "label": "LIE THEN CRY IN CAR"
+          },
+          "line": "We look like peeled thumb! Do NOT anger man holding sharp scissors! Smile wide, say 'super clean, bro,' and tip thirty percent!"
+        },
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "deadpan",
+          "sfx": "kaching",
+          "visual": "ipad_tip",
+          "visual_data": {
+            "title": "TIP YOUR DESTROYER?",
+            "opt1": "25%",
+            "opt2": "35%",
+            "opt3": "BUY A HAT"
+          },
+          "line": "Agreeableness bias makes confrontation feel physically costlier than wearing a baseball cap indoors for the next six weeks."
+        },
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "exhausted",
+          "sfx": "rimshot",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "POST-CUT GRIEF",
+            "points": [
+              ["Chair", "\"Love it!\""],
+              ["Car", "Silence"],
+              ["Shower", "Denial"]
+            ]
+          },
+          "line": "So you pay forty-eight dollars to mourn in your Honda Civic, proving that—"
+        }
+      ]
+    },
+    {
+      "id": "S060",
+      "chapter_id": 7,
+      "day": 20,
+      "slot": "19:30 EST",
+      "title": "The Awkward Sidewalk Salsa Dance With A Stranger #shorts",
+      "hook_badge": "MICRO-PANIC #6",
+      "palette": "cobalt_tech",
+      "description": "You step left. They step left. You step right. Congratulations, you are now legally married on a public sidewalk. #shorts #animation #funny",
+      "pinned_comment": "How many synchronized sidesteps before someone says the cursed line: 'Shall we dance?'",
+      "tags": ["shorts", "animation", "comedy", "awkward", "relatable"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "panic",
+          "expression": "wide_shock",
+          "sfx": "scratch",
+          "visual": "equation",
+          "visual_data": {
+            "left": "STEP LEFT",
+            "op": "+",
+            "right": "THEY STEP LEFT",
+            "result": "HOSTAGE TANGO"
+          },
+          "line": "Getting locked in a synchronized left-right sidewalk shuffle with an oncoming stranger turns a Tuesday commute into non-consensual ballroom dancing."
+        },
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "deadpan",
+          "sfx": "pop",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "DODGE PROBABILITY",
+            "bars": [
+              ["Normal Walk", 95],
+              ["Mirrored Panic Loop", 100]
+            ]
+          },
+          "line": "Human reaction latency sits around two hundred milliseconds, meaning two polite brains mirror each other's correction at the exact same tick."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "buzz",
+          "visual": "radar",
+          "visual_data": {
+            "title": "COLLISION COURSE",
+            "blip": "3 JUKES DEEP"
+          },
+          "line": "Left blocked! Right blocked! Left again! Whatever you do, do NOT let middle-aged accountant say 'thanks for the dance!'"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "smirk",
+          "sfx": "ding",
+          "visual": "title_card",
+          "visual_data": {
+            "headline": "THE CHEAT CODE",
+            "sub": "Stare past their left shoulder"
+          },
+          "line": "Look five feet past the shoulder you intend to pass—pedestrians subconsciously steer away from your eye line."
+        },
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "exhausted",
+          "sfx": "thud",
+          "visual": "red_flag",
+          "visual_data": {
+            "title": "WORST OUTCOME",
+            "quote": "\"Heh, shall we dance?\""
+          },
+          "line": "Forget to look early, though, and you'll stare straight into their eyeballs, reminding you the hard way that—"
+        }
+      ]
+    },
+    {
+      "id": "S061",
+      "chapter_id": 7,
+      "day": 21,
+      "slot": "09:00 EST",
+      "title": "Rehearsing A 15-Second Phone Call Like A Hostage Negotiation #shorts",
+      "hook_badge": "MICRO-PANIC #7",
+      "palette": "violet_brain",
+      "description": "Texting all day? Zero sweat. Calling the dentist to move an appointment? Twenty minutes of pacing and a written screenplay. #shorts #animation #introvert",
+      "pinned_comment": "Who else paces through rooms they had no business entering the millisecond a phone call connects?",
+      "tags": ["shorts", "animation", "introvert", "phonecall", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "exhausted",
+          "sfx": "pop",
+          "visual": "pie_chart",
+          "visual_data": {
+            "title": "DENTIST CALL BREAKDOWN",
+            "slices": [
+              ["Pacing & Scripting", 96],
+              ["Actual Phone Call", 4]
+            ]
+          },
+          "line": "Spending twenty-two minutes pacing your kitchen rehearsing a twelve-second phone call to reschedule a dentist cleaning is peak modern paralysis."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "buzz",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "NOTES APP",
+            "header": "CALL SCRIPT DRAFT 4",
+            "body": "\"Hi, my name is Milo...\" (double check)"
+          },
+          "line": "No backspace button on live voice! Turn off music! Lock bedroom door! Write down own birth year so we don't freeze!"
+        },
+        {
+          "speaker": "milo",
+          "pose": "panic",
+          "expression": "wide_shock",
+          "sfx": "scratch",
+          "visual": "equation",
+          "visual_data": {
+            "left": "\"HELLO\"",
+            "op": "+",
+            "right": "\"HEY\"",
+            "result": "\"HELLOWEY!\""
+          },
+          "line": "Without facial cues, synchronous audio spikes working-memory load—so the receptionist says 'good afternoon' and you blurt 'good thank-you, this is Tuesday!'"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "ding",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "30-SECOND CALL",
+            "right": "ONLINE BOOKING PORTAL",
+            "winner": "right"
+          },
+          "line": "You literally switched dentists last year purely because the new one had an online booking button."
+        },
+        {
+          "speaker": "milo",
+          "pose": "shrug",
+          "expression": "smirk",
+          "sfx": "rimshot",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "VOICEMAIL RELIEF",
+            "value": "100%",
+            "label": "PRAY THEY DON'T PICK UP"
+          },
+          "line": "And when their portal breaks, I pray it goes straight to voicemail—because nobody wants to admit that—"
+        }
+      ]
+    },
+    {
+      "id": "S062",
+      "chapter_id": 7,
+      "day": 21,
+      "slot": "14:00 EST",
+      "title": "Scrolling The Calculator App To Look Busy In An Elevator #shorts",
+      "hook_badge": "MICRO-PANIC #8",
+      "palette": "slate_teal",
+      "description": "Zero notifications, zero signal, 100% intense focus on the Weather app for Bucharest so you don't have to stare at a stranger's ear. #shorts #animation #comedy",
+      "pinned_comment": "What's your go-to fake-busy app when you have zero notifications? Weather app, Photos, or Settings?",
+      "tags": ["shorts", "animation", "funny", "elevator", "psychology"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "squint",
+          "sfx": "pop",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "WEATHER APP",
+            "header": "REYKJAVIK, ICELAND",
+            "body": "Studying humidity like a CIA analyst"
+          },
+          "line": "Furiously scrolling your phone's Settings menu with zero cell service just to look occupied inside a silent elevator is universal human theater."
+        },
+        {
+          "speaker": "milo",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "whoosh",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "PERSONAL SPACE BUBBLE",
+            "bars": [
+              ["Comfort Zone (4 ft)", 80],
+              ["Elevator Box (9 in)", 12]
+            ]
+          },
+          "line": "Anthropologists call it civil inattention: crammed inside a six-foot metal box, your primate personal-space bubble collapses, so phones act as portable privacy shields."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "wide_shock",
+          "sfx": "buzz",
+          "visual": "funnel",
+          "visual_data": {
+            "title": "FAKE BUSY ROTATION",
+            "steps": [
+              "REFRESH DEAD INBOX",
+              "CHECK ALARM CLOCK",
+              "TYPE 80085 IN CALCULATOR"
+            ]
+          },
+          "line": "Fourteen floors left! Stare hard at battery percentage and nod thoughtfully like Wall Street billionaire closing merger!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "smirk",
+          "sfx": "ding",
+          "visual": "radar",
+          "visual_data": {
+            "title": "MIRROR WALL EXPOSED",
+            "blip": "BOTH ON CALCULATOR"
+          },
+          "line": "The mirrored elevator wall behind you is broadcasting your blank home screen to all four passengers, Milo."
+        },
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "exhausted",
+          "sfx": "thud",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "STARE AT FLOOR NUMBERS",
+            "right": "FAKE TEXTING",
+            "winner": "right"
+          },
+          "line": "Still beats accidentally locking eyes in the reflection, which only confirms that—"
+        }
+      ]
+    },
+    {
+      "id": "S063",
+      "chapter_id": 7,
+      "day": 21,
+      "slot": "19:30 EST",
+      "title": "Why Your Own Voice Sounds Disgusting On A Recording #shorts",
+      "hook_badge": "MICRO-PANIC #9",
+      "palette": "amber_gold",
+      "description": "In your head you sound like Morgan Freeman. On a voice memo you sound like a congested goblin trapped in a Pringles can. #shorts #animation #science",
+      "pinned_comment": "Did learning that the recording is how EVERYONE actually hears you all day make you feel better or 10x worse?",
+      "tags": ["shorts", "animation", "science", "psychology", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "mind_blown",
+          "expression": "wide_shock",
+          "sfx": "scratch",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "VOICE IN MY HEAD",
+            "right": "VOICE MEMO GOBLIN",
+            "winner": "right"
+          },
+          "line": "Hearing your own voice played back on someone's Instagram story feels like discovering a nasal Victorian orphan has been impersonating you since birth."
+        },
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "deadpan",
+          "sfx": "pop",
+          "visual": "equation",
+          "visual_data": {
+            "left": "AIR WAVES",
+            "op": "+",
+            "right": "SKULL BASS BOOST",
+            "result": "FAKE BARITONE"
+          },
+          "line": "When you speak aloud, your skull bones vibrate directly into your inner ear, adding a rich sub-woofer bass boost nobody else hears."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "angry",
+          "sfx": "slap",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "VOICE CONFRONTATION",
+            "value": "99%",
+            "label": "SMASH SPEAKER NOW"
+          },
+          "line": "Phone microphone broken! Me sound smooth like smoky jazz radio! Who let honking goose hijack voice memo?!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "smirk",
+          "sfx": "ding",
+          "visual": "red_flag",
+          "visual_data": {
+            "title": "BRUTAL REALITY",
+            "quote": "\"No, that's literally how you sound.\""
+          },
+          "line": "Hate to break it to you, Milo, the microphone isn't broken—that congested kazoo is what your friends tolerate daily."
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "exhausted",
+          "sfx": "rimshot",
+          "visual": "title_card",
+          "visual_data": {
+            "headline": "VOW OF SILENCE",
+            "sub": "Effective immediately"
+          },
+          "line": "I am officially communicating exclusively through nodding until retirement, simply because—"
+        }
+      ]
+    }
+  ]
+}

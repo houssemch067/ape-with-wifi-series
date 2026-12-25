@@ -1,0 +1,829 @@
+{
+  "chapter_id": 5,
+  "chapter_title": "Tech, Algorithms & Doomscroll Traps",
+  "full_episode": {
+    "ep_id": "EP05",
+    "youtube_title": "9 Tech & Algorithm Traps Hijacking Your Brain Daily (Animated)",
+    "thumbnail_headline": "4 HOURS GONE?!",
+    "thumbnail_sub": "9 TECH TRAPS OWNING YOU",
+    "thumbnail_pose": "mind_blown",
+    "intro_beats": [
+      {
+        "speaker": "milo",
+        "pose": "coffee_stare",
+        "expression": "exhausted",
+        "sfx": "pop",
+        "visual": "title_card",
+        "visual_data": {
+          "headline": "SILICON HOSTAGE",
+          "sub": "300,000-year-old ape vs. 5G"
+        },
+        "line": "Welcome to Ape With WiFi, coming to you live from three in the morning because I unlocked my phone to set an alarm and accidentally watched a man power-wash a Persian rug for forty-five minutes."
+      },
+      {
+        "speaker": "chloe",
+        "pose": "skeptic_arms",
+        "expression": "smirk",
+        "sfx": "ding",
+        "visual": "bar_chart",
+        "visual_data": {
+          "title": "FAIR FIGHT?",
+          "bars": [
+            ["YOUR WILLPOWER", 6],
+            ["PHD ENGINEERS", 99]
+          ]
+        },
+        "line": "Ten thousand Silicon Valley engineers wake up every day with one mission: making sure your thumb never stops flicking glass."
+      },
+      {
+        "speaker": "grug",
+        "pose": "caveman_buttons",
+        "expression": "manic",
+        "sfx": "buzz",
+        "visual": "brain_meter",
+        "visual_data": {
+          "title": "ATTENTION SPAN",
+          "value": "1.8s",
+          "label": "GOLDFISH WINNING"
+        },
+        "line": "Glowing rectangle give Grug tiny red berry notification! Must tap! Must scroll! Wait—why sun coming up?!"
+      }
+    ],
+    "outro_beats": [
+      {
+        "speaker": "chloe",
+        "pose": "skeptic_arms",
+        "expression": "deadpan",
+        "sfx": "pop",
+        "visual": "phone_alert",
+        "visual_data": {
+          "app": "SCREEN TIME",
+          "header": "WEEKLY REPORT",
+          "body": "Daily avg: 9h 42m (Up 18%!)"
+        },
+        "line": "Fun fact: at your current screen-time pace, you'll spend the next eleven years staring down at your lap like a hypnotized shrimp."
+      },
+      {
+        "speaker": "milo",
+        "pose": "pointer",
+        "expression": "smirk",
+        "sfx": "ding",
+        "visual": "vs_card",
+        "visual_data": {
+          "left": "RAGE SCROLLING",
+          "right": "SUBSCRIBE HERE",
+          "winner": "right"
+        },
+        "line": "Unclench your jaw, go drink a glass of actual water, and hit subscribe—at least when we hijack your algorithm, you learn why your toaster wants your home address."
+      }
+    ],
+    "description": "Have you ever unlocked your phone strictly to check the time, blacked out into a 47-minute vortex of rusty anvil restoration videos, put your phone back in your pocket, and realized you STILL don't know what time it is?\n\nIn Episode 5 of Ape With WiFi, Milo, Grug, Chadwick, and Chloe dissect 9 modern tech, UX, and algorithm traps slowly frying our ancient primate brains—from WiFi-dependent smart toasters and psychotic password rules to cookie banner dark patterns, intentional rage-bait videos, 99% cloud storage ransom, and two-factor authentication torture.\n\nSubscribe to @ApeWithWiFi for sharp hand-drawn comedy on tech satire, brain glitches, and modern survival!\n\n#animation #techsatire #doomscrolling #algorithms #psychology #comedy #apewithwifi",
+    "tags": [
+      "animation",
+      "doomscrolling",
+      "tech satire",
+      "algorithm traps",
+      "dark patterns",
+      "screen time comedy",
+      "ape with wifi",
+      "psychology animation"
+    ]
+  },
+  "shorts": [
+    {
+      "id": "S037",
+      "chapter_id": 5,
+      "day": 13,
+      "slot": "09:00 EST",
+      "title": "Unlocking Your Phone To Check The Time & Losing 47 Minutes #shorts",
+      "hook_badge": "TECH TRAP #1",
+      "palette": "cobalt_tech",
+      "description": "You pulled your phone out for 2 seconds to check the clock and woke up 47 minutes later watching hoof-trimming videos. #shorts #doomscrolling #relatable #animation",
+      "pinned_comment": "How often do you lock your phone after 20 minutes and immediately have to unlock it AGAIN because you forgot to look at the clock? ⌚💀",
+      "tags": ["shorts", "animation", "doomscrolling", "phone addiction", "funny"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "wide_shock",
+          "sfx": "scratch",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "QUICK TIME CHECK",
+            "points": [
+              ["0s", "Check Clock"],
+              ["4s", "1 Red Badge"],
+              ["47m", "Hoof Trimming"]
+            ]
+          },
+          "line": "Unlocking your phone strictly to check the time is a forty-seven-minute time portal that somehow ends with you still having zero clue what hour it is."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "pop",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "HOME SCREEN",
+            "header": "3 NEW BADGES!",
+            "body": "Shiny red circles demand thumb!"
+          },
+          "line": "Ooh, tiny red circle on screen! Grug clear badge—wait, man restoring rusty nineteen-seventy-four submarine wrench! Must see shiny finish!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "smirk",
+          "sfx": "ding",
+          "visual": "funnel",
+          "visual_data": {
+            "title": "SLOT MACHINE UX",
+            "steps": ["RED ALERT DOT", "AUTOPLAY VIDEO", "TIME BLINDNESS"]
+          },
+          "line": "That red dot uses emergency brake-light wavelengths specifically so your amygdala forgets your original errand inside half a second."
+        },
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "exhausted",
+          "sfx": "thud",
+          "visual": "equation",
+          "visual_data": {
+            "left": "CHECK CLOCK",
+            "op": "+",
+            "right": "AUTOPLAY",
+            "result": "STILL DON'T KNOW"
+          },
+          "line": "Forty minutes later you finally lock the screen, slide it into your pocket, and freeze in horror."
+        },
+        {
+          "speaker": "milo",
+          "pose": "panic",
+          "expression": "manic",
+          "sfx": "whoosh",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "SHORT-TERM RAM",
+            "value": "0%",
+            "label": "PULL PHONE OUT AGAIN"
+          },
+          "line": "You never actually read the clock, so you pull your phone right back out, forgetting that..."
+        }
+      ]
+    },
+    {
+      "id": "S038",
+      "chapter_id": 5,
+      "day": 13,
+      "slot": "14:00 EST",
+      "title": "Why Does My Toaster Need WiFi And A User Account?! #shorts",
+      "hook_badge": "TECH TRAP #2",
+      "palette": "slate_teal",
+      "description": "You just wanted warm bread at 7 AM, not a 600MB firmware update and a privacy policy for a heating coil. #shorts #smarttech #comedy #animation",
+      "pinned_comment": "What is the dumbest 'Smart WiFi' appliance you've ever seen sold in a store? Smart salt shaker? Smart toothbrush? 🍞📡",
+      "tags": ["shorts", "animation", "smart home", "tech satire", "funny"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "panic",
+          "expression": "angry",
+          "sfx": "buzz",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "iTOAST PRO",
+            "header": "FIRMWARE 4.2",
+            "body": "Bagel paused: Downloading 600MB"
+          },
+          "line": "Nothing radicalizes a peaceful citizen faster than a kitchen toaster refusing to warm a bagel until it downloads a six-hundred-megabyte firmware patch over home WiFi."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "manic",
+          "sfx": "kaching",
+          "visual": "funnel",
+          "visual_data": {
+            "title": "SMART APPLIANCE SCAM",
+            "steps": ["ADD $2 CHIP", "FORCE ACCOUNT", "SELL CRUMB DATA"]
+          },
+          "line": "Introducing ToastOS! Just create an account, verify your email, enable GPS location, and unlock Dark Rye Mode for two ninety-nine a month!"
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "wide_shock",
+          "sfx": "slap",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "1954 LEVER",
+            "right": "BLUETOOTH BREAD",
+            "winner": "left"
+          },
+          "line": "It metal box with hot wire! Why bread machine need Grug birthday and access to contacts?!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "pop",
+          "visual": "pie_chart",
+          "visual_data": {
+            "title": "WHY IT HAS WIFI",
+            "slices": [
+              ["Harvest Your Data", 92],
+              ["Better Toast", 8]
+            ]
+          },
+          "line": "Because normal toasters last twenty years, whereas cloud-connected ones become thirty-pound paperweights the day their server shuts down."
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "exhausted",
+          "sfx": "rimshot",
+          "visual": "red_flag",
+          "visual_data": {
+            "title": "ROUTER OFFLINE",
+            "quote": "\"Eat cold bread, peasant.\""
+          },
+          "line": "We put microchips inside heating coils just to get locked out of breakfast, which is why..."
+        }
+      ]
+    },
+    {
+      "id": "S039",
+      "chapter_id": 5,
+      "day": 13,
+      "slot": "19:30 EST",
+      "title": "'New Password Cannot Match Your Current Password' RAGE #shorts",
+      "hook_badge": "TECH TRAP #3",
+      "palette": "crimson_alert",
+      "description": "Websites demand a nuclear launch code just to order pizza, then hit you with the ultimate psychological insult when you click 'Forgot Password.' #shorts #passwords #relatable #animation",
+      "pinned_comment": "Does ANY rage on Earth compare to reading 'New password cannot be the same as old password' five seconds after being told it was wrong?! 🤬",
+      "tags": ["shorts", "animation", "passwords", "tech rage", "relatable"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "angry",
+          "sfx": "buzz",
+          "visual": "red_flag",
+          "visual_data": {
+            "title": "PASSWORD RULES",
+            "quote": "\"Need 1 symbol, 1 Roman numeral & blood\""
+          },
+          "line": "Ordering a twelve-dollar pizza online now requires inventing a cryptographic nuclear launch code containing an uppercase letter, a prime number, and an ancient Sumerian rune."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "scratch",
+          "visual": "radar",
+          "visual_data": {
+            "title": "SECURITY THEATER",
+            "blip": "EXPIRED IN 30 DAYS"
+          },
+          "line": "For your protection, your rewards account password must change monthly and cannot resemble any word ever spoken by mortals!"
+        },
+        {
+          "speaker": "grug",
+          "pose": "panic",
+          "expression": "manic",
+          "sfx": "slap",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "LOGIN SPIRAL",
+            "points": [
+              ["Try 1", "Wrong!"],
+              ["Try 4", "Locked Out!"],
+              ["Reset", "Same As Old!"]
+            ]
+          },
+          "line": "Grug forget weird exclamation mark! Grug click Forgot Password, type actual password—AND SITE SAY CANNOT MATCH OLD PASSWORD!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "thud",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "WHO GOT LOCKED OUT",
+            "bars": [
+              ["RUSSIAN HACKERS", 4],
+              ["ACTUAL OWNER", 99]
+            ]
+          },
+          "line": "Meanwhile that exact pizza chain leaks your unencrypted email in a data breach six weeks later anyway."
+        },
+        {
+          "speaker": "milo",
+          "pose": "mind_blown",
+          "expression": "exhausted",
+          "sfx": "rimshot",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "SANITY LEFT",
+            "value": "1%",
+            "label": "PASSWORD123!"
+          },
+          "line": "Modern cybersecurity only succeeds at locking you out of your own garlic knots, mostly because..."
+        }
+      ]
+    },
+    {
+      "id": "S040",
+      "chapter_id": 5,
+      "day": 14,
+      "slot": "09:00 EST",
+      "title": "The Biggest Lie In History: 'I Have Read The Terms' #shorts",
+      "hook_badge": "TECH TRAP #4",
+      "palette": "amber_gold",
+      "description": "Every human alive clicks 'Agree' on a 48,000-word contract in 0.3 seconds just to use a free calculator app. What did we actually sign away? #shorts #tech #comedy #animation",
+      "pinned_comment": "If companies actually enforced page 37 of their Terms & Conditions, how many kidneys would you currently owe Apple? 😂",
+      "tags": ["shorts", "animation", "terms and conditions", "comedy", "tech"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "shrug",
+          "expression": "deadpan",
+          "sfx": "pop",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "WORD COUNT",
+            "bars": [
+              ["MACBETH PLAY", 35],
+              ["FLASHLIGHT APP TOS", 98]
+            ]
+          },
+          "line": "Clicking 'I have read and agree to the Terms and Conditions' in point-two seconds is the single most unanimous perjury committed daily by the human race."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "manic",
+          "sfx": "kaching",
+          "visual": "receipt",
+          "visual_data": {
+            "title": "CLAUSE 84-B",
+            "items": [
+              ["Voice Cloned", "YES"],
+              ["No Jury Trial", "YES"],
+              ["Firstborn Soul", "OPTION"]
+            ],
+            "total": "AGREED!"
+          },
+          "line": "Buried on page forty-two of our weather app contract, you waived jury trials and named me heir to your Honda Accord!"
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "squint",
+          "sfx": "whoosh",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "SCROLL SPEED",
+            "value": "900mph",
+            "label": "FIND BLUE BUTTON"
+          },
+          "line": "Wall of tiny lawyer words boring! Grug flick thumb like helicopter until 'Accept' light up!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "ding",
+          "visual": "equation",
+          "visual_data": {
+            "left": "READ EVERY TOS",
+            "op": "=",
+            "right": "76 WORK DAYS",
+            "result": "EVERY YEAR"
+          },
+          "line": "Researchers calculated reading every privacy policy you encounter each year would literally take seventy-six full workdays."
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "smirk",
+          "sfx": "rimshot",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "LEGAL RIGHTS",
+            "right": "SOLITAIRE NOW",
+            "winner": "right"
+          },
+          "line": "Nobody reads fifty pages of Latin legalese just to play free Solitaire, which explains why..."
+        }
+      ]
+    },
+    {
+      "id": "S041",
+      "chapter_id": 5,
+      "day": 14,
+      "slot": "14:00 EST",
+      "title": "Cookie Consent Banners Are Psychological Warfare #shorts",
+      "hook_badge": "TECH TRAP #5",
+      "palette": "violet_brain",
+      "description": "Want to click 'Accept All'? Giant neon button! Want privacy? Good luck unchecking 147 tiny gray 'Legitimate Interest' switches. #shorts #privacy #ux #animation",
+      "pinned_comment": "Do you fight through the 40 tiny privacy toggles out of pure spite, or have you surrendered and started smashing 'Accept All'? 🍪",
+      "tags": ["shorts", "animation", "cookies", "dark patterns", "tech"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "panic",
+          "expression": "angry",
+          "sfx": "slap",
+          "visual": "ipad_tip",
+          "visual_data": {
+            "title": "WE VALUE PRIVACY!",
+            "opt1": "ACCEPT ALL!",
+            "opt2": "847 TOGGLES",
+            "opt3": "LEAVE SITE"
+          },
+          "line": "Opening any recipe webpage in twenty twenty-six means fighting a neon cookie pop-up engineered by psychological interrogators to wear down your will to live."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "pop",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "1-CLICK SPYING",
+            "right": "92 GRAY SWITCHES",
+            "winner": "left"
+          },
+          "line": "Hey, we respect your choice! Hit this massive glowing green button to let nine hundred ad brokers stalk you, OR manually uncheck ninety gray boxes!"
+        },
+        {
+          "speaker": "grug",
+          "pose": "facepalm",
+          "expression": "exhausted",
+          "sfx": "buzz",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "PATIENCE LEFT",
+            "value": "2%",
+            "label": "CHICKEN BURNING!"
+          },
+          "line": "Grug just need know oven temperature for chicken thigh! Fine—take Grug blood type and browsing history!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "ding",
+          "visual": "funnel",
+          "visual_data": {
+            "title": "DARK PATTERN UX",
+            "steps": ["FAKE CHOICE", "ANNOY USER", "HARVEST DATA"]
+          },
+          "line": "UX designers call it 'consent fatigue'—weaponizing friction until ninety-four percent of humans surrender their privacy for convenience."
+        },
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "deadpan",
+          "sfx": "scratch",
+          "visual": "red_flag",
+          "visual_data": {
+            "title": "842 PARTNERS",
+            "quote": "\"Legitimate Interest = Legal Stalking\""
+          },
+          "line": "They turned basic privacy laws into an obstacle course nobody has energy to finish, which is why..."
+        }
+      ]
+    },
+    {
+      "id": "S042",
+      "chapter_id": 5,
+      "day": 14,
+      "slot": "19:30 EST",
+      "title": "Two-Factor Auth Always Hits When Your Phone Is Across The Room #shorts",
+      "hook_badge": "TECH TRAP #6",
+      "palette": "slate_teal",
+      "description": "You finally got cozy under a blanket with your laptop—and your bank immediately texts a 6-digit code to your phone charging 15 feet away. #shorts #relatable #tech #animation",
+      "pinned_comment": "How many times have you given up buying something online simply because your phone or wallet was in the other room? 🛋️📱",
+      "tags": ["shorts", "animation", "2fa", "relatable", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "exhausted",
+          "sfx": "buzz",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "2FA PORTAL",
+            "header": "CODE SENT!",
+            "body": "Expires in 29s (Phone in kitchen)"
+          },
+          "line": "Two-factor authentication possesses a supernatural sixth sense that waits until you are cocooned under a warm blanket before texting a login code across the apartment."
+        },
+        {
+          "speaker": "grug",
+          "pose": "panic",
+          "expression": "wide_shock",
+          "sfx": "whoosh",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "30-SECOND SPRINT",
+            "points": [
+              ["0s", "Leave Blanket"],
+              ["18s", "Stub Toe"],
+              ["31s", "CODE EXPIRED"]
+            ]
+          },
+          "line": "Floor freezing! Grug sprint to kitchen charger, memorize six numbers, run back—AND CODE EXPIRED ONE SECOND AGO!"
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "pop",
+          "visual": "red_flag",
+          "visual_data": {
+            "title": "TRUST THIS DEVICE?",
+            "quote": "\"Checkbox does literally nothing\""
+          },
+          "line": "Go ahead, check 'Remember this device for thirty days'—we're still gonna ask you again tomorrow morning!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "smirk",
+          "sfx": "ding",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "WALK 14 FEET",
+            "right": "ABANDON TASK",
+            "winner": "right"
+          },
+          "line": "Bonus points when your phone then asks you to verify your laptop login using an authenticator app locked behind FaceID."
+        },
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "deadpan",
+          "sfx": "rimshot",
+          "visual": "radar",
+          "visual_data": {
+            "title": "COZY DETECTOR",
+            "blip": "BLANKET DETECTED"
+          },
+          "line": "I've genuinely postponed paying taxes just to stay horizontal for twenty more minutes, because..."
+        }
+      ]
+    },
+    {
+      "id": "S043",
+      "chapter_id": 5,
+      "day": 15,
+      "slot": "09:00 EST",
+      "title": "Why Influencers Say Dumb Things On Purpose (Rage-Bait) #shorts",
+      "hook_badge": "TECH TRAP #7",
+      "palette": "crimson_alert",
+      "description": "That creator didn't mispronounce 'tortilla' or boil steak in Gatorade by accident—they farmed your angry comment for free viral reach. #shorts #algorithm #psychology #animation",
+      "pinned_comment": "Have you ever typed out a 4-sentence angry correction, realized mid-sentence it was obvious rage-bait, and deleted it? 🧠",
+      "tags": ["shorts", "animation", "rage bait", "algorithm", "psychology"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "squint",
+          "sfx": "scratch",
+          "visual": "equation",
+          "visual_data": {
+            "left": "DUMB MISTAKE",
+            "op": "+",
+            "right": "YOUR ANGER",
+            "result": "4 MILLION VIEWS"
+          },
+          "line": "Watching somebody confidently deep-fry a raw steak inside a waffle iron with orange juice isn't a cooking tutorial—it's a targeted trap to harvest your outrage."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "manic",
+          "sfx": "kaching",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "ALGORITHM FUEL",
+            "bars": [
+              ["POLITE LIKES", 18],
+              ["ANGRY REPLIES", 97]
+            ]
+          },
+          "line": "Misspell one obvious word on screen and three thousand geniuses sprint to the comments to correct me while the video loops four times!"
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "angry",
+          "sfx": "buzz",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "BLOOD PRESSURE",
+            "value": "190/110",
+            "label": "SOMEONE WRONG ONLINE!"
+          },
+          "line": "HIM PRONOUNCE ESPRESSO WITH AN X! GRUG MUST TYPE PARAGRAPH EXPLAINING ITALIAN PHONETICS RIGHT NOW!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "slap",
+          "visual": "funnel",
+          "visual_data": {
+            "title": "RAGE ECONOMY",
+            "steps": ["FAKE STUPIDITY", "FREE COMMENTS", "AD PAYOUT"]
+          },
+          "line": "The algorithm cannot tell applause from disgust; every furious paragraph you type literally buys that clown a jet ski."
+        },
+        {
+          "speaker": "milo",
+          "pose": "shrug",
+          "expression": "smirk",
+          "sfx": "ding",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "CORRECT THEM",
+            "right": "SCROLL PAST",
+            "winner": "right"
+          },
+          "line": "Your desperate urge to feel smarter than a stranger is the internet's biggest cash crop, which explains why..."
+        }
+      ]
+    },
+    {
+      "id": "S044",
+      "chapter_id": 5,
+      "day": 15,
+      "slot": "14:00 EST",
+      "title": "Why Your Cloud Storage Is Permanently 99.8% Full #shorts",
+      "hook_badge": "TECH TRAP #8",
+      "palette": "emerald_money",
+      "description": "Tech giants give you just enough free gigabytes to back up 3 years of blurry parking-spot photos, then hold your email hostage for $2.99/month forever. #shorts #tech #money #animation",
+      "pinned_comment": "How many blurry accidental screenshots of your own lock screen are currently eating up your paid cloud storage? 📸😂",
+      "tags": ["shorts", "animation", "cloud storage", "tech scams", "funny"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "panic",
+          "expression": "wide_shock",
+          "sfx": "buzz",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "CLOUD STORAGE",
+            "header": "99.8% FULL!",
+            "body": "Pay $2.99/mo or lose your emails!"
+          },
+          "line": "Every phone on Earth eventually enters a permanent hostage crisis where your cloud storage sits at ninety-nine-point-eight percent full and threatens to block incoming emails."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "funnel",
+          "visual_data": {
+            "title": "DIGITAL LANDLORD",
+            "steps": ["AUTO-SYNC ALL", "HIT 15GB WALL", "RENT FOREVER"]
+          },
+          "line": "We turned auto-backup on by default five years ago! Now pay digital rent forever or delete your dog's baby photos!"
+        },
+        {
+          "speaker": "grug",
+          "pose": "coffee_stare",
+          "expression": "squint",
+          "sfx": "pop",
+          "visual": "pie_chart",
+          "visual_data": {
+            "title": "WHAT YOU STORED",
+            "slices": [
+              ["Blurry Receipts", 48],
+              ["Pocket Videos", 37],
+              ["Real Memories", 15]
+            ]
+          },
+          "line": "Grug try deleting twelve videos, bar still red! Grug no have three hours to sort nine thousand screenshots of WiFi passwords!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "thud",
+          "visual": "price_tag",
+          "visual_data": {
+            "old": "FREE 5GB",
+            "new": "$9.99/MO",
+            "caption": "2013 LIMIT IN 4K ERA"
+          },
+          "line": "Phone cameras jumped to massive four-K video files while free cloud tiers stayed frozen in twenty thirteen on purpose."
+        },
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "exhausted",
+          "sfx": "rimshot",
+          "visual": "receipt",
+          "visual_data": {
+            "title": "LIFETIME RENT",
+            "items": [
+              ["400 Lockscreens", "$36/yr"],
+              ["Parking Floors", "$36/yr"],
+              ["40 Years Total", "$2,880"]
+            ],
+            "total": "TRAPPED"
+          },
+          "line": "You're paying a monthly storage unit bill for accidental screenshots of your own pocket, all because..."
+        }
+      ]
+    },
+    {
+      "id": "S045",
+      "chapter_id": 5,
+      "day": 15,
+      "slot": "19:30 EST",
+      "title": "Autocorrect Sabotaging Serious Texts At The Worst Moment #shorts",
+      "hook_badge": "TECH TRAP #9",
+      "palette": "amber_gold",
+      "description": "Billion-dollar AI can write poetry, yet your phone keyboard still turns 'Warmest regards' to your boss into 'Warmest lizards' right as you hit send. #shorts #autocorrect #comedy #animation",
+      "pinned_comment": "Drop the single most catastrophic autocorrect typo you accidentally sent to a boss, professor, or family chat 👇💀",
+      "tags": ["shorts", "animation", "autocorrect", "texting", "funny"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "mind_blown",
+          "expression": "angry",
+          "sfx": "scratch",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "MESSAGE SENT",
+            "header": "TO: CEO BOSS",
+            "body": "\"Licking forward to meaty you!\""
+          },
+          "line": "Trillion-dollar artificial intelligence can pass medical school exams, yet your phone keyboard still swaps 'Warmest regards' to 'Warmest lizards' zero-point-one seconds before your thumb hits send."
+        },
+        {
+          "speaker": "grug",
+          "pose": "panic",
+          "expression": "manic",
+          "sfx": "slap",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "4X RETYPE BATTLE",
+            "points": [
+              ["Try 1", "Ducking"],
+              ["Try 3", "Duckling"],
+              ["Send!", "SENDS WRONG"]
+            ]
+          },
+          "line": "Grug spell REAL word right three times! Keyboard gaslight Grug into thinking 'we're' is plural of werewolf!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "smirk",
+          "sfx": "pop",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "TYPO TIMING",
+            "bars": [
+              ["CASUAL MEME CHAT", 5],
+              ["FUNERAL CONDOLENCE", 99]
+            ]
+          },
+          "line": "Meanwhile the one time you fatally misspell 'thabks' in an email subject line, autocorrect suddenly takes a smoke break."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "manic",
+          "sfx": "ding",
+          "visual": "red_flag",
+          "visual_data": {
+            "title": "PREDICTIVE CHAOS",
+            "quote": "\"Trained on your own 2am typos\""
+          },
+          "line": "Our keyboard learns directly from your own clumsy thumbs—so one typo in twenty twenty-one becomes permanent law!"
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "deadpan",
+          "sfx": "rimshot",
+          "visual": "radar",
+          "visual_data": {
+            "title": "HR MEETING",
+            "blip": "INCOMING IN 3m"
+          },
+          "line": "Nothing humbles modern humanity quite like frantically texting 'MEETING* NOT MEATY' to Human Resources, proving that..."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,842 @@
+{
+  "chapter_id": 4,
+  "chapter_title": "Money Traps Keeping You Broke",
+  "full_episode": {
+    "ep_id": "EP04",
+    "youtube_title": "9 Money Traps Quietly Keeping You Broke (Animated)",
+    "thumbnail_headline": "BROKE ON PURPOSE?!",
+    "thumbnail_sub": "9 TRAPS DRAINING YOUR BANK",
+    "thumbnail_pose": "panic",
+    "intro_beats": [
+      {
+        "speaker": "milo",
+        "pose": "coffee_stare",
+        "expression": "exhausted",
+        "sfx": "pop",
+        "visual": "title_card",
+        "visual_data": {
+          "headline": "BROKEONOMICS 101",
+          "sub": "Why payday lasts 14 minutes"
+        },
+        "line": "Welcome back to Ape With WiFi, where today we investigate how a grown adult can earn a full-time paycheck on Friday and possess eleven dollars and half a ketchup packet by Sunday night."
+      },
+      {
+        "speaker": "grug",
+        "pose": "caveman_buttons",
+        "expression": "manic",
+        "sfx": "buzz",
+        "visual": "brain_meter",
+        "visual_data": {
+          "title": "FINANCIAL IQ",
+          "value": "3%",
+          "label": "OOOH SHINY DISCOUNT"
+        },
+        "line": "Grug not bad with money! Numbers in glowing bank app fake anyway—until card make angry red beep at Taco Bell!"
+      },
+      {
+        "speaker": "chloe",
+        "pose": "skeptic_arms",
+        "expression": "deadpan",
+        "sfx": "ding",
+        "visual": "pie_chart",
+        "visual_data": {
+          "title": "WHERE PAYCHECK WENT",
+          "slices": [
+            ["Rent", 55],
+            ["Dumb Fees", 30],
+            ["Little Treats", 15]
+          ]
+        },
+        "line": "You aren't being robbed at gunpoint, Milo. You're bleeding out four dollars and ninety-nine cents at a time to traps designed specifically for impatient primates."
+      }
+    ],
+    "outro_beats": [
+      {
+        "speaker": "chadwick",
+        "pose": "smug_glasses",
+        "expression": "smirk",
+        "sfx": "kaching",
+        "visual": "price_tag",
+        "visual_data": {
+          "old": "$997",
+          "new": "4x $299",
+          "caption": "MATH IS FOR COWARDS"
+        },
+        "line": "Remember champs, you're never truly broke as long as you have three credit cards and the delusion that future-you is rich!"
+      },
+      {
+        "speaker": "milo",
+        "pose": "pointer",
+        "expression": "smirk",
+        "sfx": "ding",
+        "visual": "vs_card",
+        "visual_data": {
+          "left": "OVERDRAFT FEE",
+          "right": "SUBSCRIBE FREE",
+          "winner": "right"
+        },
+        "line": "Go audit your bank statement, cancel that forgotten gym app, and hit subscribe—because our videos remain zero dollars down with zero percent APR forever."
+      }
+    ],
+    "description": "Why does your paycheck evaporate 38 seconds after direct deposit hits? From financing a $16 burrito in 4 biweekly installments to spending $24 extra just to dodge a $4.99 shipping fee, modern retail is weaponized against your 300,000-year-old caveman brain.\n\nIn Episode 4 of Ape With WiFi, Milo, Grug, Chadwick, and Chloe break down the 9 everyday money traps silently draining your bank account—including Buy Now Cry Later math, lifestyle creep, forgotten $9.99 subscription graveyards, 2.4x food delivery markups, and emotional 'little treat' bankruptcy.\n\nSubscribe to @ApeWithWiFi for hand-drawn animated psychology, personal finance satire, and brain glitches!\n\n#animation #personalfinance #moneytraps #psychology #comedy #apewithwifi",
+    "tags": [
+      "animation",
+      "money traps",
+      "personal finance comedy",
+      "behavioral economics",
+      "why am i broke",
+      "psychology",
+      "ape with wifi",
+      "funny animation"
+    ]
+  },
+  "shorts": [
+    {
+      "id": "S028",
+      "chapter_id": 4,
+      "day": 10,
+      "slot": "09:00 EST",
+      "title": "Financing A $16 Burrito Like A 30-Year Mortgage #shorts",
+      "hook_badge": "MONEY TRAP #1",
+      "palette": "crimson_alert",
+      "description": "Buy Now, Pay Later apps have us taking out biweekly payment plans on lukewarm quesadillas. Here is how micro-installments break your brain's pain receptors. #shorts #money #psychology #animation",
+      "pinned_comment": "Be honest: what is the most embarrassingly small purchase you've ever seen offered on a 4-payment plan? 💀",
+      "tags": ["shorts", "animation", "bnpl", "money traps", "funny"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "mind_blown",
+          "expression": "wide_shock",
+          "sfx": "scratch",
+          "visual": "price_tag",
+          "visual_data": {
+            "old": "$16.00",
+            "new": "4x $4.00",
+            "caption": "BURRITO MORTGAGE"
+          },
+          "line": "Four easy installments of four dollars has officially convinced grown adults to finance a chicken burrito like it's a beachfront Victorian estate."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "funnel",
+          "visual_data": {
+            "title": "BUY NOW CRY LATER",
+            "steps": ["HIDE FULL PRICE", "4 TINY BITES", "LATE FEE TRAP"]
+          },
+          "line": "Why feel sixteen dollars of financial pain today when you can spread that regret across six weeks?"
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "buzz",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "MATH CIRCUIT",
+            "value": "0%",
+            "label": "$4 BASICALLY FREE!"
+          },
+          "line": "Four dollar nothing! Grug buy jacket, air fryer, AND extra guac! Future Grug figure it out!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "thud",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "PAYLATER",
+            "header": "4 PAYMENTS DUE",
+            "body": "You still owe $8 on digested tacos"
+          },
+          "line": "Until twelve tiny payment plans overlap on Tuesday and you default on food you digested in October."
+        },
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "exhausted",
+          "sfx": "whoosh",
+          "visual": "equation",
+          "visual_data": {
+            "left": "TINY PAYMENTS",
+            "op": "x",
+            "right": "12 APPS",
+            "result": "SURPRISE POVERTY"
+          },
+          "line": "You didn't beat the system; you just put your lunch on layaway, proving once again that..."
+        }
+      ]
+    },
+    {
+      "id": "S029",
+      "chapter_id": 4,
+      "day": 10,
+      "slot": "14:00 EST",
+      "title": "Getting A $0.50 Raise And Acting Like An Oil Baron #shorts",
+      "hook_badge": "MONEY TRAP #2",
+      "palette": "emerald_money",
+      "description": "You get a 3% raise and suddenly instant ramen is beneath your aristocratic palate. Meet lifestyle creep, the silent wealth killer. #shorts #personalfinance #comedy #animation",
+      "pinned_comment": "What was your dumbest 'I finally made it' upgrade right after getting a tiny raise? 👇",
+      "tags": ["shorts", "animation", "lifestyle creep", "finance", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "deadpan",
+          "sfx": "pop",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "AFTER A 3% RAISE",
+            "bars": [
+              ["INCOME UP", 12],
+              ["EGO SPENDING", 96]
+            ]
+          },
+          "line": "The moment your boss gives you a fifty-cent hourly raise, your brain immediately starts shopping like a nineteenth-century railroad tycoon."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "kaching",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "TAP WATER",
+            "right": "IMPORTED FIZZ",
+            "winner": "right"
+          },
+          "line": "Peasant era over! Grug only drink sparkling water harvested from Norwegian glaciers and upgrade apartment for extra closet!"
+        },
+        {
+          "speaker": "milo",
+          "pose": "shrug",
+          "expression": "wide_shock",
+          "sfx": "scratch",
+          "visual": "receipt",
+          "visual_data": {
+            "title": "NEW STANDARDS",
+            "items": [
+              ["Fancy Gym", "$140"],
+              ["Organic Berries", "$19"],
+              ["Car Lease", "$580"]
+            ],
+            "total": "$739/mo"
+          },
+          "line": "Behavioral economists call this lifestyle creep: yesterday's absurd luxury quietly mutates into today's non-negotiable survival need."
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "smirk",
+          "sfx": "slap",
+          "visual": "equation",
+          "visual_data": {
+            "left": "+$80 PAY",
+            "op": "-",
+            "right": "$400 UPGRADES",
+            "result": "RICHER YET BROKER"
+          },
+          "line": "Congrats, you make twenty grand more than three years ago and somehow have forty dollars less in savings."
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "exhausted",
+          "sfx": "rimshot",
+          "visual": "radar",
+          "visual_data": {
+            "title": "WEALTH ILLUSION",
+            "blip": "NET WORTH: $11"
+          },
+          "line": "You're still living paycheck to paycheck, just with imported Italian olive oil and crippling car payments, because..."
+        }
+      ]
+    },
+    {
+      "id": "S030",
+      "chapter_id": 4,
+      "day": 10,
+      "slot": "19:30 EST",
+      "title": "The $9.99 Subscription Graveyard Draining Your Bank #shorts",
+      "hook_badge": "MONEY TRAP #3",
+      "palette": "violet_brain",
+      "description": "Nobody goes broke from one giant purchase—you get bled dry by 14 forgotten free trials from 2022. #shorts #subscriptions #money #animation",
+      "pinned_comment": "How many subscriptions are silently billing your card right now that you haven't opened in 60+ days? 😬",
+      "tags": ["shorts", "animation", "subscriptions", "scams", "money"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "panic",
+          "expression": "wide_shock",
+          "sfx": "buzz",
+          "visual": "receipt",
+          "visual_data": {
+            "title": "AUTO-PAY GRAVEYARD",
+            "items": [
+              ["PDF App '22", "$9.99"],
+              ["Calm-ish App", "$12.99"],
+              ["StreamPlus+", "$15.99"]
+            ],
+            "total": "$214/mo"
+          },
+          "line": "Right now your checking account is funding a five-star retirement home for seven apps you haven't opened since the Queen was alive."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "manic",
+          "sfx": "kaching",
+          "visual": "funnel",
+          "visual_data": {
+            "title": "FREE TRIAL TRAP",
+            "steps": ["7 DAYS FREE!", "REQUIRE CARD", "HIDE CANCEL BUTTON"]
+          },
+          "line": "To start your free trial of our flashlight app, enter your credit card! To cancel, mail a notarized riddle to Cyprus!"
+        },
+        {
+          "speaker": "grug",
+          "pose": "shrug",
+          "expression": "squint",
+          "sfx": "pop",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "CANCEL EFFORT",
+            "value": "4%",
+            "label": "DO IT TOMORROW"
+          },
+          "line": "Only nine ninety-nine! Too many clicks to reset password right now—Grug definitely cancel next weekend!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "thud",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "YEARLY BLEED",
+            "bars": [
+              ["APPS USED", 15],
+              ["GHOST BILLS", 88]
+            ]
+          },
+          "line": "You've said 'next weekend' for nineteen straight months, paying two hundred bucks to rotate one PDF in twenty twenty-three."
+        },
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "exhausted",
+          "sfx": "scratch",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "BANK ALERT",
+            "header": "RENEWAL CHARGED",
+            "body": "AbWorkoutPro billed $14.99"
+          },
+          "line": "Entire billion-dollar corporations literally build their revenue forecasts on human laziness, which is why..."
+        }
+      ]
+    },
+    {
+      "id": "S031",
+      "chapter_id": 4,
+      "day": 11,
+      "slot": "09:00 EST",
+      "title": "Spending $24 Extra Just To Avoid $4.99 Shipping #shorts",
+      "hook_badge": "MONEY TRAP #4",
+      "palette": "amber_gold",
+      "description": "Why does paying $4.99 for shipping feel like a war crime, while buying a $24 avocado slicer to unlock 'FREE' shipping feels like genius? #shorts #shopping #psychology #animation",
+      "pinned_comment": "What useless item is sitting in your house right now ONLY because you needed $8 more for free shipping? 📦",
+      "tags": ["shorts", "animation", "free shipping", "psychology", "funny"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "angry",
+          "sfx": "slap",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "$18 + $5 SHIP",
+            "right": "$42 + FREE SHIP",
+            "winner": "right"
+          },
+          "line": "Paying four ninety-nine for shipping feels like a personal hate crime, so instead we proudly spend twenty-four extra dollars on garbage to make shipping free."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "ding",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "CART NUDGE",
+            "header": "SO CLOSE!",
+            "body": "Add $11.02 more for FREE shipping!"
+          },
+          "line": "Whoa buddy, you're eleven dollars and two cents away from free shipping! Don't throw five bucks straight in the trash!"
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "kaching",
+          "visual": "receipt",
+          "visual_data": {
+            "title": "GENIUS CART",
+            "items": [
+              ["Phone Cable", "$14"],
+              ["Banana Slicer", "$13"],
+              ["Shipping", "FREE!"]
+            ],
+            "total": "$27"
+          },
+          "line": "Grug refuse to get scammed by postman! Grug add glow-in-the-dark garlic peeler and WIN!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "buzz",
+          "visual": "equation",
+          "visual_data": {
+            "left": "SAVE $5",
+            "op": "-",
+            "right": "SPEND $13",
+            "result": "-$8 CLOWN TAX"
+          },
+          "line": "You burned eight extra dollars on plastic drawer clutter just so a cardboard box trip felt complimentary."
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "deadpan",
+          "sfx": "rimshot",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "LOSS AVERSION",
+            "value": "99%",
+            "label": "ALLERGIC TO FEES"
+          },
+          "line": "The word 'free' short-circuits three hundred thousand years of survival instinct, which explains why..."
+        }
+      ]
+    },
+    {
+      "id": "S032",
+      "chapter_id": 4,
+      "day": 11,
+      "slot": "14:00 EST",
+      "title": "Sale Math: 'I Saved $60 By Spending $140!' #shorts",
+      "hook_badge": "MONEY TRAP #5",
+      "palette": "crimson_alert",
+      "description": "Price anchoring turns a fake crossed-out price tag into pure dopamine. You didn't 'save' $60 if you never needed an inflatable kayak. #shorts #shopping #money #animation",
+      "pinned_comment": "Tag someone whose favorite financial hobby is 'saving money' by buying things on 40% clearance 😂",
+      "tags": ["shorts", "animation", "sale math", "behavioral economics", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "mind_blown",
+          "expression": "squint",
+          "sfx": "pop",
+          "visual": "price_tag",
+          "visual_data": {
+            "old": "$200",
+            "new": "$139.99",
+            "caption": "FAKE ANCHOR PRICE"
+          },
+          "line": "Slapping a fake crossed-out two-hundred-dollar tag above a hundred-forty-dollar jacket can trick any human into bragging that they just made sixty bucks."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "manic",
+          "sfx": "kaching",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "RETAIL MAGIC",
+            "points": [
+              ["Mon", "Price: $140"],
+              ["Thu", "Raise to $200"],
+              ["Fri", "30% OFF SALE!"]
+            ]
+          },
+          "line": "It's called price anchoring! Invent a scary first number, slash it in red ink, and watch shoppers sprint!"
+        },
+        {
+          "speaker": "grug",
+          "pose": "panic",
+          "expression": "wide_shock",
+          "sfx": "buzz",
+          "visual": "radar",
+          "visual_data": {
+            "title": "FOMO TIMER",
+            "blip": "ENDS IN 04:12!"
+          },
+          "line": "Flash deal end in four minutes! If Grug NOT buy inflatable kayak for studio apartment, Grug losing sixty dollars!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "slap",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "SAVED $60",
+            "right": "LOST $140",
+            "winner": "right"
+          },
+          "line": "If you wanted zero kayaks this morning, a hundred-percent discount is simply walking past the store."
+        },
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "smirk",
+          "sfx": "whoosh",
+          "visual": "equation",
+          "visual_data": {
+            "left": "RED STICKER",
+            "op": "+",
+            "right": "FAKE URGENCY",
+            "result": "EMPTY WALLET"
+          },
+          "line": "Retailers know we don't buy products anymore—we buy the emotional high of a discount, because..."
+        }
+      ]
+    },
+    {
+      "id": "S033",
+      "chapter_id": 4,
+      "day": 11,
+      "slot": "19:30 EST",
+      "title": "How Delivery Apps Turn An $11 Pad Thai Into $34 #shorts",
+      "hook_badge": "MONEY TRAP #6",
+      "palette": "slate_teal",
+      "description": "Private taxi rides for lukewarm burritos are bankrupting an entire generation. Look closely at how hidden menu markups stack before fees even start. #shorts #fooddelivery #money #animation",
+      "pinned_comment": "How many times have you built a $36 delivery cart, stared at the checkout fees in disgust, and gone to boil pasta instead? 🍝",
+      "tags": ["shorts", "animation", "food delivery", "fees", "funny"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "panic",
+          "expression": "wide_shock",
+          "sfx": "scratch",
+          "visual": "receipt",
+          "visual_data": {
+            "title": "PAD THAI RANSOM",
+            "items": [
+              ["Noodles (Marked Up)", "$16"],
+              ["Service + Air Fee", "$11"],
+              ["Driver Guilt Tip", "$7"]
+            ],
+            "total": "$34"
+          },
+          "line": "Ordering an eleven-dollar Pad Thai on a delivery app is basically hiring a private limousine for lukewarm noodles at a three-hundred-percent ransom."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "MENU PRICE SNEAK",
+            "bars": [
+              ["IN STORE", 38],
+              ["IN APP + FEES", 95]
+            ]
+          },
+          "line": "First we quietly inflate every menu item thirty percent, then slap on a 'regulatory response fee'—nobody knows what it means!"
+        },
+        {
+          "speaker": "grug",
+          "pose": "coffee_stare",
+          "expression": "exhausted",
+          "sfx": "buzz",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "WILL TO COOK",
+            "value": "1%",
+            "label": "PANTS TOO HARD"
+          },
+          "line": "Outside cold and require pants! Grug pay twenty-three extra dollars so soggy fries sit in stranger's Honda Civic!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "angry",
+          "sfx": "thud",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "DELIVERY REALITY",
+            "points": [
+              ["0m", "$34 Paid"],
+              ["52m", "2 Stops Away"],
+              ["65m", "Ice Cold Bag"]
+            ]
+          },
+          "line": "Three lazy nights a week equals five thousand dollars a year spent eating damp cardboard out of a plastic bag."
+        },
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "deadpan",
+          "sfx": "rimshot",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "10 MIN WALK",
+            "right": "$23 LAZY TAX",
+            "winner": "left"
+          },
+          "line": "Convenience fees are the single highest tax on modern exhaustion, which is why..."
+        }
+      ]
+    },
+    {
+      "id": "S034",
+      "chapter_id": 4,
+      "day": 12,
+      "slot": "09:00 EST",
+      "title": "Why Store Checkout Aisles Are A Psychological Ambush #shorts",
+      "hook_badge": "MONEY TRAP #7",
+      "palette": "cobalt_tech",
+      "description": "You survived the whole store sticking to your grocery list—and then entered the labyrinth of $6 mini beef jerky and novelty chapstick. #shorts #shopping #psychology #animation",
+      "pinned_comment": "What checkout-aisle trap gets you almost every single time? Gum, mini snacks, or random $7 cables? 🛒",
+      "tags": ["shorts", "animation", "impulse buying", "psychology", "retail"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "squint",
+          "sfx": "whoosh",
+          "visual": "funnel",
+          "visual_data": {
+            "title": "CHECKOUT GAUNTLET",
+            "steps": ["40 MIN SHOPPING", "WILLPOWER EMPTY", "$7 MINI JERKY"]
+          },
+          "line": "Surviving forty minutes in a megastore with strict discipline means nothing once they trap you inside the narrow checkout labyrinth of shiny six-dollar garbage."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "manic",
+          "sfx": "pop",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "DECISION FATIGUE",
+            "value": "97%",
+            "label": "SELF-CONTROL DEAD"
+          },
+          "line": "After saying 'no' to nine hundred aisle temptations, your prefrontal cortex is cooked—so here's keychains, Sour Patch, and tiny hot sauce!"
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "wide_shock",
+          "sfx": "ding",
+          "visual": "price_tag",
+          "visual_data": {
+            "old": "LIST: EGGS",
+            "new": "+$19 JUNK",
+            "caption": "NEED CARABINER!"
+          },
+          "line": "Line not moving! Grug bored! Oh look, miniature flashlight shaped like duck AND salted caramel almonds!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "kaching",
+          "visual": "pie_chart",
+          "visual_data": {
+            "title": "STORE PROFIT MARGIN",
+            "slices": [
+              ["Checkout Candy", 72],
+              ["Actual Milk", 28]
+            ]
+          },
+          "line": "Those two-ounce checkout snacks carry triple the profit margin of actual groceries because nobody comparison-shops trapped behind a cart."
+        },
+        {
+          "speaker": "milo",
+          "pose": "shrug",
+          "expression": "smirk",
+          "sfx": "slap",
+          "visual": "radar",
+          "visual_data": {
+            "title": "IMPULSE ZONE",
+            "blip": "+$18 AT REGISTER"
+          },
+          "line": "The exit lane is engineered to harvest your last drop of patience, proving that..."
+        }
+      ]
+    },
+    {
+      "id": "S035",
+      "chapter_id": 4,
+      "day": 12,
+      "slot": "14:00 EST",
+      "title": "The Credit Card 'Minimum Payment' Blood Debt Trap #shorts",
+      "hook_badge": "MONEY TRAP #8",
+      "palette": "crimson_alert",
+      "description": "Banks love it when you pay the $25 'minimum due'—because 29% compound interest turns one concert ticket into a multi-year mortgage. #shorts #creditcard #finance #animation",
+      "pinned_comment": "Why didn't high school teach compound APR instead of memorizing what the mitochondria does?! 😭",
+      "tags": ["shorts", "animation", "credit cards", "debt", "personal finance"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "panic",
+          "expression": "wide_shock",
+          "sfx": "buzz",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "MEGABANK",
+            "header": "BALANCE: $2,000",
+            "body": "Minimum Due: Only $35! :)"
+          },
+          "line": "Seeing a thirty-five-dollar minimum payment on a two-thousand-dollar credit card bill feels like mercy right until twenty-nine percent interest turns your weekend trip into a generational blood debt."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "MINIMUM PAY MATH",
+            "bars": [
+              ["ORIGINAL BILL", 35],
+              ["INTEREST PAID", 96]
+            ]
+          },
+          "line": "Take your sweet time, champ! Pay just the minimum and you'll finish paying off those concert tickets in twenty thirty-eight!"
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "pop",
+          "visual": "red_flag",
+          "visual_data": {
+            "title": "CAVEMAN LOGIC",
+            "quote": "\"Green checkmark mean debt happy!\""
+          },
+          "line": "App show happy confetti when Grug pay thirty-five bucks! No late fee mean Grug financially responsible!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "angry",
+          "sfx": "thud",
+          "visual": "equation",
+          "visual_data": {
+            "left": "$35 PAID",
+            "op": "-",
+            "right": "$48 INTEREST",
+            "result": "BALANCE WENT UP"
+          },
+          "line": "Thirty-two of those thirty-five dollars went straight to interest, meaning you rented your own debt for another month."
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "exhausted",
+          "sfx": "scratch",
+          "visual": "funnel",
+          "visual_data": {
+            "title": "APR QUICKSAND",
+            "steps": ["SWIPE EASY", "PAY MINIMUM", "INFINITE RENT"]
+          },
+          "line": "The minimum button isn't a helping hand—it's a subscription to staying broke forever, which explains why..."
+        }
+      ]
+    },
+    {
+      "id": "S036",
+      "chapter_id": 4,
+      "day": 12,
+      "slot": "19:30 EST",
+      "title": "Going Broke Buying 'Little Treats' For Surviving Tuesday #shorts",
+      "hook_badge": "MONEY TRAP #9",
+      "palette": "violet_brain",
+      "description": "Answered two stressful emails? Better reward yourself with an $8 iced oat matcha and a $26 candle. Welcome to emotional 'treat yourself' bankruptcy. #shorts #relatable #money #animation",
+      "pinned_comment": "What is your go-to 'I survived a minor inconvenience today' little treat? Be brutally honest ☕🥐",
+      "tags": ["shorts", "animation", "little treat", "relatable", "money"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "deadpan",
+          "sfx": "pop",
+          "visual": "equation",
+          "visual_data": {
+            "left": "1 BAD EMAIL",
+            "op": "=",
+            "right": "$9 MATCHA",
+            "result": "I DESERVE THIS"
+          },
+          "line": "Answering one passive-aggressive Slack message before noon somehow legally entitles your brain to an eight-dollar iced oat latte and a pastry for emotional damages."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "ding",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "DOPAMINE DEFICIT",
+            "value": "98%",
+            "label": "DEPLOY PASTRY!"
+          },
+          "line": "Spreadsheet scary! Boss used period instead of exclamation mark! Grug need sweet liquid and twenty-eight-dollar cedarwood candle to survive!"
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "red_flag",
+          "visual_data": {
+            "title": "MARKETING SPELL",
+            "quote": "\"It's not spending, it's self-care!\""
+          },
+          "line": "Rebrand impulse shopping as 'mental health maintenance' and people feel guilty if they DON'T swipe!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "slap",
+          "visual": "receipt",
+          "visual_data": {
+            "title": "WEEKLY COPING",
+            "items": [
+              ["5 Sad Coffees", "$42"],
+              ["3 Desk Snacks", "$36"],
+              ["1 Stress Hoodie", "$65"]
+            ],
+            "total": "$143/wk"
+          },
+          "line": "Five hundred bucks a month in micro-rewards creates financial stress that makes you buy even more little treats."
+        },
+        {
+          "speaker": "milo",
+          "pose": "shrug",
+          "expression": "exhausted",
+          "sfx": "rimshot",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "TREAT CYCLE",
+            "points": [
+              ["10am", "Work Stress"],
+              ["12pm", "$14 Treat"],
+              ["3pm", "Bank Stress"]
+            ]
+          },
+          "line": "You're bribing yourself through captivity like a zoo panda with a debit card, which is why..."
+        }
+      ]
+    }
+  ]
+}

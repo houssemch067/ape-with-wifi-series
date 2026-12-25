@@ -1,0 +1,836 @@
+{
+  "chapter_id": 6,
+  "chapter_title": "Weird History & Survival Flukes",
+  "full_episode": {
+    "ep_id": "EP06",
+    "youtube_title": "9 Bizarre History Flukes That Explain Why Humans Are Weird (Animated)",
+    "thumbnail_headline": "WE LOST TO BIRDS?!",
+    "thumbnail_sub": "9 INSANE HISTORY FLUKES",
+    "thumbnail_pose": "mind_blown",
+    "intro_beats": [
+      {
+        "speaker": "milo",
+        "pose": "pointer",
+        "expression": "deadpan",
+        "sfx": "pop",
+        "visual": "title_card",
+        "visual_data": {
+          "headline": "DUMB LUCK HISTORY",
+          "sub": "How our species barely made it"
+        },
+        "line": "Welcome to Ape With WiFi, where today we celebrate human civilization—a majestic eight-thousand-year streak of trial, error, losing machine-gun wars to flightless birds, and trading houses for flower bulbs."
+      },
+      {
+        "speaker": "grug",
+        "pose": "caveman_buttons",
+        "expression": "manic",
+        "sfx": "slap",
+        "visual": "brain_meter",
+        "visual_data": {
+          "title": "ANCIENT SCIENCE",
+          "value": "50/50",
+          "label": "LICK ROCK & SEE"
+        },
+        "line": "Grug ancestors invent medicine by eating random swamp weeds until someone stop dying! You welcome!"
+      },
+      {
+        "speaker": "chloe",
+        "pose": "skeptic_arms",
+        "expression": "smirk",
+        "sfx": "ding",
+        "visual": "timeline",
+        "visual_data": {
+          "title": "HUMAN PROGRESS",
+          "points": [
+            ["1637", "Tulip Bubble"],
+            ["1843", "Fax Machine"],
+            ["1932", "Emus Win War"]
+          ]
+        },
+        "line": "History textbooks make our ancestors sound dignified, leaving out the part where medieval doctors prescribed live polka bands for mass hysteria."
+      }
+    ],
+    "outro_beats": [
+      {
+        "speaker": "grug",
+        "pose": "shrug",
+        "expression": "smirk",
+        "sfx": "pop",
+        "visual": "equation",
+        "visual_data": {
+          "left": "PARANOIA",
+          "op": "+",
+          "right": "DUMB LUCK",
+          "result": "MODERN HUMAN"
+        },
+        "line": "Every ancestor since Ice Age survived mammoth, plague, and mystery berry just so you could cry over cold French fries!"
+      },
+      {
+        "speaker": "milo",
+        "pose": "pointer",
+        "expression": "smirk",
+        "sfx": "ding",
+        "visual": "vs_card",
+        "visual_data": {
+          "left": "GOAT ASH TEA",
+          "right": "SUBSCRIBE FREE",
+          "winner": "right"
+        },
+        "line": "Honor the thousands of paranoid cavemen who got you here by hitting subscribe—it requires zero machine guns and definitely won't poison you."
+      }
+    ],
+    "description": "How did humans figure out which wild mushrooms were delicious and which ones liquefied your liver? Why did an armed 1932 military unit lose a war to 20,000 flightless birds? And how was the fax machine patented 85 years BEFORE anyone thought to pre-slice bread?\n\nIn Episode 6 of Ape With WiFi, Milo, Grug, Chadwick, and Chloe explore 9 absurd historical flukes and evolutionary accidents—including 1637 Dutch Tulip Mania, lobsters going from illegal prison slop to $90 steakhouse luxury, Roman gladiator ash drinks, the Dancing Plague of 1518, and why natural selection deliberately bred you to overthink.\n\nSubscribe to @ApeWithWiFi for hand-drawn animated history, psychology, and evolutionary comedy!\n\n#animation #weirdhistory #historyfacts #comedy #evolution #apewithwifi",
+    "tags": [
+      "animation",
+      "weird history",
+      "funny history facts",
+      "emu war animated",
+      "tulip mania",
+      "evolutionary psychology",
+      "sam onella style",
+      "ape with wifi"
+    ]
+  },
+  "shorts": [
+    {
+      "id": "S046",
+      "chapter_id": 6,
+      "day": 16,
+      "slot": "09:00 EST",
+      "title": "How Humans Figured Out Which Mushrooms Kill You #shorts",
+      "hook_badge": "HISTORY FLUKE #1",
+      "palette": "emerald_money",
+      "description": "Every edible plant in your grocery store was discovered through thousands of years of unpaid prehistoric interns losing Russian roulette with forest fungus. #shorts #history #comedy #animation",
+      "pinned_comment": "Be real: in a caveman tribe, are you volunteering to taste the glowing purple berry or nominating your cousin? 🍄💀",
+      "tags": ["shorts", "animation", "weird history", "caveman", "funny"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "deadpan",
+          "sfx": "pop",
+          "visual": "pie_chart",
+          "visual_data": {
+            "title": "WILD MUSHROOM ODDS",
+            "slices": [
+              ["Tasty Soup", 20],
+              ["See Geometry", 25],
+              ["Instant Death", 55]
+            ]
+          },
+          "line": "Every culinary salad guide in human history exists solely because thousands of starving cavemen played lethal Russian roulette with slimy forest fungus."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "slap",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "PEER REVIEW 9000 BC",
+            "points": [
+              ["12:00", "Thog Eat Cap"],
+              ["12:14", "Thog Foam"],
+              ["12:15", "Write: NO EAT"]
+            ]
+          },
+          "line": "Cousin Thog eat brown mushroom—delicious! Thog eat slightly rounder brown mushroom—Thog argue with sky mammoth and perish!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "smirk",
+          "sfx": "ding",
+          "visual": "equation",
+          "visual_data": {
+            "left": "RAW BITTER NUT",
+            "op": "+",
+            "right": "BOIL 6 TIMES",
+            "result": "WHO TRIED #6?!"
+          },
+          "line": "Even weirder are foods like cassava or olives that stay toxic until soaked in lye—meaning somebody stubbornly kept trying after five poisonings."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "rimshot",
+          "visual": "red_flag",
+          "visual_data": {
+            "title": "FDA 10,000 BC",
+            "quote": "\"Feed it to the new guy first\""
+          },
+          "line": "We call that early R-and-D outsourcing: hand the mystery berry to the slowest hunter and take notes!"
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "smirk",
+          "sfx": "whoosh",
+          "visual": "title_card",
+          "visual_data": {
+            "headline": "RIP COUSIN THOG",
+            "sub": "Died for portobello burgers"
+          },
+          "line": "Modern fine dining is built atop a mountain of poisoned Neolithic interns, reminding us that..."
+        }
+      ]
+    },
+    {
+      "id": "S047",
+      "chapter_id": 6,
+      "day": 16,
+      "slot": "14:00 EST",
+      "title": "When 1637 Holland Traded Mansions For A Single Flower #shorts",
+      "hook_badge": "HISTORY FLUKE #2",
+      "palette": "amber_gold",
+      "description": "Think crypto and NFTs were history's dumbest bubble? In 1637, Dutch merchants traded literal canal houses for one unplanted tulip bulb. #shorts #history #economics #animation",
+      "pinned_comment": "What modern craze feels closest to 1637 Dutch men mortgaging their house for an onion-shaped flower bulb? 🌷📉",
+      "tags": ["shorts", "animation", "tulip mania", "history", "finance"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "mind_blown",
+          "expression": "wide_shock",
+          "sfx": "kaching",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "CANAL MANSION",
+            "right": "1 FLOWER BULB",
+            "winner": "right"
+          },
+          "line": "Before you mock modern crypto bros, remember that in sixteen thirty-seven grown Dutch businessmen traded entire brick mansions for a single unplanted tulip bulb."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "manic",
+          "sfx": "pop",
+          "visual": "price_tag",
+          "visual_data": {
+            "old": "1 FLOWER",
+            "new": "10x SALARY",
+            "caption": "RARE STRIPED EDITION!"
+          },
+          "line": "Bro, this isn't just dirt—it's a limited-edition Semper Augustus! Petals only go up, get in before spring!"
+        },
+        {
+          "speaker": "grug",
+          "pose": "panic",
+          "expression": "wide_shock",
+          "sfx": "slap",
+          "visual": "receipt",
+          "visual_data": {
+            "title": "SAILOR LUNCH",
+            "items": [
+              ["1 Herring Fish", "$0.05"],
+              ["1 'Onion' Eaten", "$60,000"],
+              ["Jail Sentence", "12 MOS"]
+            ],
+            "total": "OOPS"
+          },
+          "line": "One hungry sailor mistook rare bulb on merchant desk for regular onion, sliced it onto his fish, and went to prison!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "thud",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "FEB 1637 CRASH",
+            "points": [
+              ["Mon", "Worth A Farm"],
+              ["Wed", "No Buyers"],
+              ["Fri", "Worth Dirt"]
+            ]
+          },
+          "line": "Then one Tuesday in February nobody showed up to bid at a tavern auction, and flower millionaires went bankrupt inside seventy-two hours."
+        },
+        {
+          "speaker": "milo",
+          "pose": "shrug",
+          "expression": "smirk",
+          "sfx": "rimshot",
+          "visual": "equation",
+          "visual_data": {
+            "left": "1637 TULIPS",
+            "op": "=",
+            "right": "2021 NFTS",
+            "result": "SAME APE BRAIN"
+          },
+          "line": "Four centuries changed our technology without upgrading a single brain cell of greed—so..."
+        }
+      ]
+    },
+    {
+      "id": "S048",
+      "chapter_id": 6,
+      "day": 16,
+      "slot": "19:30 EST",
+      "title": "When Feeding Lobster To Prisoners Was Illegal Cruelty #shorts",
+      "hook_badge": "HISTORY FLUKE #3",
+      "palette": "crimson_alert",
+      "description": "Lobsters used to wash up in 2-foot piles and get plowed into dirt as fertilizer—until railroad marketers pulled the greatest rebrand in food history. #shorts #history #foodfacts #animation",
+      "pinned_comment": "What cheap 'garbage food' today do you think rich people will pay $95 a plate for in the year 2120? 🦞",
+      "tags": ["shorts", "animation", "lobster history", "food facts", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "wide_shock",
+          "sfx": "scratch",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "1700s PRISON SLOP",
+            "right": "2026 $95 STEAKHOUSE",
+            "winner": "right"
+          },
+          "line": "Paying ninety dollars for buttered lobster tail is hilarious once you learn colonial Massachusetts literally passed laws against feeding lobster to prisoners too often."
+        },
+        {
+          "speaker": "grug",
+          "pose": "facepalm",
+          "expression": "angry",
+          "sfx": "buzz",
+          "visual": "red_flag",
+          "visual_data": {
+            "title": "SERVANT CONTRACT",
+            "quote": "\"Max 3 giant sea bugs per week!\""
+          },
+          "line": "Ocean roaches wash up on beach in two-foot smelly piles! Only fertilizer, stray cats, and sad prisoners eat crunchy water spider!"
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "funnel",
+          "visual_data": {
+            "title": "RAILROAD REBRAND",
+            "steps": ["SERVE ON TRAINS", "INLANDERS CLUELESS", "CHARGE GOLD"]
+          },
+          "line": "Then eighteen-eighties railroads served cheap lobster to wealthy Midwest passengers who had never seen the ocean—and called it exotic coastal delicacy!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "ding",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "LUXURY MARKUP",
+            "bars": [
+              ["BUG CHANGED", 0],
+              ["PRESTIGE PRICE", 99]
+            ]
+          },
+          "line": "By World War Two it wasn't even rationed, so restaurants put white tablecloths underneath it and quintupled the price permanently."
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "smirk",
+          "sfx": "rimshot",
+          "visual": "price_tag",
+          "visual_data": {
+            "old": "FERTILIZER",
+            "new": "MARKET PRICE",
+            "caption": "MARKETING IS MAGIC"
+          },
+          "line": "Whenever a menu hides prices behind 'Market Price,' just remember why..."
+        }
+      ]
+    },
+    {
+      "id": "S049",
+      "chapter_id": 6,
+      "day": 17,
+      "slot": "09:00 EST",
+      "title": "How The Australian Military Lost A War To Flightless Birds #shorts",
+      "hook_badge": "HISTORY FLUKE #4",
+      "palette": "slate_teal",
+      "description": "In 1932, Australia deployed soldiers armed with machine guns and 10,000 rounds of ammo against 20,000 giant emus. The birds won decisively. #shorts #history #emuwar #animation",
+      "pinned_comment": "Imagine having to write the official military report explaining to Parliament that 20,000 giant chickens outmaneuvered your machine guns 💀🐦",
+      "tags": ["shorts", "animation", "emu war", "weird history", "australia"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "mind_blown",
+          "expression": "wide_shock",
+          "sfx": "scratch",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "ROYAL ARTILLERY",
+            "right": "20,000 BIG BIRDS",
+            "winner": "right"
+          },
+          "line": "In nineteen thirty-two the Australian Army officially deployed machine-gun troops and ten thousand rounds of ammunition against twenty thousand flightless emus—and lost."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "pop",
+          "visual": "funnel",
+          "visual_data": {
+            "title": "OPERATION FEATHER",
+            "steps": ["MOUNT MACHINE GUN", "CHASE ON TRUCK", "GUN JAMS IN DUST"]
+          },
+          "line": "Major Meredith figured six-foot birds eating wheat farms would be target practice, so he bolted a Lewis gun onto a bumpy truck!"
+        },
+        {
+          "speaker": "grug",
+          "pose": "panic",
+          "expression": "manic",
+          "sfx": "whoosh",
+          "visual": "radar",
+          "visual_data": {
+            "title": "EMU TACTICS",
+            "blip": "30MPH ZIG-ZAG!"
+          },
+          "line": "Dinosaur chickens split into tiny guerrilla squads, outrun truck at thirty miles an hour, and tank bullets like feathered tanks!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "smirk",
+          "sfx": "thud",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "FINAL SCOREBOARD",
+            "bars": [
+              ["AMMO WASTED", 98],
+              ["WHEAT SAVED", 4]
+            ]
+          },
+          "line": "After burning nearly ten thousand bullets in six weeks, Parliament withdrew the military in humiliation while the emus kept eating the crops."
+        },
+        {
+          "speaker": "milo",
+          "pose": "shrug",
+          "expression": "deadpan",
+          "sfx": "rimshot",
+          "visual": "red_flag",
+          "visual_data": {
+            "title": "OFFICIAL REPORT",
+            "quote": "\"Human casualties: 0. Dignity: 0.\""
+          },
+          "line": "Apex predators with heavy artillery couldn't outsmart birds with walnut-sized brains, which makes it even funnier that..."
+        }
+      ]
+    },
+    {
+      "id": "S050",
+      "chapter_id": 6,
+      "day": 17,
+      "slot": "14:00 EST",
+      "title": "Ancient Roman Energy Drinks Were Boiled Goat Poop Ash #shorts",
+      "hook_badge": "HISTORY FLUKE #5",
+      "palette": "violet_brain",
+      "description": "Forget blue Gatorade—Roman gladiators and chariot racers chugged charred wood ash and roasted goat dung dissolved in vinegar. #shorts #history #ancientrome #animation",
+      "pinned_comment": "How much prize money would it take for you to chug one warm goblet of Chariot Champion Goat-Ash Vinegar? 🏺🤢",
+      "tags": ["shorts", "animation", "ancient rome", "weird history", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "panic",
+          "expression": "wide_shock",
+          "sfx": "buzz",
+          "visual": "receipt",
+          "visual_data": {
+            "title": "ROMAN GATORADE",
+            "items": [
+              ["Sour Vinegar", "1 CUP"],
+              ["Charred Wood Ash", "2 SCOOPS"],
+              ["Roasted Goat Dung", "EXTRA"]
+            ],
+            "total": "CHUG!"
+          },
+          "line": "Before neon-blue sports drinks existed, elite Roman athletes recovered from mortal combat by chugging warm vinegar mixed with fireplace ash and roasted goat dung."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "manic",
+          "sfx": "pop",
+          "visual": "title_card",
+          "visual_data": {
+            "headline": "NERO FUEL XL",
+            "sub": "Emperor Nero's actual pre-workout"
+          },
+          "line": "Pliny the Elder wrote that Emperor Nero himself drank boiled boar-and-goat-dung tonic before chariot races for peak explosive stamina!"
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "squint",
+          "sfx": "slap",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "TASTE BUD SURVIVAL",
+            "value": "0%",
+            "label": "PREFER LION ATTACK"
+          },
+          "line": "Wait—gladiator survive sword fight in Colosseum and reward is cup of spicy barn floor?!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "ding",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "BONE LAB SCAN",
+            "bars": [
+              ["NORMAL ROMANS", 30],
+              ["ASH-TONIC GLADIATORS", 92]
+            ]
+          },
+          "line": "Modern archaeologists tested gladiator skeletons and found the plant-ash drink genuinely packed massive calcium and strontium for bone healing."
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "exhausted",
+          "sfx": "rimshot",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "PLANT ASH",
+            "right": "GOAT POOP DLC",
+            "winner": "left"
+          },
+          "line": "The wood ash actually worked, meaning the goat poop was purely voluntary flavor, reminding you that..."
+        }
+      ]
+    },
+    {
+      "id": "S051",
+      "chapter_id": 6,
+      "day": 17,
+      "slot": "19:30 EST",
+      "title": "Why Your Phone Still Uses An 1873 Anti-Jam Keyboard #shorts",
+      "hook_badge": "HISTORY FLUKE #6",
+      "palette": "cobalt_tech",
+      "description": "Your glass iPhone screen has zero moving metal hammers, yet we all still type on an 1873 QWERTY layout built to stop Victorian ink bars from tangling. #shorts #history #tech #animation",
+      "pinned_comment": "Look down at your keyboard right now—have you EVER wondered why the letters aren't just in alphabetical order? ⌨️🤯",
+      "tags": ["shorts", "animation", "qwerty", "tech history", "facts"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "squint",
+          "sfx": "pop",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "KEYBOARD FOSSIL",
+            "points": [
+              ["1868", "ABC Keys Jam"],
+              ["1873", "QWERTY Split"],
+              ["2026", "On Glass Phone"]
+            ]
+          },
+          "line": "Every text you type on a futuristic glass touchscreen is dictated by an eighteen-seventy-three mechanical workaround built to stop Victorian iron levers from tangling."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "angry",
+          "sfx": "scratch",
+          "visual": "equation",
+          "visual_data": {
+            "left": "TYPE FAST",
+            "op": "=",
+            "right": "METAL CLASH",
+            "result": "INK EVERYWHERE"
+          },
+          "line": "Early alphabetical typewriter smash common letters right next to each other! Metal arms lock together like fighting elk!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "ding",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "FINGER EFFICIENCY",
+            "bars": [
+              ["QWERTY LAYOUT", 48],
+              ["MODERN DVORAK", 89]
+            ]
+          },
+          "line": "So inventor Christopher Sholes scattered common English pairs like S, T, and H across opposite sides of the basket to prevent jams."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "red_flag",
+          "visual_data": {
+            "title": "SALES TRICK 1873",
+            "quote": "\"Type 'TYPEWRITER' using top row only!\""
+          },
+          "line": "Plus we put every letter of the word 'TYPEWRITER' on the top row so salesmen could hunt-and-peck demos fast!"
+        },
+        {
+          "speaker": "milo",
+          "pose": "shrug",
+          "expression": "smirk",
+          "sfx": "whoosh",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "BETTER LAYOUT",
+            "right": "MUSCLE MEMORY",
+            "winner": "right"
+          },
+          "line": "Once millions of brains memorized it, switching became impossible forever, which explains why..."
+        }
+      ]
+    },
+    {
+      "id": "S052",
+      "chapter_id": 6,
+      "day": 18,
+      "slot": "09:00 EST",
+      "title": "The 1518 Plague Where 400 People Danced Until Collapse #shorts",
+      "hook_badge": "HISTORY FLUKE #7",
+      "palette": "crimson_alert",
+      "description": "In 1518 Strasbourg, 400 citizens mysteriously couldn't stop dancing in the streets—and medieval doctors made the worst medical call in history. #shorts #weirdhistory #comedy #animation",
+      "pinned_comment": "On a scale of 1 to Medieval Doctor, how funny is prescribing a Wooden Stage and a Live Polka Band to cure dancing exhaustion?! 🎺🕺",
+      "tags": ["shorts", "animation", "dancing plague", "weird history", "funny"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "panic",
+          "expression": "wide_shock",
+          "sfx": "scratch",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "JULY 1518 FRANCE",
+            "points": [
+              ["Day 1", "1 Woman Boogies"],
+              ["Day 7", "34 Join In"],
+              ["Day 30", "400 Nonstop"]
+            ]
+          },
+          "line": "In July fifteen-eighteen, a woman in Strasbourg stepped outside and began furiously dancing without music for six straight days until four hundred townspeople caught the groove."
+        },
+        {
+          "speaker": "grug",
+          "pose": "panic",
+          "expression": "manic",
+          "sfx": "buzz",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "FEET CONTROL",
+            "value": "0%",
+            "label": "SHOES BLEEDING!"
+          },
+          "line": "Nobody laughing! Crowd screaming for mercy while legs keep doing Renaissance Riverdance in summer heat until hearts give out!"
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "manic",
+          "sfx": "pop",
+          "visual": "funnel",
+          "visual_data": {
+            "title": "DOCTOR DIAGNOSIS",
+            "steps": ["\"OVERHEATED BLOOD\"", "BUILD A STAGE", "HIRE BRASS BAND!"]
+          },
+          "line": "As chief medieval physician, my diagnosis is hot blood! Cure: build a stage and hire horn players so they dance it out faster!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "thud",
+          "visual": "equation",
+          "visual_data": {
+            "left": "MASS HYSTERIA",
+            "op": "+",
+            "right": "LIVE DRUMMERS",
+            "result": "TOTAL DISASTER"
+          },
+          "line": "Hiring a live band for stress-induced mass psychogenic illness shockingly made dozens collapse from stroke and exhaustion before officials banned music."
+        },
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "exhausted",
+          "sfx": "rimshot",
+          "visual": "red_flag",
+          "visual_data": {
+            "title": "1518 HEALTHCARE",
+            "quote": "\"Have you tried more tambourine?\""
+          },
+          "line": "Whenever you think modern healthcare is frustrating, remember doctors once treated exhaustion with aggressive polka because..."
+        }
+      ]
+    },
+    {
+      "id": "S053",
+      "chapter_id": 6,
+      "day": 18,
+      "slot": "14:00 EST",
+      "title": "Fax Machines Existed 85 Years Before Sliced Bread?! #shorts",
+      "hook_badge": "HISTORY FLUKE #8",
+      "palette": "amber_gold",
+      "description": "Abraham Lincoln, samurai warriors, and functioning fax machines all existed at the exact same time—85 years before anyone sold pre-sliced bread. #shorts #historyfacts #mindblown #animation",
+      "pinned_comment": "Which historical timeline overlap breaks your brain more: Samurai using fax machines, or Nintendo being founded while Jack the Ripper was loose? 🤯",
+      "tags": ["shorts", "animation", "history timeline", "facts", "mindblown"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "mind_blown",
+          "expression": "wide_shock",
+          "sfx": "pop",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "CURSED TIMELINE",
+            "points": [
+              ["1843", "Fax Patented"],
+              ["1865", "Samurai + Lincoln"],
+              ["1928", "Sliced Bread!"]
+            ]
+          },
+          "line": "A real historical samurai could have theoretically sent Abraham Lincoln a fax twenty-two years before dying—yet neither man ever lived to witness pre-sliced bread."
+        },
+        {
+          "speaker": "grug",
+          "pose": "mind_blown",
+          "expression": "manic",
+          "sfx": "scratch",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "TIMELINE ENGINE",
+            "value": "404",
+            "label": "BRAIN REBOOTING"
+          },
+          "line": "Hold on! Humans build electric pendulum wire machine that beam handwriting across France BEFORE figuring out how to cut loaf in factory?!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "smirk",
+          "sfx": "ding",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "1843 TELEGRAPH FAX",
+            "right": "1928 BREAD SLICER",
+            "winner": "left"
+          },
+          "line": "Scottish inventor Alexander Bain patented chemical telegraph faxing in eighteen forty-three, while commercial sliced bread waited until nineteen twenty-eight because pre-cut loaves went stale."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "price_tag",
+          "visual_data": {
+            "old": "WONDER BREAD",
+            "new": "1928 AD",
+            "caption": "GREATEST STEP FORWARD!"
+          },
+          "line": "And the first sliced-bread bakery ad bragged it was 'the greatest step forward in baking since bread was wrapped'!"
+        },
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "smirk",
+          "sfx": "rimshot",
+          "visual": "equation",
+          "visual_data": {
+            "left": "1889 NINTENDO",
+            "op": "+",
+            "right": "OTTOMAN EMPIRE",
+            "result": "TIME IS FAKE"
+          },
+          "line": "History isn't neat chapters—it's one chaotic overlap where..."
+        }
+      ]
+    },
+    {
+      "id": "S054",
+      "chapter_id": 6,
+      "day": 18,
+      "slot": "19:30 EST",
+      "title": "Why Evolution Purposely Made You An Anxious Overthinker #shorts",
+      "hook_badge": "HISTORY FLUKE #9",
+      "palette": "violet_brain",
+      "description": "Why do you replay one awkward 'you too!' to a waiter at 3 AM? Because all the chill, relaxed cavemen got eaten by leopards 80,000 years ago. #shorts #psychology #evolution #animation",
+      "pinned_comment": "What harmless 3-second awkward moment from 5+ years ago does your caveman brain still replay at 2:30 AM? 🧠🌙",
+      "tags": ["shorts", "animation", "anxiety", "evolution", "psychology"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "exhausted",
+          "sfx": "pop",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "CHILL CAVEMAN",
+            "right": "PARANOID CAVEMAN",
+            "winner": "right"
+          },
+          "line": "Lying awake at three AM overthinking a weird wave you gave your neighbor isn't a personal flaw—it's because every chill caveman got eaten by leopards."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "wide_shock",
+          "sfx": "buzz",
+          "visual": "radar",
+          "visual_data": {
+            "title": "BUSH RUSTLE",
+            "blip": "TIGER OR WIND?!"
+          },
+          "line": "Happy cousin Bob hear tall grass shake and say 'probably just breeze, good vibes only!' Bob immediately become leopard snack!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "ding",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "SURVIVAL MATH",
+            "bars": [
+              ["100 FALSE ALARMS", 99],
+              ["1 MISSED TIGER", 0]
+            ]
+          },
+          "line": "Evolutionary psychologists call it the smoke-detector principle: panicking over ninety-nine harmless shadows costs calories, while ignoring one predator ends your bloodline."
+        },
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "deadpan",
+          "sfx": "thud",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "BOSS TEXT",
+            "header": "\"We need to talk.\"",
+            "body": "Amygdala: WE ARE BEING HUNTED"
+          },
+          "line": "You are descended exclusively from an unbroken dynasty of neurotic wrecks, except now there are no tigers—just vague emails."
+        },
+        {
+          "speaker": "milo",
+          "pose": "shrug",
+          "expression": "smirk",
+          "sfx": "whoosh",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "ANCESTOR LEGACY",
+            "value": "100%",
+            "label": "BUILT TO WORRY"
+          },
+          "line": "Natural selection optimized your skull for survival rather than happiness, which explains why..."
+        }
+      ]
+    }
+  ]
+}

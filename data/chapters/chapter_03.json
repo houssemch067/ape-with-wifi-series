@@ -1,0 +1,869 @@
+{
+  "chapter_id": 3,
+  "chapter_title": "Corporate & Job Market Absurdity",
+  "full_episode": {
+    "ep_id": "EP03",
+    "youtube_title": "9 Corporate & Job Market Scams Slowly Melting Your Soul (Animated)",
+    "thumbnail_headline": "5 YRS EXP FOR ENTRY?!",
+    "thumbnail_sub": "9 CORPORATE NIGHTMARES",
+    "thumbnail_pose": "coffee_stare",
+    "intro_beats": [
+      {
+        "speaker": "milo",
+        "pose": "coffee_stare",
+        "expression": "deadpan",
+        "sfx": "pop",
+        "visual": "title_card",
+        "visual_data": {
+          "headline": "CORPORATE ZOO 101",
+          "sub": "Please circle back on your will to live"
+        },
+        "line": "Welcome to Ape With WiFi. Today we enter the fluorescent wilderness of the modern job market—where 'entry-level' requires half a decade of wizardry and raises are paid in lukewarm pepperoni triangles."
+      },
+      {
+        "speaker": "chadwick",
+        "pose": "smug_glasses",
+        "expression": "smirk",
+        "sfx": "ding",
+        "visual": "red_flag",
+        "visual_data": {
+          "title": "CULTURE FIT",
+          "quote": "\"Rockstar ninja willing to wear 14 hats for $18/hr\""
+        },
+        "line": "Hey Milo, let's take that negativity offline! Here at SynergizeCorp, we offer competitive vibes, unlimited guilt-monitored PTO, and a ping-pong table nobody is allowed to touch!"
+      },
+      {
+        "speaker": "grug",
+        "pose": "caveman_buttons",
+        "expression": "exhausted",
+        "sfx": "buzz",
+        "visual": "brain_meter",
+        "visual_data": {
+          "title": "HUNT-GATHER COMPARISON",
+          "value": "4%",
+          "label": "MAMMOTH NEVER SENT SLACK PING"
+        },
+        "line": "Ancient hunter worked four hours chasing antelope, then napped by fire! Why Grug retyping resume into Workday box for seventh time today?!"
+      },
+      {
+        "speaker": "chloe",
+        "pose": "skeptic_arms",
+        "expression": "deadpan",
+        "sfx": "scratch",
+        "visual": "radar",
+        "visual_data": {
+          "title": "HR TRANSLATOR",
+          "blip": "9 TRAPS DECODED"
+        },
+        "line": "Mute your mic and turn off your camera. Here are nine corporate absurdities we all pretend make sense so we can afford groceries."
+      }
+    ],
+    "outro_beats": [
+      {
+        "speaker": "milo",
+        "pose": "pointer",
+        "expression": "exhausted",
+        "sfx": "thud",
+        "visual": "bar_chart",
+        "visual_data": {
+          "title": "CORPORATE REWARDS",
+          "bars": [
+            ["CEO BONUS", 99],
+            ["COST OF LIVING", 75],
+            ["COLD PIZZA SLICES", 8]
+          ]
+        },
+        "line": "So whether you're currently surviving round six of an interview for a fake job posting or nodding thoughtfully while Dave shares the wrong browser tab—know that your caveman brain isn't broken. Office culture is."
+      },
+      {
+        "speaker": "chadwick",
+        "pose": "smug_glasses",
+        "expression": "manic",
+        "sfx": "kaching",
+        "visual": "phone_alert",
+        "visual_data": {
+          "app": "LINKEDIN",
+          "header": "NEW THOUGHT PIECE",
+          "body": "Agree? Thoughts?? #Grindset"
+        },
+        "line": "Incredible takeaways, Milo! Let's schedule a forty-five-minute alignment sync Friday at 4:55 PM to unpack your action items!"
+      },
+      {
+        "speaker": "milo",
+        "pose": "facepalm",
+        "expression": "smirk",
+        "sfx": "ding",
+        "visual": "vs_card",
+        "visual_data": {
+          "left": "WORKDAY PORTAL",
+          "right": "1-CLICK SUBSCRIBE",
+          "winner": "right"
+        },
+        "line": "Decline Chadwick's calendar invite and hit subscribe instead. Zero cover letters required, and we will never ask where you see yourself in five years."
+      }
+    ],
+    "description": "Why do 'Entry-Level' jobs demand 5 years of experience in tools invented 18 months ago? Why do Workday portals make you upload a PDF resume and then retype every line into tiny broken boxes? And why does 'We're like a family here' always end in unpaid Sunday Slack messages?\n\nIn Chapter 03 of Ape With WiFi, Milo, Grug, Chadwick, and Chloe roast 9 corporate and job-market absurdities slowly draining modern workers—from Ghost Jobs, 45-minute Zoom meetings that could've been 4-word emails, and Unlimited PTO traps to LinkedIn hustle lunatics and 1/16th-slice corporate pizza parties.\n\nSubscribe to @ApeWithWiFi for weekly animated episodes & daily Shorts!\nTagline: 300,000-year-old cave brain. 5G problems.\n\n#animation #corporatehumor #jobmarket #workhumor #comedy #apewithwifi",
+    "tags": [
+      "ape with wifi",
+      "corporate humor",
+      "job market satire",
+      "workday resume meme",
+      "linkedin lunatics animated",
+      "unlimited pto scam",
+      "ghost jobs",
+      "office comedy animation",
+      "entry level experience",
+      "funny animation"
+    ]
+  },
+  "shorts": [
+    {
+      "id": "S019",
+      "chapter_id": 3,
+      "day": 7,
+      "slot": "09:00 EST",
+      "title": "'Entry-Level' Jobs Demanding 5 Years Experience For $18/Hr #shorts",
+      "hook_badge": "CORPORATE TRAP #1",
+      "palette": "crimson_alert",
+      "description": "Must be 22 years old with 14 years of senior leadership in an AI framework released last Thursday. #shorts #animation #jobsearch #corporatehumor",
+      "pinned_comment": "What's the most delusional requirement you've ever seen on an 'Entry-Level' job listing?",
+      "tags": ["shorts", "animation", "job market", "entry level", "career humor", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "wide_shock",
+          "sfx": "scratch",
+          "visual": "red_flag",
+          "visual_data": {
+            "title": "JUNIOR ROLE ($18/HR)",
+            "quote": "\"Req: Master's + 6 yrs exp in tool built in 2025\""
+          },
+          "line": "An 'entry-level' job posting offering eighteen dollars an hour in exchange for a master's degree and six years of experience in software invented eighteen months ago."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "price_tag",
+          "visual_data": {
+            "old": "SENIOR SKILLSET",
+            "new": "INTERN PAYCHECK",
+            "caption": "\"COMPETITIVE EXPOSURE\""
+          },
+          "line": "Look, we simply want a self-starting twenty-two-year-old prodigy who can run three departments without training while getting paid less than a Buc-ee's car wash!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "pop",
+          "visual": "equation",
+          "visual_data": {
+            "left": "0 TRAINING",
+            "op": "+",
+            "right": "5 YRS REQ",
+            "result": "MATH PARADOX"
+          },
+          "line": "If every single 'entry' door requires five years inside the building, how is a human supposed to spawn into the industry—crawl through an air vent?"
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "angry",
+          "sfx": "thud",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "JOB HUNT SANITY",
+            "value": "2%",
+            "label": "LYING ON RESUME TEMPTING"
+          },
+          "line": "Even actual creator of software rejected for not having enough years in own software! Grug applying to be forest mushroom instead!"
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "exhausted",
+          "sfx": "whoosh",
+          "visual": "radar",
+          "visual_data": {
+            "title": "INDEED AT 1 AM",
+            "blip": "STILL SCROLLING"
+          },
+          "line": "Which brings you right back to refreshing job boards at midnight and staring at..."
+        }
+      ]
+    },
+    {
+      "id": "S020",
+      "chapter_id": 3,
+      "day": 7,
+      "slot": "14:00 EST",
+      "title": "45-Minute Zoom Meetings That Could've Been A 4-Word Email #shorts",
+      "hook_badge": "CORPORATE TRAP #2",
+      "palette": "cobalt_tech",
+      "description": "12 minutes of 'Can everybody see my screen?' followed by 33 minutes of circling back to touch base. #shorts #animation #workfromhome #officehumor",
+      "pinned_comment": "Translate 'Let's circle back and take this offline' into honest plain English:",
+      "tags": ["shorts", "animation", "zoom meetings", "corporate humor", "wfh", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "exhausted",
+          "sfx": "buzz",
+          "visual": "pie_chart",
+          "visual_data": {
+            "title": "45-MIN ZOOM CALL",
+            "slices": [
+              ["\"SEE MY SCREEN?\"", 45],
+              ["FAKE NODDING", 50],
+              ["ACTUAL INFO", 5]
+            ]
+          },
+          "line": "Nine salaried adults trapped on a forty-five-minute Zoom call watching Dave share the wrong monitor just to deliver news that could have been a four-word email."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "manic",
+          "sfx": "ding",
+          "visual": "funnel",
+          "visual_data": {
+            "title": "MIDDLE MANAGER DAY",
+            "steps": [
+              "PRE-MEETING SYNC",
+              "ALIGNMENT HUDDLE",
+              "RECAP CALL"
+            ]
+          },
+          "line": "Quick piggyback before we wrap three minutes over! If I don't host six 'synergy check-ins' a day, upper management might realize my entire job is forwarding PDFs!"
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "wide_shock",
+          "sfx": "scratch",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "UNMUTE ANXIETY",
+            "value": "97%",
+            "label": "REHEARSING \"SOUNDS GOOD!\""
+          },
+          "line": "Grug staring at own webcam square for forty minutes making fake 'thoughtful chin rub' face while playing chess in second tab!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "rimshot",
+          "visual": "receipt",
+          "visual_data": {
+            "title": "PAYROLL BURNED",
+            "items": [
+              ["9 Staff x 45m", "$480"],
+              ["Decisions Made", "$0"],
+              ["Follow-Up Call", "Booked"]
+            ],
+            "total": "$480"
+          },
+          "line": "Congratulations, the company just burned five hundred dollars of payroll to decide we need another meeting Thursday."
+        },
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "deadpan",
+          "sfx": "whoosh",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "CALENDAR",
+            "header": "STARTING IN 1 MIN",
+            "body": "Quick Touch-Base Sync (45m)"
+          },
+          "line": "And the second you finally try to do actual work, your screen flashes with..."
+        }
+      ]
+    },
+    {
+      "id": "S021",
+      "chapter_id": 3,
+      "day": 7,
+      "slot": "19:30 EST",
+      "title": "When A Boss Says 'We're Like A Family Here'—RUN #shorts",
+      "hook_badge": "CORPORATE TRAP #3",
+      "palette": "amber_gold",
+      "description": "Real families don't lay you off via a pre-recorded webinar three weeks before Christmas to boost Q4 EBITDA. #shorts #animation #redflags #workhumor",
+      "pinned_comment": "What's the biggest 'friendly' phrase in a job interview that is secretly a massive red flag?",
+      "tags": ["shorts", "animation", "corporate red flags", "workplace", "interview tips", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "panic",
+          "expression": "wide_shock",
+          "sfx": "buzz",
+          "visual": "red_flag",
+          "visual_data": {
+            "title": "INTERVIEW ALARM",
+            "quote": "\"We're not coworkers—we're a big family!\""
+          },
+          "line": "A hiring manager smiling across the table and saying, 'We're really like a family here,' which is corporate Morse code for zero boundaries and unpaid Sunday texts."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "slap",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "BOSS (10:48 PM)",
+            "header": "HEY FAM! QUICK ASK",
+            "body": "Need 40 slides by 7 AM! Team player!!"
+          },
+          "line": "And specifically, a *dysfunctional* family where Dad guilts you for clocking out at five thirty because 'family doesn't count overtime hours, champ!'"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "pointer",
+          "expression": "deadpan",
+          "sfx": "pop",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "SUNDAY OVERTIME",
+            "right": "Q4 LAYOFF CALL",
+            "winner": "right"
+          },
+          "line": "Funny how you're 'family' when a deck is due Saturday night, yet the moment Q4 margins dip two percent, Mom deactivates your Slack badge mid-sandwich."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "squint",
+          "sfx": "ding",
+          "visual": "equation",
+          "visual_data": {
+            "left": "MY LABOR",
+            "op": "=",
+            "right": "DIRECT DEPOSIT",
+            "result": "HEALTHY DEAL"
+          },
+          "line": "Grug already *have* weird uncle at Thanksgiving! At office, Grug only want predictable mercenary treaty for grocery money!"
+        },
+        {
+          "speaker": "milo",
+          "pose": "skeptic_arms",
+          "expression": "smirk",
+          "sfx": "whoosh",
+          "visual": "radar",
+          "visual_data": {
+            "title": "BOUNDARY RADAR",
+            "blip": "EXIT IMMEDIATELY"
+          },
+          "line": "Which is why every survival instinct in your body should scream the moment you encounter..."
+        }
+      ]
+    },
+    {
+      "id": "S022",
+      "chapter_id": 3,
+      "day": 8,
+      "slot": "09:00 EST",
+      "title": "6 Interview Rounds & Free Homework Just To Get Ghosted #shorts",
+      "hook_badge": "CORPORATE TRAP #4",
+      "palette": "violet_brain",
+      "description": "Half of online job listings are 'Ghost Jobs' left up so burned-out staff think help is coming and investors see fake growth. #shorts #animation #jobhunt #comedy",
+      "pinned_comment": "How many rounds is your absolute walk-away limit in a job interview process?",
+      "tags": ["shorts", "animation", "ghost jobs", "job interviews", "career comedy", "relatable"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "mind_blown",
+          "expression": "angry",
+          "sfx": "thud",
+          "visual": "funnel",
+          "visual_data": {
+            "title": "MODERN HIRING GAUNTLET",
+            "steps": [
+              "6 ZOOM ROUNDS",
+              "FREE 20HR PROJECT",
+              "TOTAL SILENCE"
+            ]
+          },
+          "line": "Surviving six rounds of Zoom interviews, a Myers-Briggs astrology quiz, and an unpaid twenty-hour take-home project, only to get ghosted harder than a bad Hinge date."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "manic",
+          "sfx": "kaching",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "WHY WE POSTED IT",
+            "bars": [
+              ["ACTUALLY HIRING", 12],
+              ["FAKE GROWTH FLEX", 88]
+            ]
+          },
+          "line": "Plot twist: there was never a budget! We post 'ghost jobs' to trick shareholders into thinking we're scaling—plus we totally used your free marketing campaign!"
+        },
+        {
+          "speaker": "grug",
+          "pose": "panic",
+          "expression": "wide_shock",
+          "sfx": "buzz",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "INBOX TORTURE",
+            "points": [
+              ["Wk 1", "\"Great Fit!\""],
+              ["Wk 5", "Crickets"],
+              ["Mo 4", "Auto-Reject"]
+            ]
+          },
+          "line": "Grug bought ring light! Ironed top half of shirt six times! Four months later bot send 'After careful consideration' at 2 AM Sunday!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "pop",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "POPE SELECTION",
+            "right": "JR MARKETING ROLE",
+            "winner": "right"
+          },
+          "line": "The Vatican elects a brand-new Pope in forty-eight hours with chimney smoke, yet SaaS companies need nine weeks to reject a copywriter."
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "exhausted",
+          "sfx": "whoosh",
+          "visual": "title_card",
+          "visual_data": {
+            "headline": "RENT IS STILL DUE",
+            "sub": "Opening application #312..."
+          },
+          "line": "Yet because landlords don't accept dignity, Monday morning throws you right back into..."
+        }
+      ]
+    },
+    {
+      "id": "S023",
+      "chapter_id": 3,
+      "day": 8,
+      "slot": "14:00 EST",
+      "title": "Record $40M Profits = Two Cold Medium Cheese Pizzas #shorts",
+      "hook_badge": "CORPORATE TRAP #5",
+      "palette": "emerald_money",
+      "description": "Sliced into translucent geometry-teacher triangles so night shift gets one lukewarm crust and a Dixie cup of flat Sprite. #shorts #animation #workhumor #comedy",
+      "pinned_comment": "What's the most insulting 'Employee Appreciation' gift a job ever handed you instead of money?",
+      "tags": ["shorts", "animation", "pizza party", "corporate comedy", "raises", "workplace"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "deadpan",
+          "sfx": "rimshot",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "8% INFLATION RAISE",
+            "right": "1.5 SLIVERS OF CHEESE",
+            "winner": "right"
+          },
+          "line": "Your CEO bragging about forty million dollars in record quarterly profit and thanking the exhausted staff with two lukewarm medium cheese pizzas double-sliced into translucent triangles."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "receipt",
+          "visual_data": {
+            "title": "Q4 APPRECIATION BUDGET",
+            "items": [
+              ["Exec Yacht Bonus", "$2.4M"],
+              ["2 Plain Pizzas", "$17.98"],
+              ["2-Liter Warm Diet", "$2.29"]
+            ],
+            "total": "$2.40002M"
+          },
+          "line": "Whoa, limit one sliver per rockstar! Turns out 'breakroom morale' costs nineteen bucks instead of compounding payroll raises!"
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "angry",
+          "sfx": "slap",
+          "visual": "equation",
+          "visual_data": {
+            "left": "GREASY CARDBOARD",
+            "op": "->",
+            "right": "LANDLORD",
+            "result": "EVICTED"
+          },
+          "line": "Grug tried sliding geometry-class mozzarella sliver under landlord door for April rent! Landlord not impressed! Grug still poor AND lactose bloated!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "pop",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "THIRD-GRADER TREATMENT",
+            "bars": [
+              ["LIVING WAGE", 5],
+              ["SCHOOL PARTY VIBES", 95]
+            ]
+          },
+          "line": "Nothing makes thirty-five-year-old professionals feel respected like getting rewarded with the exact budget of a third-grade spelling bee."
+        },
+        {
+          "speaker": "milo",
+          "pose": "shrug",
+          "expression": "exhausted",
+          "sfx": "whoosh",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "HR ALL-HANDS",
+            "header": "BIG SURPRISE AT 12!",
+            "body": "Check Kitchen B (While supplies last!)"
+          },
+          "line": "Which is why every 'mandatory celebratory town hall' inevitably climaxes with..."
+        }
+      ]
+    },
+    {
+      "id": "S024",
+      "chapter_id": 3,
+      "day": 8,
+      "slot": "19:30 EST",
+      "title": "Uploading Your Resume PDF, Then Retyping Every Single Line #shorts",
+      "hook_badge": "CORPORATE TRAP #6",
+      "palette": "slate_teal",
+      "description": "We put rovers on Mars, yet Workday parses your PDF so badly it thinks your First Name is '2019–Present Bachelor of Science.' #shorts #animation #workday #jobsearch",
+      "pinned_comment": "Do you keep going when you see a Workday login screen, or immediately close the tab?",
+      "tags": ["shorts", "animation", "workday", "resume", "job hunting", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "mind_blown",
+          "expression": "angry",
+          "sfx": "scratch",
+          "visual": "funnel",
+          "visual_data": {
+            "title": "WORKDAY PORTAL HELL",
+            "steps": [
+              "CREATE NEW PASSWORD",
+              "UPLOAD CLEAN PDF",
+              "RETYPE ALL 40 BOXES"
+            ]
+          },
+          "line": "Uploading a cleanly formatted PDF resume to a job portal, only for the very next screen to force you to manually retype every single job you've worked since 2016."
+        },
+        {
+          "speaker": "grug",
+          "pose": "panic",
+          "expression": "manic",
+          "sfx": "buzz",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "AUTO-PARSER",
+            "header": "HELLO, BACHELOR!",
+            "body": "City: Microsoft Excel | Zip: 2021"
+          },
+          "line": "Auto-fill bot scrambled whole PDF! Put Grug university as First Name, street address inside Job Duties, and graduation year as Phone Number!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "pointer",
+          "expression": "deadpan",
+          "sfx": "pop",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "1 GLOBAL LOGIN",
+            "right": "94 WORKDAY ACCOUNTS",
+            "winner": "right"
+          },
+          "line": "And even though fifty companies use the exact same Workday software, you still have to invent fifty separate accounts with two uppercase hieroglyphs."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "ding",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "RECRUITER REVIEW",
+            "points": [
+              ["45m", "You Typing"],
+              ["0.2s", "AI Keyword Filter"],
+              ["0.3s", "Trash Bin"]
+            ]
+          },
+          "line": "Best part? After you spend forty minutes fixing dropdown dates, our AI filter rejects you in point-two seconds!"
+        },
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "exhausted",
+          "sfx": "whoosh",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "WILL TO APPLY",
+            "value": "1%",
+            "label": "TAB CLOSED"
+          },
+          "line": "Which turns modern job hunting into an endless purgatory of..."
+        }
+      ]
+    },
+    {
+      "id": "S025",
+      "chapter_id": 3,
+      "day": 9,
+      "slot": "09:00 EST",
+      "title": "Why 'Unlimited PTO' Is Actually An Accounting Scam #shorts",
+      "hook_badge": "CORPORATE TRAP #7",
+      "palette": "crimson_alert",
+      "description": "Zero guaranteed vacation days + peer guilt + zero cash payout when you quit = CFO paradise. #shorts #animation #unlimitedpto #career",
+      "pinned_comment": "Would you rather have 'Unlimited PTO' or 25 guaranteed, untouchable vacation days on paper?",
+      "tags": ["shorts", "animation", "unlimited pto", "corporate scams", "workplace", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "skeptic_arms",
+          "expression": "squint",
+          "sfx": "pop",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "DAYS ACTUALLY TAKEN",
+            "bars": [
+              ["FIXED 15-DAY PLAN", 15],
+              ["\"UNLIMITED\" PTO", 11]
+            ]
+          },
+          "line": "Startups bragging about 'Unlimited PTO,' which psychologically tricks employees into taking fewer vacation days than medieval turnip farmers because nobody wants to look expendable."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "wide_shock",
+          "sfx": "buzz",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "VACATION GUILT",
+            "value": "93%",
+            "label": "MANAGER ARCHED EYEBROW"
+          },
+          "line": "When fifteen days belonged to Grug, Grug took all fifteen guilt-free! Now 'unlimited' mean asking chief for favor while Kyle brag he haven't blinked since 2023!"
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "manic",
+          "sfx": "kaching",
+          "visual": "price_tag",
+          "visual_data": {
+            "old": "$4,200 PAYOUT OWED",
+            "new": "$0.00 ACCRUED!",
+            "caption": "BALANCE SHEET MAGIC"
+          },
+          "line": "Here's the real CFO secret: accrued vacation is cash we legally owe you when you quit or get laid off. With 'unlimited,' you accrue zero—so we owe you squat!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "pointer",
+          "expression": "deadpan",
+          "sfx": "slap",
+          "visual": "red_flag",
+          "visual_data": {
+            "title": "FINE PRINT",
+            "quote": "\"Unlimited* (*Subject to Q1-Q4 blackout weeks)\""
+          },
+          "line": "Try requesting six consecutive weeks off to test the word 'unlimited' and watch how fast HR discovers a limit."
+        },
+        {
+          "speaker": "milo",
+          "pose": "shrug",
+          "expression": "smirk",
+          "sfx": "whoosh",
+          "visual": "radar",
+          "visual_data": {
+            "title": "PERK TRANSLATOR",
+            "blip": "CFO LOOPHOLE"
+          },
+          "line": "Which is why corporate accountants high-five every time an applicant falls for..."
+        }
+      ]
+    },
+    {
+      "id": "S026",
+      "chapter_id": 3,
+      "day": 9,
+      "slot": "14:00 EST",
+      "title": "LinkedIn Bros Turning Personal Tragedies Into B2B Sales Tips #shorts",
+      "hook_badge": "CORPORATE TRAP #8",
+      "palette": "cobalt_tech",
+      "description": "'My hamster passed away this morning. Here are 5 things Mr. Whiskers taught me about cold-emailing enterprise leads. Agree?' #shorts #animation #linkedin #satire",
+      "pinned_comment": "Write your best fake 2-sentence LinkedIn Lunatic hustle post in the comments (don't forget 'Agree?'):",
+      "tags": ["shorts", "animation", "linkedin lunatics", "hustle culture", "satire", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "wide_shock",
+          "sfx": "scratch",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "LINKEDIN FEED",
+            "header": "CHADWICK • FOUNDER",
+            "body": "My house burned down. Here's 5 B2B lessons:"
+          },
+          "line": "Opening LinkedIn for eight seconds and reading a founder's dramatic one-sentence-per-line essay on how getting dumped at the altar taught him five game-changing lessons about B2B SaaS sales."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "manic",
+          "sfx": "ding",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "4 AM GRINDSET ROUTINE",
+            "points": [
+              ["3:45am", "Ice Bath"],
+              ["4:10am", "Tip Landlord 40%"],
+              ["4:30am", "Cold Call Toddler"]
+            ]
+          },
+          "line": "Yesterday a waiter dropped soup on my laptop. Instead of crying, I closed him on an annual CRM enterprise license! Reject comfort! Agree? Thoughts?!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "pop",
+          "visual": "pie_chart",
+          "visual_data": {
+            "title": "LINKEDIN REALITY",
+            "slices": [
+              ["THINGS THAT HAPPENED", 1],
+              ["FICTIONAL CLOUT FANFIC", 99]
+            ]
+          },
+          "line": "It's the only website on earth where eight million hostages applaud delusional fanfiction because their boss can see their likes."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "exhausted",
+          "sfx": "thud",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "CRINGE OVERLOAD",
+            "value": "100%",
+            "label": "TYPING \"CONGRATS!\" NUMBLY"
+          },
+          "line": "Grug just logged on to download tax stub and now Grug reading twenty paragraphs from 'Fractional Chief Vibe Evangelist'!"
+        },
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "deadpan",
+          "sfx": "whoosh",
+          "visual": "radar",
+          "visual_data": {
+            "title": "BLUE APP HAZARD",
+            "blip": "THOUGHT LEADER AHEAD"
+          },
+          "line": "And one accidental thumb tap on that blue icon throws your eyeballs straight back into..."
+        }
+      ]
+    },
+    {
+      "id": "S027",
+      "chapter_id": 3,
+      "day": 9,
+      "slot": "19:30 EST",
+      "title": "Surviving Layoffs Just Means Doing 3 Jobs For 1 Salary #shorts",
+      "hook_badge": "CORPORATE TRAP #9",
+      "palette": "amber_gold",
+      "description": "Sarah and Marcus left four months ago, nobody backfilled them, and your reward is a $0 promotion to 'Cross-Functional Lead.' #shorts #animation #worklife #corporate",
+      "pinned_comment": "Have you ever 'temporarily' covered a coworker's job after they quit, only for it to quietly become yours forever?",
+      "tags": ["shorts", "animation", "quiet hiring", "overworked", "corporate humor", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "shrug",
+          "expression": "exhausted",
+          "sfx": "thud",
+          "visual": "equation",
+          "visual_data": {
+            "left": "3 JOBS",
+            "op": "÷",
+            "right": "1 SURVIVOR",
+            "result": "$0 RAISE"
+          },
+          "line": "Two coworkers on your team quitting in the same month and management cheerfully handing you both of their workloads along with a zero-dollar title upgrade to 'Senior Operations Ninja.'"
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "funnel",
+          "visual_data": {
+            "title": "\"TEMPORARY\" COVERAGE",
+            "steps": [
+              "\"JUST FOR 2 WEEKS!\"",
+              "FREEZE BACKFILL",
+              "YOUR JOB FOREVER"
+            ]
+          },
+          "line": "Think of it as a high-visibility stretch opportunity, champ! And once you prove one caffeinated skeleton can do three jobs, why would we ever rehire the other two?"
+        },
+        {
+          "speaker": "grug",
+          "pose": "panic",
+          "expression": "manic",
+          "sfx": "buzz",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "REWARD FOR SPEED",
+            "bars": [
+              ["EXTRA PAY", 0],
+              ["MORE SHOVELS", 100]
+            ]
+          },
+          "line": "In corporate village, fastest ditch-digger never win freedom—fastest ditch-digger just inherit two extra shovels!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "pointer",
+          "expression": "deadpan",
+          "sfx": "pop",
+          "visual": "price_tag",
+          "visual_data": {
+            "old": "$210K (3 STAFF)",
+            "new": "$70K (JUST YOU)",
+            "caption": "SAVED $140K ON YOUR SPINE"
+          },
+          "line": "Consultants rebranded understaffing as 'Quiet Hiring,' because 'triple workload for single pay' sounded bad on slides."
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "deadpan",
+          "sfx": "whoosh",
+          "visual": "red_flag",
+          "visual_data": {
+            "title": "MONDAY SLACK",
+            "quote": "\"Quick update: Kevin is moving on to new adventures!\""
+          },
+          "line": "Which is how 'surviving a corporate restructure' immediately turns into..."
+        }
+      ]
+    }
+  ]
+}

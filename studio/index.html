@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ape With WiFi (@ApeWithWiFi) — 100-Video Production Studio & 30-Day Monetization Hub</title>
+  <style>
+    :root {
+      --bg: #0b1017;
+      --panel: #131b26;
+      --panel-2: #192331;
+      --border: #273549;
+      --accent: #2ee0c7;
+      --gold: #ffd43b;
+      --danger: #ff575f;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+    header {
+      background: linear-gradient(135deg, #0d1722 0%, #161024 100%);
+      border-bottom: 2px solid var(--accent);
+      padding: 20px 28px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .brand { display: flex; align-items: center; gap: 16px; }
+    .brand img {
+      width: 62px; height: 62px; border-radius: 50%;
+      border: 2px solid var(--accent);
+      background: #081018;
+    }
+    .brand h1 { font-size: 1.55rem; color: var(--gold); letter-spacing: 0.5px; }
+    .brand p { color: var(--accent); font-size: 0.9rem; font-weight: 600; }
+    .stats-row { display: flex; flex-wrap: wrap; gap: 12px; }
+    .stat-pill {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      padding: 8px 14px;
+      border-radius: 12px;
+      text-align: center;
+    }
+    .stat-pill .val { font-size: 1.2rem; font-weight: 800; color: var(--gold); }
+    .stat-pill .lbl { font-size: 0.72rem; color: var(--muted); text-transform: uppercase; }
+
+    .layout {
+      display: grid;
+      grid-template-columns: 420px 1fr;
+      gap: 22px;
+      max-width: 1520px;
+      margin: 0 auto;
+      padding: 22px;
+    }
+    @media (max-width: 1024px) {
+      .layout { grid-template-columns: 1fr; }
+    }
+    .player-card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 18px;
+      position: sticky;
+      top: 18px;
+      height: fit-content;
+    }
+    .video-wrap {
+      background: #05070a;
+      border-radius: 14px;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 14px;
+      border: 1px solid var(--border);
+    }
+    video {
+      width: 100%;
+      max-height: 540px;
+      display: block;
+    }
+    .meta-box h2 { font-size: 1.1rem; margin-bottom: 6px; color: #fff; }
+    .badges { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
+    .badge {
+      font-size: 0.74rem; font-weight: 700; padding: 3px 9px;
+      border-radius: 99px; background: var(--panel-2); color: var(--accent);
+      border: 1px solid var(--border);
+    }
+    .badge.ep { color: var(--gold); border-color: var(--gold); }
+    .copy-group { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 12px; }
+    button, .btn {
+      cursor: pointer;
+      background: var(--panel-2);
+      color: var(--text);
+      border: 1px solid var(--border);
+      padding: 8px 12px;
+      border-radius: 9px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      transition: all 0.15s;
+      text-decoration: none;
+      text-align: center;
+      display: inline-block;
+    }
+    button:hover, .btn:hover { border-color: var(--accent); color: var(--accent); }
+    .btn-primary {
+      background: var(--accent); color: #061014; border-color: var(--accent); font-weight: 800;
+    }
+    .btn-primary:hover { background: #52f3dc; color: #061014; }
+    .detail-text {
+      margin-top: 10px; padding: 10px; border-radius: 9px;
+      background: #0c121a; border: 1px solid var(--border);
+      font-size: 0.8rem; color: var(--muted); max-height: 120px; overflow-y: auto;
+    }
+
+    .controls {
+      display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 16px;
+      background: var(--panel); padding: 14px; border-radius: 14px; border: 1px solid var(--border);
+    }
+    input, select {
+      background: #0b1017; color: var(--text); border: 1px solid var(--border);
+      padding: 8px 12px; border-radius: 9px; font-size: 0.88rem;
+    }
+    input { flex: 1; min-width: 180px; }
+    .progress-bar-wrap {
+      width: 100%; background: #0a0f15; border-radius: 99px; height: 10px; overflow: hidden; margin-top: 6px;
+    }
+    .progress-bar { height: 100%; background: linear-gradient(90deg, var(--accent), var(--gold)); width: 0%; transition: width 0.25s; }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(275px, 1fr));
+      gap: 14px;
+    }
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px;
+      cursor: pointer;
+      transition: transform 0.14s, border-color 0.14s;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .card:hover, .card.active {
+      border-color: var(--accent);
+      transform: translateY(-2px);
+    }
+    .card.episode-card { border-color: rgba(255, 212, 59, 0.45); background: linear-gradient(180deg, #191e2b, #121822); }
+    .card-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
+    .card h3 { font-size: 0.94rem; margin-bottom: 8px; color: #f8fafc; }
+    .card p { font-size: 0.78rem; color: var(--muted); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+    .card-foot {
+      margin-top: 12px; padding-top: 10px; border-top: 1px solid var(--border);
+      display: flex; justify-content: space-between; align-items: center; font-size: 0.76rem; color: var(--muted);
+    }
+    .check-lbl { display: flex; align-items: center; gap: 6px; cursor: pointer; color: var(--accent); font-weight: 700; }
+    .check-lbl input { min-width: auto; width: 16px; height: 16px; accent-color: var(--accent); }
+    .thumb-img { width: 100%; border-radius: 9px; margin-bottom: 8px; border: 1px solid var(--border); }
+    .toast {
+      position: fixed; bottom: 22px; right: 22px; background: var(--accent); color: #051014;
+      font-weight: 800; padding: 10px 18px; border-radius: 10px; display: none; z-index: 100;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <img src="../output/branding/channel_avatar_800x800.png" alt="Ape With WiFi Avatar" />
+      <div>
+        <h1>APE WITH WIFI (@ApeWithWiFi)</h1>
+        <p>"300,000-Year-Old Cave Brain. 5G Problems." • 30-Day Monetization Studio</p>
+      </div>
+    </div>
+    <div class="stats-row">
+      <div class="stat-pill"><div class="val" id="st-total">100</div><div class="lbl">Rendered MP4s</div></div>
+      <div class="stat-pill"><div class="val" id="st-shorts">90</div><div class="lbl">9:16 Shorts</div></div>
+      <div class="stat-pill"><div class="val" id="st-eps">10</div><div class="lbl">16:9 Full Eps</div></div>
+      <div class="stat-pill"><div class="val" id="st-mins">--</div><div class="lbl">Total Minutes</div></div>
+      <div class="stat-pill"><div class="val" id="st-uploaded">0/100</div><div class="lbl">Uploaded Tracker</div></div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="player-card">
+      <div class="video-wrap">
+        <video id="main-video" controls playsinline preload="metadata"></video>
+      </div>
+      <div class="meta-box">
+        <div class="badges" id="p-badges"></div>
+        <h2 id="p-title">Select any Short or Full Episode</h2>
+        <div class="copy-group">
+          <button onclick="copyField('title')">Copy YT Title</button>
+          <button onclick="copyField('desc')">Copy Description</button>
+          <button onclick="copyField('pinned')">Copy Pinned Comment</button>
+          <button onclick="copyField('tags')">Copy SEO Tags</button>
+          <a id="p-download" class="btn btn-primary" style="grid-column: span 2;" download>Download Ready-to-Upload MP4</a>
+        </div>
+        <div class="detail-text" id="p-script"></div>
+      </div>
+    </aside>
+
+    <main>
+      <div class="controls">
+        <input type="text" id="q-search" placeholder="Search 100 videos by topic, title, or joke..." oninput="renderGrid()" />
+        <select id="f-type" onchange="renderGrid()">
+          <option value="ALL">All 100 Videos (90 Shorts + 10 Full Eps)</option>
+          <option value="SHORT">90 Vertical Shorts (9:16)</option>
+          <option value="FULL_EPISODE">10 Widescreen Full Episodes (16:9 + Thumbnails)</option>
+        </select>
+        <select id="f-chapter" onchange="renderGrid()">
+          <option value="ALL">All 10 Chapters</option>
+        </select>
+        <select id="f-day" onchange="renderGrid()">
+          <option value="ALL">All 30 Days</option>
+        </select>
+        <a href="../output/metadata/30_day_upload_schedule.csv" download class="btn">Download 30-Day CSV</a>
+        <div style="width:100%;">
+          <div style="display:flex;justify-content:space-between;font-size:0.76rem;color:var(--muted);">
+            <span>30-Day YouTube Monetization Upload Progress</span>
+            <span id="prog-pct">0%</span>
+          </div>
+          <div class="progress-bar-wrap"><div class="progress-bar" id="prog-bar"></div></div>
+        </div>
+      </div>
+
+      <div class="grid" id="video-grid"></div>
+    </main>
+  </div>
+
+  <div class="toast" id="toast">Copied!</div>
+
+  <script>
+    let CATALOG = null;
+    let ALL_ITEMS = [];
+    let CURRENT = null;
+    const DONE_KEY = "ape_with_wifi_uploaded_v1";
+    let uploadedSet = new Set(JSON.parse(localStorage.getItem(DONE_KEY) || "[]"));
+
+    async function init() {
+      const res = await fetch("../output/metadata/catalog.json");
+      CATALOG = await res.json();
+      document.getElementById("st-total").textContent = CATALOG.stats.total_videos;
+      document.getElementById("st-shorts").textContent = CATALOG.stats.shorts_count;
+      document.getElementById("st-eps").textContent = CATALOG.stats.episodes_count;
+      document.getElementById("st-mins").textContent = CATALOG.stats.total_runtime_minutes + "m";
+
+      const chSel = document.getElementById("f-chapter");
+      CATALOG.episodes.forEach(ep => {
+        const opt = document.createElement("option");
+        opt.value = ep.chapter_id;
+        opt.textContent = `Ch ${ep.chapter_id}: ${ep.chapter_title}`;
+        chSel.appendChild(opt);
+      });
+      const daySel = document.getElementById("f-day");
+      for (let d = 1; d <= 30; d++) {
+        const opt = document.createElement("option");
+        opt.value = d;
+        opt.textContent = `Day ${d}`;
+        daySel.appendChild(opt);
+      }
+
+      ALL_ITEMS = [...CATALOG.shorts, ...CATALOG.episodes].sort((a, b) => {
+        if (a.day !== b.day) return a.day - b.day;
+        return a.slot.localeCompare(b.slot);
+      });
+
+      updateProgress();
+      renderGrid();
+      if (ALL_ITEMS.length) selectVideo(ALL_ITEMS[0].id);
+    }
+
+    function toggleUploaded(e, id) {
+      e.stopPropagation();
+      if (uploadedSet.has(id)) uploadedSet.delete(id);
+      else uploadedSet.add(id);
+      localStorage.setItem(DONE_KEY, JSON.stringify([...uploadedSet]));
+      updateProgress();
+    }
+
+    function updateProgress() {
+      const n = uploadedSet.size;
+      const tot = ALL_ITEMS.length || 100;
+      const pct = Math.round((n / tot) * 100);
+      document.getElementById("st-uploaded").textContent = `${n}/${tot}`;
+      document.getElementById("prog-pct").textContent = `${pct}% (${n} of ${tot} uploaded)`;
+      document.getElementById("prog-bar").style.width = `${pct}%`;
+    }
+
+    function renderGrid() {
+      const q = document.getElementById("q-search").value.toLowerCase().trim();
+      const t = document.getElementById("f-type").value;
+      const ch = document.getElementById("f-chapter").value;
+      const dy = document.getElementById("f-day").value;
+
+      const filtered = ALL_ITEMS.filter(item => {
+        if (t !== "ALL" && item.type !== t) return false;
+        if (ch !== "ALL" && String(item.chapter_id) !== ch) return false;
+        if (dy !== "ALL" && String(item.day) !== dy) return false;
+        if (q) {
+          const hay = `${item.id} ${item.title} ${item.description} ${item.script_preview || ""} ${item.chapter_title}`.toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+
+      const grid = document.getElementById("video-grid");
+      grid.innerHTML = filtered.map(item => {
+        const isEp = item.type === "FULL_EPISODE";
+        const isAct = CURRENT && CURRENT.id === item.id;
+        const checked = uploadedSet.has(item.id) ? "checked" : "";
+        const thumbHtml = isEp ? `<img class="thumb-img" src="../${item.thumbnail_rel_path}" alt="${item.id} thumbnail" loading="lazy" />` : "";
+        return `
+          <div class="card ${isEp ? 'episode-card' : ''} ${isAct ? 'active' : ''}" onclick="selectVideo('${item.id}')">
+            <div>
+              <div class="card-top">
+                <span class="badge ${isEp ? 'ep' : ''}">${item.id} • Day ${item.day} (${item.slot})</span>
+                <span style="font-size:0.75rem;color:var(--muted);">${item.duration_sec}s</span>
+              </div>
+              ${thumbHtml}
+              <h3>${item.title}</h3>
+              <p>${item.script_preview || item.description}</p>
+            </div>
+            <div class="card-foot">
+              <span>Ch ${item.chapter_id} • ${item.width}x${item.height}</span>
+              <label class="check-lbl" onclick="event.stopPropagation()">
+                <input type="checkbox" ${checked} onchange="toggleUploaded(event, '${item.id}')" />
+                Uploaded
+              </label>
+            </div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    function selectVideo(id) {
+      const item = ALL_ITEMS.find(x => x.id === id);
+      if (!item) return;
+      CURRENT = item;
+      const vid = document.getElementById("main-video");
+      vid.src = "../" + item.video_rel_path;
+      vid.play().catch(() => {});
+
+      document.getElementById("p-title").textContent = item.title;
+      document.getElementById("p-badges").innerHTML = `
+        <span class="badge ${item.type === 'FULL_EPISODE' ? 'ep' : ''}">${item.id}</span>
+        <span class="badge">Day ${item.day} @ ${item.slot}</span>
+        <span class="badge">${item.width}×${item.height} • ${item.duration_sec}s (${item.size_mb} MB)</span>
+        ${item.related_episode ? `<span class="badge">Link Short -> ${item.related_episode}</span>` : ''}
+      `;
+      const dl = document.getElementById("p-download");
+      dl.href = "../" + item.video_rel_path;
+      dl.download = `${item.id}_Day${String(item.day).padStart(2,'0')}.mp4`;
+
+      document.getElementById("p-script").innerHTML = `
+        <strong>Pinned Comment:</strong> ${item.pinned_comment || "Which one got you the worst? Comment below!"}<br/><br/>
+        <strong>Description:</strong> ${item.description}<br/><br/>
+        ${item.script_preview ? `<strong>Full Voiceover Script:</strong> ${item.script_preview}` : ""}
+      `;
+      renderGrid();
+    }
+
+    function copyField(kind) {
+      if (!CURRENT) return;
+      let txt = "";
+      if (kind === "title") txt = CURRENT.title;
+      else if (kind === "desc") txt = CURRENT.description;
+      else if (kind === "pinned") txt = CURRENT.pinned_comment || "Which one got you the worst? Drop your story below!";
+      else if (kind === "tags") txt = (CURRENT.tags || []).join(", ");
+      navigator.clipboard.writeText(txt);
+      const t = document.getElementById("toast");
+      t.textContent = `Copied ${kind.toUpperCase()}!`;
+      t.style.display = "block";
+      setTimeout(() => t.style.display = "none", 1600);
+    }
+
+    init();
+  </script>
+</body>
+</html>
