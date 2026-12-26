@@ -1,0 +1,45 @@
+name: YouTube Daily Auto-Upload
+
+on:
+  schedule:
+    - cron: "15 11 * * *"   # 06:15 EST every day
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Dry run (list only, no upload)"
+        default: "0"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: youtube-upload
+  cancel-in-progress: false
+
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install google-api-python-client google-auth
+      - name: Upload due videos
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          CHANNEL_START_DATE: ${{ vars.CHANNEL_START_DATE }}
+          MAX_UPLOADS_PER_RUN: ${{ vars.MAX_UPLOADS_PER_RUN || '6' }}
+          FULL_VIDEOS_ONLY: ${{ vars.FULL_VIDEOS_ONLY || '0' }}
+          DRY_RUN: ${{ github.event.inputs.dry_run || '0' }}
+        run: python youtube_uploader.py
+      - name: Save progress
+        if: always()
+        run: |
+          git config user.name "ape-bot"
+          git config user.email "ape-bot@users.noreply.github.com"
+          git add output/metadata/youtube_upload_state.json || true
+          git diff --cached --quiet || (git commit -m "chore(youtube): upload progress $(date -u +%F)" && git push)
