@@ -1,0 +1,871 @@
+{
+  "chapter_id": 25,
+  "chapter_title": "Family Gatherings, Holidays & Generational Quirks",
+  "full_episode": {
+    "ep_id": "EP25",
+    "youtube_title": "9 Family & Holiday Quirks Every Household Shares (Animated)",
+    "thumbnail_headline": "\"CALL ME.\"",
+    "thumbnail_sub": "9 UNIVERSAL FAMILY GLITCHES",
+    "thumbnail_pose": "panic",
+    "intro_beats": [
+      {
+        "speaker": "milo",
+        "pose": "coffee_stare",
+        "expression": "deadpan",
+        "sfx": "pop",
+        "visual": "title_card",
+        "visual_data": {
+          "headline": "FAMILY OS GLITCHES",
+          "sub": "Why every house has the exact same sink bag"
+        },
+        "line": "Welcome to Ape With WiFi, where today we investigate how millions of completely unrelated families never held a meeting, yet all agreed to store turkey gravy in margarine tubs and arrive at airports six hours early."
+      },
+      {
+        "speaker": "grug",
+        "pose": "caveman_buttons",
+        "expression": "wide_shock",
+        "sfx": "buzz",
+        "visual": "phone_alert",
+        "visual_data": {
+          "app": "MOM",
+          "header": "Call me.",
+          "body": "(Zero context. Period included.)"
+        },
+        "line": "Mom send two-word text with scary dot at end! Grug heart rate hit two hundred! Turns out she just want soup recipe!"
+      },
+      {
+        "speaker": "chadwick",
+        "pose": "smug_glasses",
+        "expression": "smirk",
+        "sfx": "kaching",
+        "visual": "vs_card",
+        "visual_data": {
+          "left": "$50 TARGET CARD",
+          "right": "$50 AMAZON CARD",
+          "winner": "right"
+        },
+        "line": "And shout-out to the holiday gift-card swap, where two brothers trade fifty-dollar plastic rectangles so multibillion-dollar retailers earn free interest!"
+      },
+      {
+        "speaker": "chloe",
+        "pose": "skeptic_arms",
+        "expression": "deadpan",
+        "sfx": "ding",
+        "visual": "radar",
+        "visual_data": {
+          "title": "DAD SONAR",
+          "blip": "THERMOSTAT +1°F"
+        },
+        "line": "Don't touch the thermostat, grab the TV remote for the whisper-explosion cycle, and let's run all nine."
+      }
+    ],
+    "outro_beats": [
+      {
+        "speaker": "milo",
+        "pose": "pointer",
+        "expression": "smirk",
+        "sfx": "thud",
+        "visual": "receipt",
+        "visual_data": {
+          "title": "HOLIDAY SURVIVAL",
+          "items": [
+            ["Index-Finger Clicks", "4,200"],
+            ["Butter-Tub Decoys", "6"],
+            ["Sink Bags Hoarded", "214"]
+          ],
+          "total": "100% RELATABLE"
+        },
+        "line": "Nine universal family habits proving human genetics is mostly dad-thermostat radar, aggressive nose-distance texting, and generational Tupperware camouflage."
+      },
+      {
+        "speaker": "grug",
+        "pose": "panic",
+        "expression": "manic",
+        "sfx": "slap",
+        "visual": "timeline",
+        "visual_data": {
+          "title": "DAD FLIGHT PLAN",
+          "points": [
+            ["6:00AM", "Pack Van"],
+            ["6:45AM", "Pass TSA"],
+            ["1:30PM", "Boarding"]
+          ]
+        },
+        "line": "Grug already sitting at airport gate for next Christmas flight just so Dad not yell!"
+      },
+      {
+        "speaker": "milo",
+        "pose": "shrug",
+        "expression": "smirk",
+        "sfx": "ding",
+        "visual": "vs_card",
+        "visual_data": {
+          "left": "AUNT'S DATING QUIZ",
+          "right": "SUBSCRIBE FREE",
+          "winner": "right"
+        },
+        "line": "Send this episode to your family group chat—just turn your phone's keyboard click sound off first, and hit subscribe."
+      }
+    ],
+    "description": "Why does every dad wake up from deep REM sleep if someone raises the thermostat by 1 degree? Why does Mom text 'Call me.' with a menacing period just to ask about her Wi-Fi password? And why is there never actual butter inside Grandma's butter tubs?\n\nIn Chapter 25 of Ape With WiFi, Milo, Grug, Chadwick, and Chloe break down 9 hilarious family gathering, holiday, and generational quirks we all share—from blinding 100%-brightness one-finger parent texting, trading $50 holiday gift cards back and forth, and whisper-quiet movie dialogue with deafening explosions, to nosey holiday aunts, 6.5-hour-early airport dads, and the immortal plastic bag full of plastic bags under every sink.\n\nSubscribe to @ApeWithWiFi for new animated comedy & daily Shorts!\nTagline: 300,000-year-old cave brain. 5G problems.\n\n#animation #familycomedy #relatable #holidays #dadhumor #apewithwifi",
+    "tags": [
+      "ape with wifi",
+      "family gatherings comedy",
+      "dad thermostat joke",
+      "dad at the airport",
+      "holiday gift cards",
+      "relatable animation",
+      "mom texting call me",
+      "butter tub leftovers",
+      "bag of plastic bags",
+      "funny animation"
+    ]
+  },
+  "shorts": [
+    {
+      "id": "S217",
+      "chapter_id": 25,
+      "day": 73,
+      "slot": "09:00 EST",
+      "title": "Parents Typing Texts With One Loud Aggressive Index Finger #shorts",
+      "hook_badge": "FAMILY GLITCH #1",
+      "palette": "amber_gold",
+      "description": "Screen brightness on Surface-of-the-Sun, font size 48, and keyboard clicks loud enough to alert air traffic control. #shorts #parents #relatable #animation",
+      "pinned_comment": "After 9 minutes of watching the '...' typing bubble, what 2-word reply does your dad finally send?",
+      "tags": ["shorts", "animation", "parents texting", "boomer phone", "relatable comedy", "funny"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "mind_blown",
+          "expression": "wide_shock",
+          "sfx": "pop",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "DAD PHONE SETTINGS",
+            "bars": [
+              ["BRIGHTNESS", 100],
+              ["CLICK VOLUME", 100],
+              ["TYPING WPM", 4]
+            ]
+          },
+          "line": "Parents over fifty-five hold their iPhones two feet from their nose at solar-flare brightness, stabbing each letter with one rigid index finger while max-volume keyboard clicks echo down the hall."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "squint",
+          "sfx": "slap",
+          "visual": "equation",
+          "visual_data": {
+            "left": "CHIN DOWN",
+            "op": "+",
+            "right": "GLASSES LOW",
+            "result": "LASER STARE"
+          },
+          "line": "Left palm cradle glowing slab like sacred stone tablet! Right pointer finger hammer glass—CLACK, CLACK, BACKSPACE, CLACK!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "ding",
+          "visual": "price_tag",
+          "visual_data": {
+            "old": "12-PT FONT",
+            "new": "BILLBOARD 64-PT",
+            "caption": "3 WORDS PER SCREEN"
+          },
+          "line": "Their font size is cranked so gigantic that everyone three rows behind them on the airplane can read your entire family medical history."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "rimshot",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "8 MINUTES LATER...",
+            "header": "DAD REPLIED:",
+            "body": "Ok 👍"
+          },
+          "line": "You send three paragraphs announcing a promotion and watch the typing bubble pulse for eight straight minutes just to receive 'Ok thumbs-up.'"
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "exhausted",
+          "sfx": "whoosh",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "SUSPENSE LEVEL",
+            "value": "99%",
+            "label": "STILL CLACKING..."
+          },
+          "line": "Pure typewriter warfare for two letters, proving nobody knows suspense until..."
+        }
+      ]
+    },
+    {
+      "id": "S218",
+      "chapter_id": 25,
+      "day": 73,
+      "slot": "14:00 EST",
+      "title": "How Dad's Sixth Sense Detects A 1-Degree Thermostat Change #shorts",
+      "hook_badge": "FAMILY GLITCH #2",
+      "palette": "crimson_alert",
+      "description": "He slept straight through a thunderstorm, yet heard the plastic hallway dial click from 67° to 68°. #shorts #dadhumor #family #animation",
+      "pinned_comment": "What was the official 'put on a sweatshirt if you're cold' temperature rule in your house growing up?",
+      "tags": ["shorts", "animation", "dad thermostat", "family comedy", "relatable", "funny"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "panic",
+          "expression": "wide_shock",
+          "sfx": "scratch",
+          "visual": "radar",
+          "visual_data": {
+            "title": "PATERNAL SONAR",
+            "blip": "68°F BREACH!"
+          },
+          "line": "Nudging the hallway thermostat up from sixty-seven to sixty-eight degrees immediately awakens a sleeping dad three rooms away like you just pulled the pin on a sonar grenade."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "angry",
+          "sfx": "buzz",
+          "visual": "red_flag",
+          "visual_data": {
+            "title": "DAD CATCHPHRASE",
+            "quote": "\"Are we heating the whole neighborhood?!\""
+          },
+          "line": "Furnace relay make microscopic click! Dad kick bedroom door open in plaid slippers demanding who think he made of money!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "pop",
+          "visual": "receipt",
+          "visual_data": {
+            "title": "ACTUAL +1° COST",
+            "items": [
+              ["3 Hours Of Heat", "$0.19"],
+              ["Dad's Dramatic Sigh", "Free"],
+              ["Sweater Lecture", "20 Mins"]
+            ],
+            "total": "19 CENTS"
+          },
+          "line": "Raising the heat one degree for an evening costs roughly nineteen cents, yet he treats it like you set fire to his retirement pension."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "SMART THERMOSTAT",
+            "header": "PIN LOCKED!",
+            "body": "Dad monitoring living room from Home Depot"
+          },
+          "line": "Smart Wi-Fi thermostats made dads unstoppable—now he gets push alerts in aisle nine at Home Depot and freezes you out remotely!"
+        },
+        {
+          "speaker": "milo",
+          "pose": "shrug",
+          "expression": "deadpan",
+          "sfx": "whoosh",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "SOCK LAYERS",
+            "value": "3X",
+            "label": "DO NOT TOUCH DIAL"
+          },
+          "line": "Put on two sweaters first, because modern physics still can't explain how..."
+        }
+      ]
+    },
+    {
+      "id": "S219",
+      "chapter_id": 25,
+      "day": 73,
+      "slot": "19:30 EST",
+      "title": "Trading Two $50 Gift Cards Back And Forth Every Christmas #shorts",
+      "hook_badge": "FAMILY GLITCH #3",
+      "palette": "emerald_money",
+      "description": "Congratulations, we just took $50 that worked everywhere on Earth and restricted it to Chili's and Target. #shorts #holidays #giftcards #animation",
+      "pinned_comment": "How many half-used $3.14 gift cards are currently sitting in your wallet or junk drawer right now?",
+      "tags": ["shorts", "animation", "gift cards", "holiday comedy", "economics", "funny"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "deadpan",
+          "sfx": "pop",
+          "visual": "equation",
+          "visual_data": {
+            "left": "YOUR $50",
+            "op": "<->",
+            "right": "BRO'S $50",
+            "result": "$0 GAINED"
+          },
+          "line": "Every December, millions of relatives solemnly hand each other fifty-dollar Target and Amazon gift cards, exchanging zero net wealth while locking real money onto easy-to-lose plastic rectangles."
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "squint",
+          "sfx": "rimshot",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "$50 CASH (ANYWHERE)",
+            "right": "$50 OLIVE GARDEN",
+            "winner": "left"
+          },
+          "line": "You took fifty dollars of universal legal tender accepted everywhere and downgraded it into store homework because handing over raw cash felt 'impersonal.'"
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "manic",
+          "sfx": "kaching",
+          "visual": "pie_chart",
+          "visual_data": {
+            "title": "CORP GIFT-CARD WIN",
+            "slices": [
+              ["REDEEMED", 78],
+              ["LOST IN DRAWER", 22]
+            ]
+          },
+          "line": "Corporations call unspent balances 'breakage,' baby! Over twenty billion dollars of forgotten drawer plastic is currently giving CFOs interest-free yacht loans!"
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "exhausted",
+          "sfx": "buzz",
+          "visual": "receipt",
+          "visual_data": {
+            "title": "CARD LEFTOVER",
+            "items": [
+              ["Card Balance", "$4.12"],
+              ["Cheapest Item", "$11.99"],
+              ["Out Of Pocket", "$7.87"]
+            ],
+            "total": "FORCED UPSELL"
+          },
+          "line": "Always four dollars twelve cents left on card—too small to buy shirt, too big to throw in trash!"
+        },
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "smirk",
+          "sfx": "whoosh",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "JUNK DRAWER",
+            "value": "$137",
+            "label": "DEAD PLASTIC"
+          },
+          "line": "Retailers pocket billions in unspent card balances purely because..."
+        }
+      ]
+    },
+    {
+      "id": "S220",
+      "chapter_id": 25,
+      "day": 74,
+      "slot": "09:00 EST",
+      "title": "Why Movies Have Whisper Dialogue And Ear-Splitting Explosions #shorts",
+      "hook_badge": "FAMILY GLITCH #4",
+      "palette": "cobalt_tech",
+      "description": "You hold the remote like a bomb defusal trigger oscillating between volume 72 and volume 11 all night. #shorts #movies #relatable #animation",
+      "pinned_comment": "Do you watch literally everything with subtitles turned on now even when it's in your native language?",
+      "tags": ["shorts", "animation", "movie volume", "subtitles", "relatable comedy", "funny"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "panic",
+          "expression": "angry",
+          "sfx": "slap",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "TV DECIBEL MIX",
+            "bars": [
+              ["PLOT SECRET", 6],
+              ["CAR EXPLOSION", 100],
+              ["CHIPOTLE AD", 99]
+            ]
+          },
+          "line": "Modern living-room movie nights force you to crank the TV volume to seventy-four just to hear two gravel-voiced detectives whisper, right before a helicopter explosion blows your drywall out."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "pop",
+          "visual": "red_flag",
+          "visual_data": {
+            "title": "HOLLYWOOD MIXER",
+            "quote": "\"Mixed for 64-speaker IMAX theaters!\""
+          },
+          "line": "Hey, our sound auteur mixed this thriller for Dolby Atmos cinema domes—not our fault your flatscreen speakers point straight backwards at plaster!"
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "wide_shock",
+          "sfx": "buzz",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "COUCH THUMB WORKOUT",
+            "points": [
+              ["9:02", "Vol 74: \"Huh?\""],
+              ["9:03", "BOOM!! Wake Baby"],
+              ["9:04", "Panic Vol 12"]
+            ]
+          },
+          "line": "Hero mumble secret code into collar, Grug lean forward—BOOM! Car insurance commercial shatter living-room window and scare cat onto ceiling!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "ding",
+          "visual": "pie_chart",
+          "visual_data": {
+            "title": "SUBTITLE USERS",
+            "slices": [
+              ["CAPTIONS ON", 84],
+              ["GUESSING PLOT", 16]
+            ]
+          },
+          "line": "That's why eighty percent of viewers under forty just leave closed captions on permanently and read movies like an illuminated audiobook."
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "exhausted",
+          "sfx": "whoosh",
+          "visual": "radar",
+          "visual_data": {
+            "title": "REMOTE GUARD",
+            "blip": "THUMB ON MINUS"
+          },
+          "line": "Subtitles stay glued on permanently in every household where..."
+        }
+      ]
+    },
+    {
+      "id": "S221",
+      "chapter_id": 25,
+      "day": 74,
+      "slot": "14:00 EST",
+      "title": "Your Aunt Asking Why You're Still Single Over Deviled Eggs #shorts",
+      "hook_badge": "FAMILY GLITCH #5",
+      "palette": "violet_brain",
+      "description": "Coat isn't even on the coat rack yet and Aunt Brenda is running a full FBI deposition on your love life. #shorts #holidays #family #animation",
+      "pinned_comment": "What's your funniest comeback when a relative asks 'So when are you settling down?' at dinner?",
+      "tags": ["shorts", "animation", "holiday dinner", "single life", "family comedy", "funny"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "panic",
+          "expression": "wide_shock",
+          "sfx": "scratch",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "ARRIVAL SPEEDRUN",
+            "points": [
+              ["0:04", "Step Inside"],
+              ["0:11", "Grab 1 Egg"],
+              ["0:14", "\"Still Single?!\""]
+            ]
+          },
+          "line": "You cannot take off your winter coat at a holiday gathering before an aunt on her third divorce corners you near the deviled eggs demanding to know why you're still single."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "manic",
+          "sfx": "pop",
+          "visual": "red_flag",
+          "visual_data": {
+            "title": "AUNT MATCHMAKER",
+            "quote": "\"My dentist's nephew collects ferrets!\""
+          },
+          "line": "Ooh, let me set you up with my chiropractor's stepson! He's forty-one, between bands, and only slightly banned from three Applebee's!"
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "buzz",
+          "visual": "funnel",
+          "visual_data": {
+            "title": "NEVER-ENDING GRILL",
+            "steps": [
+              "\"WHERE'S PARTNER?\"",
+              "\"WHEN'S WEDDING?\"",
+              "\"WHERE'S BABY #2?\""
+            ]
+          },
+          "line": "Even if Grug bring girlfriend, Aunt immediately point at ring finger! Get married, she ask about baby before cake cut!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "smirk",
+          "sfx": "rimshot",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "POLITE DODGE",
+            "right": "ASK ABOUT HER EX",
+            "winner": "right"
+          },
+          "line": "Pro tip: ask how Cousin Brayden's court date went and watch her vanish toward the casserole dish at Mach two."
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "deadpan",
+          "sfx": "whoosh",
+          "visual": "radar",
+          "visual_data": {
+            "title": "BUFFET AMBUSH",
+            "blip": "AUNT AT 2 O'CLOCK"
+          },
+          "line": "Forget small talk—the holiday interrogation timer starts the millisecond you realize..."
+        }
+      ]
+    },
+    {
+      "id": "S222",
+      "chapter_id": 25,
+      "day": 74,
+      "slot": "19:30 EST",
+      "title": "Why Dads Insist On Reaching The Airport 6 Hours Early #shorts",
+      "hook_badge": "FAMILY GLITCH #6",
+      "palette": "slate_teal",
+      "description": "Flight boards at 4:00 PM. We cleared TSA security at 10:18 AM. Dad just whispered 'Good thing we beat the rush.' #shorts #airport #dadhumor #animation",
+      "pinned_comment": "Are you Team 'Sit at the gate 4 hours early' or Team 'Sprint up as they close the boarding door'?",
+      "tags": ["shorts", "animation", "airport dad", "travel comedy", "family", "funny"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "exhausted",
+          "sfx": "buzz",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "4:00 PM DOMESTIC",
+            "points": [
+              ["9:30AM", "Keys Jingling"],
+              ["10:20AM", "Clear TSA"],
+              ["3:30PM", "Still Waiting"]
+            ]
+          },
+          "line": "Telling a suburban dad your domestic flight boards at four P.M. guarantees he'll stand by the front door jingling keys at nine-thirty A.M. muttering about imaginary TSA gridlock."
+        },
+        {
+          "speaker": "grug",
+          "pose": "panic",
+          "expression": "manic",
+          "sfx": "slap",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "DAD TRAVEL ANXIETY",
+            "value": "100%",
+            "label": "WHAT IF 4 FLAT TIRES?!"
+          },
+          "line": "What if highway bridge collapse, luggage scale break, AND shuttle bus catch fire?! Pack cooler into trunk NOW, we behind schedule!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "pop",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "ACTUAL TIME SPENT",
+            "bars": [
+              ["TSA SECURITY", 8],
+              ["STARING AT GATE", 92]
+            ]
+          },
+          "line": "You breeze through security in eleven minutes flat, walk up to verify the gate physically exists, then camp on metal chairs while three earlier flights depart."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "receipt",
+          "visual_data": {
+            "title": "HUDSON NEWS TRAP",
+            "items": [
+              ["Bottled Water", "$8.50"],
+              ["Dry Sandwich", "$19.00"],
+              ["Neck Pillow", "$34.00"]
+            ],
+            "total": "$61.50 BOREDOM"
+          },
+          "line": "Airport vendors love early dads! Five hours of terminal boredom turns every traveler into a captive customer buying nineteen-dollar turkey wraps!"
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "deadpan",
+          "sfx": "whoosh",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "SLEEPING IN",
+            "right": "DAD'S STOPWATCH",
+            "winner": "right"
+          },
+          "line": "Enjoy five hours at Gate B14 eating an eighteen-dollar pretzel, all because..."
+        }
+      ]
+    },
+    {
+      "id": "S223",
+      "chapter_id": 25,
+      "day": 75,
+      "slot": "09:00 EST",
+      "title": "The Pure Terror Of Mom Texting 'Call Me.' With A Period #shorts",
+      "hook_badge": "FAMILY GLITCH #7",
+      "palette": "crimson_alert",
+      "description": "In five seconds you mentally confess to crimes from 2014, and she just wants to know which Netflix profile to click. #shorts #mom #texting #animation",
+      "pinned_comment": "What was the most anticlimactic reason someone sent you an ominous 'Call me.' or 'We need to talk.' text?",
+      "tags": ["shorts", "animation", "mom texts", "anxiety comedy", "relatable", "funny"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "panic",
+          "expression": "wide_shock",
+          "sfx": "scratch",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "MOM (11:42 AM)",
+            "header": "Call me.",
+            "body": "Read 11:42 AM • No follow-up"
+          },
+          "line": "Nothing spikes human cortisol faster than your mom texting the two words 'Call me.' with a cold punctuation period and zero context, only to ask how to rotate a PDF."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "buzz",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "HEART RATE",
+            "value": "195 BPM",
+            "label": "WHO DIED?! AM I SUED?!"
+          },
+          "line": "Grug sprint out of work meeting! Did childhood dog run away?! Did Mom find seventh-grade report card under floorboard?!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "thud",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "GEN-Z PERIOD = FURIOUS",
+            "right": "MOM PERIOD = GRAMMAR",
+            "winner": "left"
+          },
+          "line": "And naturally, when you dial her back within four seconds, she doesn't answer for twenty minutes because her phone is buried inside her purse."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "rimshot",
+          "visual": "red_flag",
+          "visual_data": {
+            "title": "ACTUAL EMERGENCY",
+            "quote": "\"Oh hi honey, are avocados 2-for-$3?\""
+          },
+          "line": "Then she picks up super breezy like, 'Oh hey sweetie! Do you remember the password for Hulu, or should I buy rotisserie chicken?'"
+        },
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "exhausted",
+          "sfx": "whoosh",
+          "visual": "equation",
+          "visual_data": {
+            "left": "2 WORDS",
+            "op": "+",
+            "right": "1 PERIOD",
+            "result": "-3 YEARS LIFE"
+          },
+          "line": "Your soul leaves your body during those four rings simply because..."
+        }
+      ]
+    },
+    {
+      "id": "S224",
+      "chapter_id": 25,
+      "day": 75,
+      "slot": "14:00 EST",
+      "title": "Why Grandma's Butter Tubs Hold Everything Except Butter #shorts",
+      "hook_badge": "FAMILY GLITCH #8",
+      "palette": "amber_gold",
+      "description": "First cousin to the blue Danish cookie tin filled exclusively with sewing needles since 1996. #shorts #grandma #relatable #animation",
+      "pinned_comment": "Between the Country Crock leftover tub and the Danish sewing-kit cookie tin, which betrayal hurt worse as a kid?",
+      "tags": ["shorts", "animation", "grandma house", "butter tub", "cookie tin", "relatable comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "smirk",
+          "sfx": "pop",
+          "visual": "pie_chart",
+          "visual_data": {
+            "title": "COUNTRY CROCK TUB",
+            "slices": [
+              ["COLD STEW", 65],
+              ["FROZEN GRAVY", 35]
+            ]
+          },
+          "line": "Opening a plastic Country Crock tub inside Grandma's refrigerator is pure culinary Russian roulette because it holds leftover turkey gravy, dill beans, or tomato sauce—never once actual butter."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "wide_shock",
+          "sfx": "slap",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "BLUE COOKIE TIN",
+            "right": "400 SEWING NEEDLES",
+            "winner": "right"
+          },
+          "line": "Grug toast bagel, pop brown tub lid—SURPRISE, cold beef stroganoff! Grug reach for royal blue cookie tin—SURPRISE, thimbles and thread!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "ding",
+          "visual": "red_flag",
+          "visual_data": {
+            "title": "GRANDMA TUPPERWARE LAW",
+            "quote": "\"Bring my Cool Whip bowl back Sunday!\""
+          },
+          "line": "She owns forty brand-new glass containers in the cabinet, yet sends you home guarding a dishwasher-warped margarine tub like family heirloom silver."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "price_tag",
+          "visual_data": {
+            "old": "BUY TUPPERWARE",
+            "new": "$0 REUSE",
+            "caption": "ORANGE STAIN PERMANENT"
+          },
+          "line": "Plus that inner plastic has permanent orange spaghetti-sauce patina from the Clinton administration—that's seasoned flavor engineering, baby!"
+        },
+        {
+          "speaker": "milo",
+          "pose": "shrug",
+          "expression": "smirk",
+          "sfx": "whoosh",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "TRUST ISSUES",
+            "value": "97%",
+            "label": "CHECK EVERY LID"
+          },
+          "line": "Generational trust issues begin in childhood right at midnight when you discover..."
+        }
+      ]
+    },
+    {
+      "id": "S225",
+      "chapter_id": 25,
+      "day": 75,
+      "slot": "19:30 EST",
+      "title": "The Immortal Bag Of 200 Plastic Bags Under Every Sink #shorts",
+      "hook_badge": "FAMILY GLITCH #9",
+      "palette": "emerald_money",
+      "description": "Nobody ever taught us to create the Mother Bag under the kitchen pipes—it is hardwired into human DNA. #shorts #relatable #comedy #animation",
+      "pinned_comment": "Be honest: right under your kitchen sink or pantry door right now, is the Mother Bag currently thriving?",
+      "tags": ["shorts", "animation", "bag of bags", "kitchen sink", "relatable comedy", "funny"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "mind_blown",
+          "expression": "wide_shock",
+          "sfx": "pop",
+          "visual": "title_card",
+          "visual_data": {
+            "headline": "THE MOTHER BAG",
+            "sub": "1 giant bag pregnant with 200 smaller bags"
+          },
+          "line": "Across every tax bracket and culture on Earth, underneath the kitchen sink lives one bloated mother-bag stuffed with two hundred crumpled grocery bags nobody has touched since 2019."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "buzz",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "HOARD INSTINCT",
+            "value": "100%",
+            "label": "\"GOOD FOR BATHROOM BIN!\""
+          },
+          "line": "Throw away perfectly good crinkly bag?! NEVER! Might need small bathroom trash liner or wet shoe wrapper in year 2034!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "thud",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "SINK CABINET RATIO",
+            "bars": [
+              ["DISH SOAP", 10],
+              ["BAG MONSTER", 90]
+            ]
+          },
+          "line": "You stuff twelve new bags in every month and use two, until opening the cabinet door launches a spring-loaded polyurethane avalanche onto your shins."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "rimshot",
+          "visual": "equation",
+          "visual_data": {
+            "left": "PLASTIC BAN",
+            "op": "=",
+            "right": "40 TOTE BAGS",
+            "result": "LEFT IN CAR TRUNK"
+          },
+          "line": "And where cities banned thin bags, people just evolved a closet stuffed with forty thick reusable totes they forget in their trunk every trip!"
+        },
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "smirk",
+          "sfx": "whoosh",
+          "visual": "radar",
+          "visual_data": {
+            "title": "GLOBAL CONSTANT",
+            "blip": "100% OF HOMES"
+          },
+          "line": "We will colonize Mars and build quantum spaceships, yet you already know..."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,880 @@
+{
+  "chapter_id": 14,
+  "chapter_title": "Travel, Airlines & Hotel Psychological Warfare",
+  "full_episode": {
+    "ep_id": "EP14",
+    "youtube_title": "9 Travel, Airline & Hotel Traps Engineered To Break You (Animated)",
+    "thumbnail_headline": "GROUP 9 STANDING?!",
+    "thumbnail_sub": "9 TRAVEL WARFARE TRAPS",
+    "thumbnail_pose": "panic",
+    "intro_beats": [
+      {
+        "speaker": "milo",
+        "pose": "coffee_stare",
+        "expression": "deadpan",
+        "sfx": "pop",
+        "visual": "title_card",
+        "visual_data": {
+          "headline": "VACATION WARFARE",
+          "sub": "Paying $1,800 to suffer in new zip codes"
+        },
+        "line": "Welcome to Ape With WiFi, where today we examine modern leisure travel—the cherished ritual of spending two thousand dollars to stand in security lines in your socks, wrestle a stranger for three inches of plastic armrest, and do laundry before a ten A.M. checkout."
+      },
+      {
+        "speaker": "chadwick",
+        "pose": "smug_glasses",
+        "expression": "smirk",
+        "sfx": "kaching",
+        "visual": "receipt",
+        "visual_data": {
+          "title": "BASIC ECONOMY",
+          "items": [
+            ["Seat Bolt", "$189"],
+            ["Oxygen Fee", "$54"],
+            ["Bag Tax", "$75"]
+          ],
+          "total": "$318"
+        },
+        "line": "Hey, aviation is a miracle! You're flying through the stratosphere in a pressurized aluminum chair—naturally, bringing a backpack with wheels costs more than the ticket."
+      },
+      {
+        "speaker": "grug",
+        "pose": "caveman_buttons",
+        "expression": "manic",
+        "sfx": "buzz",
+        "visual": "brain_meter",
+        "visual_data": {
+          "title": "AIRPORT SANITY",
+          "value": "1%",
+          "label": "BUY GIANT TOBLERONE"
+        },
+        "line": "Airport dimension have no time or laws! People drinking margarita at six A.M. next to Cinnabon while Grug pack nine emergency underpants!"
+      },
+      {
+        "speaker": "chloe",
+        "pose": "skeptic_arms",
+        "expression": "deadpan",
+        "sfx": "ding",
+        "visual": "radar",
+        "visual_data": {
+          "title": "GATE RADAR",
+          "blip": "GROUP 9 HOVERING"
+        },
+        "line": "Please return your tray tables to their upright and locked positions. Roll the tape."
+      }
+    ],
+    "outro_beats": [
+      {
+        "speaker": "milo",
+        "pose": "pointer",
+        "expression": "exhausted",
+        "sfx": "thud",
+        "visual": "timeline",
+        "visual_data": {
+          "title": "EVERY VACATION",
+          "points": [
+            ["Day 1", "Airport Hell"],
+            ["Day 3", "Chores"],
+            ["Home", "Need Vacation"]
+          ]
+        },
+        "line": "Nine psychological endurance tests explaining why every modern vacation requires three additional recovery days at home just to recover from relaxing."
+      },
+      {
+        "speaker": "grug",
+        "pose": "panic",
+        "expression": "wide_shock",
+        "sfx": "slap",
+        "visual": "equation",
+        "visual_data": {
+          "left": "BLACKOUT GAP",
+          "op": "+",
+          "right": "6:12 SUN",
+          "result": "PANTS HANGER CLIP"
+        },
+        "line": "Next summer Grug staying in cave with curtains clipped shut and zero cleaning fee!"
+      },
+      {
+        "speaker": "milo",
+        "pose": "shrug",
+        "expression": "smirk",
+        "sfx": "ding",
+        "visual": "vs_card",
+        "visual_data": {
+          "left": "SEAT 27B",
+          "right": "SUBSCRIBE FREE",
+          "winner": "right"
+        },
+        "line": "Before you board Group Nine, hit subscribe—both armrests are yours, legroom is unlimited, and we will never hand you a laminated chore list."
+      }
+    ],
+    "description": "Why do Boarding Group 9 passengers hover six inches from the gate scanner 40 minutes before Group 1 is even called? How did vacation rentals start charging a $195 cleaning fee PLUS a 12-item chore binder? And why has no hotel on Earth figured out how to make blackout curtains overlap by two inches?\n\nIn Chapter 14 of Ape With WiFi, Milo, Grug, Chadwick, and Chloe break down 9 pieces of Travel, Airlines & Hotel Psychological Warfare—from middle-seat armrest cold wars and duty-free giant Toblerone trances to packing 9 pairs of emergency underwear for 48 hours and sun-faded tourist-trap pasta menus.\n\nSubscribe to @ApeWithWiFi for new animated episodes & daily Shorts!\nTagline: 300,000-year-old cave brain. 5G problems.\n\n#animation #comedy #travelhumor #airlines #hotels #psychology #apewithwifi",
+    "tags": [
+      "ape with wifi",
+      "travel comedy animation",
+      "airport gate lice funny",
+      "airbnb cleaning fee chores",
+      "middle seat armrest rule",
+      "hotel blackout curtain gap",
+      "overpacking underwear meme",
+      "duty free toblerone",
+      "rental car insurance upsell",
+      "sam onella style"
+    ]
+  },
+  "shorts": [
+    {
+      "id": "S118",
+      "chapter_id": 14,
+      "day": 40,
+      "slot": "09:00 EST",
+      "title": "Why Boarding Group 9 Stands Up 40 Minutes Early #shorts",
+      "hook_badge": "TRAVEL WARFARE #1",
+      "palette": "cobalt_tech",
+      "description": "Your seat is bolted to the floor of the plane, yet 60 strangers form a human phalanx around the scanner before the pilot even arrives. #shorts #animation #travel #comedy",
+      "pinned_comment": "What makes humans fight so hard to sit inside a cramped metal tube 25 minutes earlier than necessary?",
+      "tags": ["shorts", "animation", "comedy", "airport", "airlines", "travel humor"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "mind_blown",
+          "expression": "angry",
+          "sfx": "buzz",
+          "visual": "radar",
+          "visual_data": {
+            "title": "GATE SCANNER",
+            "blip": "GROUP 9 BLOCKADE"
+          },
+          "line": "Jumping out of your airport chair to hover six inches from the boarding scanner forty minutes early even though your ticket literally says 'Boarding Group Nine.'"
+        },
+        {
+          "speaker": "grug",
+          "pose": "panic",
+          "expression": "manic",
+          "sfx": "scratch",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "HERD PANIC",
+            "value": "99%",
+            "label": "GUARD THE CARPET"
+          },
+          "line": "Gate agent touched microphone! Must form giant human barricade around Group One lane so airplane not leave without Row Thirty-Four!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "pop",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "TERMINAL CHAIR",
+            "right": "CRAMPED TUBE",
+            "winner": "left"
+          },
+          "line": "Your seat is assigned, bolted to the floor, and not going anywhere—why are you fighting to sit in a fart-filled metal tube longer?"
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "BIN SPACE LEFT",
+            "bars": [
+              ["GROUP 2", 85],
+              ["GROUP 9", 0]
+            ]
+          },
+          "line": "Because if Group Nine boards last, your roller bag goes to Toledo while you fly to Miami!"
+        },
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "exhausted",
+          "sfx": "whoosh",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "GATE LICE CLOCK",
+            "points": [
+              ["-40m", "Stand Up"],
+              ["-10m", "Block Lane"],
+              ["0m", "Board Last"]
+            ]
+          },
+          "line": "Which explains why the second an intercom crackles, your inner caveman starts..."
+        }
+      ]
+    },
+    {
+      "id": "S119",
+      "chapter_id": 14,
+      "day": 40,
+      "slot": "14:00 EST",
+      "title": "The Unspoken Middle-Seat Airplane Armrest Cold War #shorts",
+      "hook_badge": "TRAVEL WARFARE #2",
+      "palette": "crimson_alert",
+      "description": "Window gets the wall, aisle gets a free leg, middle gets BOTH armrests. Violators belong on a no-fly list. #shorts #animation #flying #comedy",
+      "pinned_comment": "Settle it once and for all: does the middle seat legally own BOTH armrests?",
+      "tags": ["shorts", "animation", "airplane", "middle seat", "travel comedy", "etiquette"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "panic",
+          "expression": "angry",
+          "sfx": "slap",
+          "visual": "pie_chart",
+          "visual_data": {
+            "title": "SEAT 27B SPACE",
+            "slices": [
+              ["NEIGHBOR ELBOWS", 92],
+              ["YOUR RIBS", 8]
+            ]
+          },
+          "line": "Getting wedged into seat twenty-seven B and fighting a silent four-hour elbow war because the window guy and aisle guy annexed both armrests."
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "angry",
+          "sfx": "ding",
+          "visual": "title_card",
+          "visual_data": {
+            "headline": "AVIATION LAW",
+            "sub": "Middle seat owns BOTH armrests"
+          },
+          "line": "Listen up, aviation law is sacred: window gets the wall and view, aisle gets legroom, middle seat gets BOTH armrests. We live in a society."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "squint",
+          "sfx": "buzz",
+          "visual": "radar",
+          "visual_data": {
+            "title": "BORDER PATROL",
+            "blip": "2MM INCURSION"
+          },
+          "line": "Aisle stranger elbow encroaching two millimeters past border! Grug wait till stranger sip ginger ale, then reclaim territory!"
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "exhausted",
+          "sfx": "thud",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "ASK POLITELY",
+            "right": "MUMMY POSE 4H",
+            "winner": "right"
+          },
+          "line": "Instead of speaking four polite words out loud, you sit there with your arms crossed like an Egyptian mummy in economy class."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "whoosh",
+          "visual": "equation",
+          "visual_data": {
+            "left": "3 ELBOWS",
+            "op": "/",
+            "right": "2 RESTS",
+            "result": "4H COLD WAR"
+          },
+          "line": "Nothing on Earth tests unspoken human diplomacy quite like..."
+        }
+      ]
+    },
+    {
+      "id": "S120",
+      "chapter_id": 14,
+      "day": 40,
+      "slot": "19:30 EST",
+      "title": "Paying A $195 Cleaning Fee Plus A 12-Item Chore List #shorts",
+      "hook_badge": "TRAVEL WARFARE #3",
+      "palette": "emerald_money",
+      "description": "Nothing screams relaxing vacation like paying $195 to strip beds, run detergent, and haul recycling three blocks before 10 AM. #shorts #animation #airbnb #comedy",
+      "pinned_comment": "What was the most outrageous checkout chore a vacation rental host ever demanded while charging a huge cleaning fee?",
+      "tags": ["shorts", "animation", "vacation rental", "cleaning fee", "travel scams", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "mind_blown",
+          "expression": "wide_shock",
+          "sfx": "scratch",
+          "visual": "receipt",
+          "visual_data": {
+            "title": "COZY CABIN BILL",
+            "items": [
+              ["2 Nights", "$240"],
+              ["Cleaning Fee", "$195"],
+              ["Service Fee", "$88"]
+            ],
+            "total": "$523"
+          },
+          "line": "Paying a hundred-and-ninety-five-dollar vacation rental 'cleaning fee' at checkout, then walking inside to find a laminated twelve-item chore binder taped to the kitchen counter."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "funnel",
+          "visual_data": {
+            "title": "10AM CHECKOUT",
+            "steps": [
+              "STRIP ALL BEDS",
+              "RUN DISHWASHER",
+              "MOW FRONT LAWN"
+            ]
+          },
+          "line": "Welcome to Casa Relax! Before our ten A.M. checkout, strip every bed, start the dishwasher, haul trash three blocks, and mow the lawn!"
+        },
+        {
+          "speaker": "grug",
+          "pose": "shrug",
+          "expression": "angry",
+          "sfx": "slap",
+          "visual": "equation",
+          "visual_data": {
+            "left": "$195 FEE",
+            "op": "+",
+            "right": "MY LABOR",
+            "result": "WHO CLEANS?!"
+          },
+          "line": "If Grug doing laundry, scrubbing sink, and sorting recycling on vacation, what hundred ninety-five dollars paying for?!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "rimshot",
+          "visual": "price_tag",
+          "visual_data": {
+            "old": "VACATION",
+            "new": "MAID COSPLAY",
+            "caption": "5 STARS OR WE FINE YOU"
+          },
+          "line": "Congratulations, you paid four hundred bucks a night to roleplay as an unpaid housekeeper with a strict ten A.M. curfew."
+        },
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "smirk",
+          "sfx": "whoosh",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "CHORE BINDER",
+            "right": "BORING HOTEL",
+            "winner": "right"
+          },
+          "line": "Suddenly a beige highway hotel looks like paradise right after..."
+        }
+      ]
+    },
+    {
+      "id": "S121",
+      "chapter_id": 14,
+      "day": 41,
+      "slot": "09:00 EST",
+      "title": "The Airport Duty-Free Giant Toblerone Hypnosis Trance #shorts",
+      "hook_badge": "TRAVEL WARFARE #4",
+      "palette": "amber_gold",
+      "description": "Nobody has ever bought a 4-pound triangular prism of Swiss nougat on a normal Tuesday—only inside international duty-free limbo. #shorts #animation #airport #comedy",
+      "pinned_comment": "Why does walking through airport Duty-Free make a 3-foot-long Toblerone feel like an essential survival supply?",
+      "tags": ["shorts", "animation", "duty free", "toblerone", "airport humor", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "wide_shock",
+          "sfx": "pop",
+          "visual": "title_card",
+          "visual_data": {
+            "headline": "DUTY-FREE ZONE",
+            "sub": "Laws of finance do not apply"
+          },
+          "line": "Wandering through airport duty-free at six-thirty A.M. in a jet-lagged trance and feeling spiritually obligated to buy a three-foot-long triangular Swiss chocolate bar."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "ding",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "AIRPORT BRAIN",
+            "value": "100%",
+            "label": "MONEY IS FAKE HERE"
+          },
+          "line": "NO TAX ZONE! Airport rules mean money fake! Grug spray nine designer colognes on wrists and grab giant yellow prism!"
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "price_tag",
+          "visual_data": {
+            "old": "$31 WITH TAX",
+            "new": "€29 DUTY FREE",
+            "caption": "4 POUNDS OF NOUGAT"
+          },
+          "line": "Only twenty-nine euros for four pounds of nougat shaped like the Matterhorn, sir—practically an investment portfolio!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "rimshot",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "TOBLERONE SALES",
+            "bars": [
+              ["NORMAL STORE", 1],
+              ["TERMINAL 4", 99]
+            ]
+          },
+          "line": "Have you ever once purchased a Toblerone at a regular grocery store on a Wednesday? No. Only inside international limbo."
+        },
+        {
+          "speaker": "milo",
+          "pose": "shrug",
+          "expression": "exhausted",
+          "sfx": "whoosh",
+          "visual": "equation",
+          "visual_data": {
+            "left": "6AM JETLAG",
+            "op": "+",
+            "right": "NO TAX",
+            "result": "GIANT PRISM"
+          },
+          "line": "Because normal financial judgment completely shuts down the instant you start..."
+        }
+      ]
+    },
+    {
+      "id": "S122",
+      "chapter_id": 14,
+      "day": 41,
+      "slot": "14:00 EST",
+      "title": "Packing 9 Pairs Of Emergency Underwear For A 2-Day Trip #shorts",
+      "hook_badge": "TRAVEL WARFARE #5",
+      "palette": "violet_brain",
+      "description": "Packing like you plan on catastrophically soiling yourself four times a day, then wearing the exact same gray hoodie all weekend. #shorts #animation #packing #relatable",
+      "pinned_comment": "What's your mathematical formula for how many extra 'just-in-case' pairs of underwear to pack for a weekend?",
+      "tags": ["shorts", "animation", "overpacking", "travel relatable", "funny", "psychology"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "panic",
+          "expression": "manic",
+          "sfx": "thud",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "48-HOUR SUITCASE",
+            "bars": [
+              ["DAYS GONE", 2],
+              ["UNDERWEAR", 90]
+            ]
+          },
+          "line": "Packing fourteen outfits, three pairs of shoes, and nine pairs of emergency underwear into a bursting carry-on for a forty-eight-hour weekend trip."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "wide_shock",
+          "sfx": "buzz",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "DISASTER PREP",
+            "value": "99%",
+            "label": "SURPRISE GALA READY"
+          },
+          "line": "What if Grug invited to surprise tuxedo gala?! What if Grug fall in river three times per day?!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "pop",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "ACCIDENT RECORD",
+            "points": [
+              ["1998", "Last Incident"],
+              ["2026", "0 Incidents"],
+              ["Bag", "9 Spares"]
+            ]
+          },
+          "line": "Let's check your historical travel data: you haven't soiled yourself nine times in a weekend since nineteen-ninety-eight."
+        },
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "exhausted",
+          "sfx": "scratch",
+          "visual": "pie_chart",
+          "visual_data": {
+            "title": "CLOTHES WORN",
+            "slices": [
+              ["1 GRAY HOODIE", 90],
+              ["OTHER 13 FITS", 10]
+            ]
+          },
+          "line": "Then you wear the exact same gray hoodie both days and kneel on your suitcase zipper sweating just to fly eleven clean shirts home."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "whoosh",
+          "visual": "equation",
+          "visual_data": {
+            "left": "2 DAYS",
+            "op": "x",
+            "right": "PARANOIA",
+            "result": "$65 BAG FEE"
+          },
+          "line": "And next month you'll still ignore every law of math by..."
+        }
+      ]
+    },
+    {
+      "id": "S123",
+      "chapter_id": 14,
+      "day": 41,
+      "slot": "19:30 EST",
+      "title": "The 1-Inch Hotel Curtain Gap Firing A Sun Laser At Your Face #shorts",
+      "hook_badge": "TRAVEL WARFARE #6",
+      "palette": "slate_teal",
+      "description": "Every hotel room on Earth leaves a 1-inch blackout curtain gap requiring closet pants-hanger clip engineering. #shorts #animation #hotels #travelhacks",
+      "pinned_comment": "Do you also raid the hotel closet for the wooden pants hanger with metal clips to clamp the curtains shut?",
+      "tags": ["shorts", "animation", "hotel curtains", "travel comedy", "relatable", "sleep"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "panic",
+          "expression": "angry",
+          "sfx": "buzz",
+          "visual": "radar",
+          "visual_data": {
+            "title": "6:12 AM PILLOW",
+            "blip": "SOLAR RETINA BEAM"
+          },
+          "line": "Waking up in a hotel room at six-twelve A.M. because the heavy blackout curtains refuse to overlap and fire a one-inch solar laser straight into your left retina."
+        },
+        {
+          "speaker": "grug",
+          "pose": "panic",
+          "expression": "manic",
+          "sfx": "slap",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "YANK SHUT",
+            "right": "SLIDES OPEN 2\"",
+            "winner": "right"
+          },
+          "line": "SUN BEAM BURNING LIKE MAGNIFYING GLASS! Grug yank curtains together—curtains slide two inches back apart out of spite!"
+        },
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "squint",
+          "sfx": "pop",
+          "visual": "funnel",
+          "visual_data": {
+            "title": "6AM ENGINEERING",
+            "steps": [
+              "PANTS HANGER CLIP",
+              "IRONING BOARD",
+              "DESK CHAIR"
+            ]
+          },
+          "line": "So you engineer a desperate structural barricade using pants hangers with the little metal clips, an ironing board, and a desk chair."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "receipt",
+          "visual_data": {
+            "title": "HOTEL SAVINGS",
+            "items": [
+              ["2\" Extra Cloth", "$0"],
+              ["Resort Fee", "$49"]
+            ],
+            "total": "$49"
+          },
+          "line": "Hey, installing two extra inches of curtain fabric across four hundred rooms would've cost corporate thirty-seven whole dollars!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "whoosh",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "VACATION SLEEP",
+            "value": "12%",
+            "label": "BLINDED AT DAWN"
+          },
+          "line": "Nothing in hospitality humbles a sleep-deprived traveler faster than..."
+        }
+      ]
+    },
+    {
+      "id": "S124",
+      "chapter_id": 14,
+      "day": 42,
+      "slot": "09:00 EST",
+      "title": "How A $29 Rental Car Turns Into $140/Day At The Counter #shorts",
+      "hook_badge": "TRAVEL WARFARE #7",
+      "palette": "emerald_money",
+      "description": "Twelve minutes of counter fearmongering about raccoon hailstone gravel waivers and suddenly your Nissan Versa costs helicopter money. #shorts #animation #rentalcar #scams",
+      "pinned_comment": "How hard did a rental car counter agent try to scare you when you declined their $44/day damage waiver?",
+      "tags": ["shorts", "animation", "rental car", "travel scams", "hidden fees", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "mind_blown",
+          "expression": "angry",
+          "sfx": "scratch",
+          "visual": "price_tag",
+          "visual_data": {
+            "old": "$29/DAY WEB",
+            "new": "$138/DAY DESK",
+            "caption": "FEAR TAX APPLIED"
+          },
+          "line": "Reserving a twenty-nine-dollar economy rental car online, only for the counter agent to spend twelve minutes threatening you with financial ruin unless you add forty-four-dollar daily insurance."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "red_flag",
+          "visual_data": {
+            "title": "COUNTER SCARE TACTIC",
+            "quote": "\"Credit cards don't cover gravel ghosts\""
+          },
+          "line": "Your credit card covers collisions, sure—but does it cover 'loss-of-use hailstone gravel fees' when a raccoon keys your bumper?"
+        },
+        {
+          "speaker": "grug",
+          "pose": "panic",
+          "expression": "wide_shock",
+          "sfx": "buzz",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "DECISION STAMINA",
+            "value": "3%",
+            "label": "JUST WANT KEYS"
+          },
+          "line": "Agent squinting ominously! Pen hovering over scary waiver box! Grug exhausted after six-hour flight—Grug sign everything!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "rimshot",
+          "visual": "receipt",
+          "visual_data": {
+            "title": "VERSA INVOICE",
+            "items": [
+              ["Car Base", "$29"],
+              ["Doom Shield", "$44"],
+              ["Toll Box + Gas", "$65"]
+            ],
+            "total": "$138/DAY"
+          },
+          "line": "Congrats, your twenty-nine-dollar Nissan Versa now costs more per day than leasing a helicopter, plus nineteen bucks a gallon for prepaid gas."
+        },
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "exhausted",
+          "sfx": "whoosh",
+          "visual": "funnel",
+          "visual_data": {
+            "title": "RENTAL TRAP",
+            "steps": [
+              "$29 HOOK",
+              "SCARE SPEECH",
+              "$700 RECEIPT"
+            ]
+          },
+          "line": "Every single road trip budget dies five minutes after..."
+        }
+      ]
+    },
+    {
+      "id": "S125",
+      "chapter_id": 14,
+      "day": 42,
+      "slot": "14:00 EST",
+      "title": "The Airplane Seat Reclining Laptop-Guillotine Domino War #shorts",
+      "hook_badge": "TRAVEL WARFARE #8",
+      "palette": "crimson_alert",
+      "description": "Row 12 snaps back four inches, nearly snaps your laptop screen in half, and triggers a 30-row economy domino chain reaction. #shorts #animation #airlines #comedy",
+      "pinned_comment": "Honest poll: is reclining your seat in cramped economy class a basic human right or an act of war?",
+      "tags": ["shorts", "animation", "reclining seat", "airplane", "travel humor", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "panic",
+          "expression": "wide_shock",
+          "sfx": "slap",
+          "visual": "radar",
+          "visual_data": {
+            "title": "TRAY TABLE ALERT",
+            "blip": "LAPTOP GUILLOTINE!"
+          },
+          "line": "Sitting peacefully with an open laptop on your airplane tray table when Row Twelve violently reclines four inches and nearly guillotines your MacBook screen in half."
+        },
+        {
+          "speaker": "grug",
+          "pose": "mind_blown",
+          "expression": "angry",
+          "sfx": "buzz",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "PERSONAL SPACE",
+            "bars": [
+              ["BEFORE TILT", 14],
+              ["AFTER TILT", 1]
+            ]
+          },
+          "line": "STRANGER SCALP NOW THREE INCHES FROM GRUG NOSTRILS! Grug can smell stranger coconut shampoo and count dandruff!"
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "pie_chart",
+          "visual_data": {
+            "title": "BLAME CHART",
+            "slices": [
+              ["AIRLINE GREED", 96],
+              ["ROW 12 GUY", 4]
+            ]
+          },
+          "line": "Look, airlines crammed seven extra rows into economy, so now passengers fight each other over four degrees of tilt while executives fly private!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "pop",
+          "visual": "funnel",
+          "visual_data": {
+            "title": "DOMINO CASCADE",
+            "steps": [
+              "ROW 12 TILTS",
+              "YOU TILT BACK",
+              "ROW 34 CRUSHED"
+            ]
+          },
+          "line": "So to reclaim four inches of breathing space, you reluctantly smash your own recline button and crush the guy behind you."
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "exhausted",
+          "sfx": "whoosh",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "4° COMFORT",
+            "right": "CRUSHED KNEES",
+            "winner": "right"
+          },
+          "line": "Triggering a thirty-row domino war that always starts right when you're..."
+        }
+      ]
+    },
+    {
+      "id": "S126",
+      "chapter_id": 14,
+      "day": 42,
+      "slot": "19:30 EST",
+      "title": "Tourist-Trap Restaurants With Sun-Faded Laminated Pasta Photos #shorts",
+      "hook_badge": "TRAVEL WARFARE #9",
+      "palette": "amber_gold",
+      "description": "If a guy in a vest waves a 6-language binder offering sushi, paella, pizza, and waffles simultaneously—keep walking! #shorts #animation #traveltips #comedy",
+      "pinned_comment": "What is your instant #1 red flag that a vacation restaurant is a massive tourist trap?",
+      "tags": ["shorts", "animation", "tourist trap", "europe travel", "food comedy", "funny"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "deadpan",
+          "sfx": "scratch",
+          "visual": "red_flag",
+          "visual_data": {
+            "title": "PLAZA BINDER",
+            "quote": "\"PIZZA! SUSHI! PAELLA! BURGERS!\""
+          },
+          "line": "Caving to a guy in a vest outside a tourist plaza waving a six-language laminated binder covered in sun-faded blue photos of spaghetti."
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "squint",
+          "sfx": "ding",
+          "visual": "radar",
+          "visual_data": {
+            "title": "MICROWAVE RADAR",
+            "blip": "100% FROZEN PASTA"
+          },
+          "line": "Rule one of travel: if a single restaurant claims to master wood-fired pizza, sushi, paella, burgers, and waffles simultaneously, run."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "receipt",
+          "visual_data": {
+            "title": "PIAZZA TOURISTA",
+            "items": [
+              ["Sad Carbonara", "€24"],
+              ["Warm Soda", "€10"],
+              ["Table Air Tax", "€6"]
+            ],
+            "total": "€40"
+          },
+          "line": "Come inside, my friend! Best authentic microwaved carbonara in Rome, plus an eighteen-dollar tourist coke with zero ice!"
+        },
+        {
+          "speaker": "grug",
+          "pose": "coffee_stare",
+          "expression": "exhausted",
+          "sfx": "thud",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "FOOT PAIN",
+            "value": "22K STEPS",
+            "label": "STANDARDS AT ZERO"
+          },
+          "line": "Grug feet hurt! Grug walked twenty-two thousand steps! Sun-bleached plastic lasagna picture look good enough to starving ape!"
+        },
+        {
+          "speaker": "milo",
+          "pose": "shrug",
+          "expression": "exhausted",
+          "sfx": "whoosh",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "WALK 2 BLOCKS",
+            "right": "€40 RUBBER PASTA",
+            "winner": "left"
+          },
+          "line": "Thirty-four euros of microwaved noodles later, you swear you'll never get caught..."
+        }
+      ]
+    }
+  ]
+}

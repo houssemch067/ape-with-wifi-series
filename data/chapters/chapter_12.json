@@ -1,0 +1,870 @@
+{
+  "chapter_id": 12,
+  "chapter_title": "Dating, Texting & Relationship Brainrot",
+  "full_episode": {
+    "ep_id": "EP12",
+    "youtube_title": "9 Modern Dating & Texting Habits Melting Your Brain (Animated)",
+    "thumbnail_headline": "READ 2:14 PM?!",
+    "thumbnail_sub": "9 DATING BRAINROT TRAPS",
+    "thumbnail_pose": "mind_blown",
+    "intro_beats": [
+      {
+        "speaker": "milo",
+        "pose": "coffee_stare",
+        "expression": "deadpan",
+        "sfx": "pop",
+        "visual": "title_card",
+        "visual_data": {
+          "headline": "ROMANCE BRAINROT",
+          "sub": "Caveman courtship meets read receipts"
+        },
+        "line": "Welcome to Ape With WiFi, where today we investigate how a species that survived the Ice Age gets emotionally incapacitated by three gray typing bubbles disappearing."
+      },
+      {
+        "speaker": "grug",
+        "pose": "caveman_buttons",
+        "expression": "manic",
+        "sfx": "buzz",
+        "visual": "brain_meter",
+        "visual_data": {
+          "title": "CHILL LEVEL",
+          "value": "0%",
+          "label": "ANALYZING PUNCTUATION"
+        },
+        "line": "In Pleistocene, courtship simple: bring shiny berry, don't get eaten by bear! Now Grug must wait forty-seven minutes to reply so Grug not look eager!"
+      },
+      {
+        "speaker": "chadwick",
+        "pose": "smug_glasses",
+        "expression": "smirk",
+        "sfx": "ding",
+        "visual": "red_flag",
+        "visual_data": {
+          "title": "MODERN COURTSHIP",
+          "quote": "\"We're exclusive, just not labeled\""
+        },
+        "line": "Hey, commitment is scary! Why communicate like adults when you can watch each other's Instagram stories in complete silence for eight months?"
+      },
+      {
+        "speaker": "chloe",
+        "pose": "skeptic_arms",
+        "expression": "deadpan",
+        "sfx": "rimshot",
+        "visual": "radar",
+        "visual_data": {
+          "title": "DELUSION RADAR",
+          "blip": "9 RED FLAGS AHEAD"
+        },
+        "line": "You drafted your last 'hey' in the Notes app with four equally single consultants. Roll the tape."
+      }
+    ],
+    "outro_beats": [
+      {
+        "speaker": "milo",
+        "pose": "pointer",
+        "expression": "exhausted",
+        "sfx": "thud",
+        "visual": "pie_chart",
+        "visual_data": {
+          "title": "MODERN DATING",
+          "slices": [
+            ["SCREENSHOTS", 85],
+            ["ACTUAL TALKING", 15]
+          ]
+        },
+        "line": "Nine self-inflicted psychological mind-games proving that smartphones turned basic human affection into cold-war espionage."
+      },
+      {
+        "speaker": "grug",
+        "pose": "shrug",
+        "expression": "wide_shock",
+        "sfx": "pop",
+        "visual": "equation",
+        "visual_data": {
+          "left": "GOOD HAIR",
+          "op": "+",
+          "right": "14 FLAGS",
+          "result": "I CAN FIX!"
+        },
+        "line": "Grug turning off read receipts, deleting Venmo, and only dating people who pick dinner restaurant on first try!"
+      },
+      {
+        "speaker": "milo",
+        "pose": "pointer",
+        "expression": "smirk",
+        "sfx": "ding",
+        "visual": "vs_card",
+        "visual_data": {
+          "left": "SITUATIONShips",
+          "right": "SUBSCRIBE FREE",
+          "winner": "right"
+        },
+        "line": "If you want one relationship in your life with clear labels, zero ghosting, and zero Venmo requests for oat milk, hit subscribe."
+      }
+    ],
+    "description": "Why do three disappearing typing bubbles trigger a full fight-or-flight response? Why do people ghost your texts for six days while viewing your Instagram stories in twelve seconds flat? And why does 'I'm down to eat literally anything' always end in a 90-minute Supreme Court veto stalemate?\n\nIn Chapter 12 of Ape With WiFi, Milo, Grug, Chadwick, and Chloe unpack 9 Dating, Texting & Relationship Brainrot habits destroying modern sanity—from $1.40 first-date Venmo requests and 11-month situationships to group-chat FBI screenshot forensics and the nuclear danger of 'It's fine.'\n\nSubscribe to @ApeWithWiFi for new animated episodes & daily Shorts!\nTagline: 300,000-year-old cave brain. 5G problems.\n\n#animation #comedy #datinghumor #relationships #psychology #texting #apewithwifi",
+    "tags": [
+      "ape with wifi",
+      "dating comedy animation",
+      "left on read psychology",
+      "situationship humor",
+      "modern dating red flags",
+      "relationship satire",
+      "texting anxiety funny",
+      "what do you want to eat",
+      "animated commentary",
+      "casually explained style"
+    ]
+  },
+  "shorts": [
+    {
+      "id": "S100",
+      "chapter_id": 12,
+      "day": 34,
+      "slot": "09:00 EST",
+      "title": "How 'Read 2:14 PM' Triggers A Full Caveman Panic Spiral #shorts",
+      "hook_badge": "DATING BRAINROT #1",
+      "palette": "violet_brain",
+      "description": "They forgot their phone near the frozen dumplings at Trader Joe's; meanwhile you've already picked out a monastery. #shorts #animation #dating #comedy",
+      "pinned_comment": "What's the most insane conclusion your brain ever jumped to after being left on read for an hour?",
+      "tags": ["shorts", "animation", "comedy", "left on read", "overthinking", "dating"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "panic",
+          "expression": "wide_shock",
+          "sfx": "buzz",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "MESSAGES",
+            "header": "READ 2:14 PM",
+            "body": "Typing bubbles vanished. Panic now."
+          },
+          "line": "Staring at a tiny gray 'Read 2:14 PM' timestamp for forty-five minutes until your brain drafts a full psychological autopsy of your entire personality."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "scratch",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "SPIRAL SPEED",
+            "value": "99%",
+            "label": "MOVING TO WOODS"
+          },
+          "line": "Three typing bubbles appeared then vanished! Crush definitely hates Grug, moved to Portugal, and laughing at Grug punctuation!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "pop",
+          "visual": "pie_chart",
+          "visual_data": {
+            "title": "WHY NO REPLY",
+            "slices": [
+              ["DISTRACTED", 97],
+              ["HATES YOU", 3]
+            ]
+          },
+          "line": "Or—hear me out—they opened your text at a red light, walked into Trader Joe's, and forgot their own name near the frozen dumplings."
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "exhausted",
+          "sfx": "thud",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "45-MIN SPIRAL",
+            "points": [
+              ["2:15", "Calm"],
+              ["2:28", "Archive Chat"],
+              ["2:59", "Monk Life"]
+            ]
+          },
+          "line": "Too late, I've already archived the chat, turned off read receipts out of petty revenge, and picked out three monastery robes."
+        },
+        {
+          "speaker": "grug",
+          "pose": "facepalm",
+          "expression": "exhausted",
+          "sfx": "whoosh",
+          "visual": "radar",
+          "visual_data": {
+            "title": "ANXIETY LOOP",
+            "blip": "SELF-INFLICTED"
+          },
+          "line": "All from the completely self-inflicted psychic torture that starts immediately upon..."
+        }
+      ]
+    },
+    {
+      "id": "S101",
+      "chapter_id": 12,
+      "day": 34,
+      "slot": "14:00 EST",
+      "title": "Getting Venmo Requested $1.40 After A First Date #shorts",
+      "hook_badge": "DATING BRAINROT #2",
+      "palette": "emerald_money",
+      "description": "Nothing evaporates human attraction faster than itemized accounting for half a splash of oat milk. #shorts #animation #firstdate #comedy",
+      "pinned_comment": "What is the pettiest Venmo request someone has ever sent you in real life?",
+      "tags": ["shorts", "animation", "venmo", "first date", "dating horror", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "mind_blown",
+          "expression": "wide_shock",
+          "sfx": "ding",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "PAYPAL-ISH",
+            "header": "REQUEST: $1.40",
+            "body": "For: Half of oat milk + tax"
+          },
+          "line": "Waking up after a pleasant coffee date to a push notification requesting one dollar and forty cents for 'your half of the oat milk upgrade.'"
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "receipt",
+          "visual_data": {
+            "title": "ROMANCE AUDIT",
+            "items": [
+              ["Oat Splash", "$0.75"],
+              ["1 Napkin", "$0.15"],
+              ["Tax Share", "$0.50"]
+            ],
+            "total": "$1.40"
+          },
+          "line": "Hey, fiscal fairness is sexy! Why let romance get in the way of itemized accounting down to the sales tax?"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "rimshot",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "ATTRACTION LEFT",
+            "bars": [
+              ["BEFORE $1.40", 78],
+              ["AFTER $1.40", 0]
+            ]
+          },
+          "line": "Nothing dries up human attraction faster than turning forty minutes of flirting into a corporate expense audit."
+        },
+        {
+          "speaker": "grug",
+          "pose": "pointer",
+          "expression": "angry",
+          "sfx": "slap",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "DATE #2",
+            "right": "PAY & BLOCK",
+            "winner": "right"
+          },
+          "line": "Grug pay the dollar forty immediately, type cold period in memo, and block number across seven apps!"
+        },
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "exhausted",
+          "sfx": "whoosh",
+          "visual": "equation",
+          "visual_data": {
+            "left": "FLIRTING",
+            "op": "+",
+            "right": "$1.40 BILL",
+            "result": "INSTANT ICK"
+          },
+          "line": "Because literally zero romantic tension on planet Earth has ever survived..."
+        }
+      ]
+    },
+    {
+      "id": "S102",
+      "chapter_id": 12,
+      "day": 34,
+      "slot": "19:30 EST",
+      "title": "The 11-Month 'Situationship' Unpaid Intern Contract #shorts",
+      "hook_badge": "DATING BRAINROT #3",
+      "palette": "crimson_alert",
+      "description": "You share a toothbrush, an IKEA assembly trauma bond, and a Netflix login, yet you're still 'just vibing with zero labels.' #shorts #animation #dating #comedy",
+      "pinned_comment": "How do you define the exact line where 'keeping it chill' crosses into full-blown delusion?",
+      "tags": ["shorts", "animation", "situationship", "dating comedy", "relationships", "psychology"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "shrug",
+          "expression": "squint",
+          "sfx": "pop",
+          "visual": "funnel",
+          "visual_data": {
+            "title": "JUST VIBING",
+            "steps": [
+              "IKEA SUNDAYS",
+              "MEET PARENTS",
+              "STILL 'NO LABELS'"
+            ]
+          },
+          "line": "Going to IKEA on Sundays, leaving a toothbrush at their apartment, and meeting their mom, while still calling whatever you're doing 'just keeping things super chill and undefined.'"
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "ding",
+          "visual": "red_flag",
+          "visual_data": {
+            "title": "CHILL MANIFESTO",
+            "quote": "\"Labels ruin the organic vibe, babe\""
+          },
+          "line": "Labels are such a cage, babe! Let's just vibe exclusively for eleven months with zero accountability whenever I forget your birthday."
+        },
+        {
+          "speaker": "grug",
+          "pose": "panic",
+          "expression": "wide_shock",
+          "sfx": "buzz",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "STATUS CLARITY",
+            "value": "2%",
+            "label": "FRIEND OR SPOUSE?!"
+          },
+          "line": "Grug confused! We share Netflix password and pharmacy coupon, why Grug introduced as 'my friend Milo' at barbecue?!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "slap",
+          "visual": "price_tag",
+          "visual_data": {
+            "old": "PARTNER",
+            "new": "INTERN",
+            "caption": "0 BENEFITS, 0 SEVERANCE"
+          },
+          "line": "Because a situationship is just a full-time relationship running on an unpaid intern contract so nobody owes severance."
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "exhausted",
+          "sfx": "whoosh",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "MONTH 17",
+            "points": [
+              ["Mo 3", "Chill"],
+              ["Mo 11", "Confused"],
+              ["Mo 17", "IKEA Again"]
+            ]
+          },
+          "line": "Yet somehow you nod along for another six months while..."
+        }
+      ]
+    },
+    {
+      "id": "S103",
+      "chapter_id": 12,
+      "day": 35,
+      "slot": "09:00 EST",
+      "title": "Ghosting Your Texts While Watching Your Stories In 12 Seconds #shorts",
+      "hook_badge": "DATING BRAINROT #4",
+      "palette": "cobalt_tech",
+      "description": "Too busy to send four words back since Tuesday, yet first in line on every blurry taco photo you post. #shorts #animation #ghosting #comedy",
+      "pinned_comment": "Why do people who haven't texted back in a week ALWAYS show up at the very top of your story views?",
+      "tags": ["shorts", "animation", "ghosting", "instagram stories", "dating humor", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "angry",
+          "sfx": "scratch",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "TEXT: 6 DAYS",
+            "right": "STORY: 12 SEC",
+            "winner": "right"
+          },
+          "line": "Being too 'crazy swamped with work' to reply to your text for six days, yet somehow viewing every Instagram story you post within twelve seconds like a sniper."
+        },
+        {
+          "speaker": "grug",
+          "pose": "mind_blown",
+          "expression": "wide_shock",
+          "sfx": "pop",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "INSTASNAP",
+            "header": "VIEWED IN 0:11",
+            "body": "Your ghoster saw your taco photo!"
+          },
+          "line": "Grug posted blurry picture of taco eleven seconds ago! Ghoster name already sitting right on top of viewer list!"
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "ding",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "EFFORT REQUIRED",
+            "bars": [
+              ["REPLY TEXT", 85],
+              ["TOILET TAP", 4]
+            ]
+          },
+          "line": "Look, texting back requires emotional labor; tapping through your stories on the toilet is passive spectator entertainment!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "rimshot",
+          "visual": "radar",
+          "visual_data": {
+            "title": "ORBIT RADAR",
+            "blip": "NOSEBLEED LURKER"
+          },
+          "line": "They aren't dead in a ditch—they're orbiting your life from the nosebleed seats without paying admission."
+        },
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "exhausted",
+          "sfx": "whoosh",
+          "visual": "red_flag",
+          "visual_data": {
+            "title": "EXCUSE #1",
+            "quote": "\"Sorry!! Barely been on my phone lol\""
+          },
+          "line": "Honestly, nothing in modern dating insults your intelligence quite like someone..."
+        }
+      ]
+    },
+    {
+      "id": "S104",
+      "chapter_id": 12,
+      "day": 35,
+      "slot": "14:00 EST",
+      "title": "The 90-Minute 'What Do You Want To Eat?' Stalemate #shorts",
+      "hook_badge": "DATING BRAINROT #5",
+      "palette": "amber_gold",
+      "description": "'I'm down for literally anything!' spoken by someone about to veto seven cuisines in a row like the UN Security Council. #shorts #animation #couples #comedy",
+      "pinned_comment": "What is your go-to trick to break the 'I don't care, you pick' dinner hostage crisis?",
+      "tags": ["shorts", "animation", "couples comedy", "dinner debate", "relationships", "funny"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "angry",
+          "sfx": "buzz",
+          "visual": "title_card",
+          "visual_data": {
+            "headline": "\"YOU PICK!\"",
+            "sub": "Famous last words before starvation"
+          },
+          "line": "Saying 'I'm down for literally anything, you pick!' at six-thirty P.M. and then ruthlessly vetoing seven consecutive restaurants like a Supreme Court justice."
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "squint",
+          "sfx": "slap",
+          "visual": "funnel",
+          "visual_data": {
+            "title": "THE VETO GAUNTLET",
+            "steps": [
+              "NO THAI",
+              "NO TACOS",
+              "NO SUSHI"
+            ]
+          },
+          "line": "Thai? 'Had noodles Tuesday.' Tacos? 'Too heavy.' Sushi? 'Not feeling cold rice.' Then you didn't want 'anything'—you wanted a psychic."
+        },
+        {
+          "speaker": "grug",
+          "pose": "panic",
+          "expression": "manic",
+          "sfx": "scratch",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "BLOOD SUGAR",
+            "value": "4%",
+            "label": "HANGRY COLD WAR"
+          },
+          "line": "Blood sugar plummeting! Both apes hangry on couch! Now nobody allowed pick food without starting treaty crisis!"
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "exhausted",
+          "sfx": "thud",
+          "visual": "receipt",
+          "visual_data": {
+            "title": "8:15 PM SURRENDER",
+            "items": [
+              ["Sad Tenders", "$19"],
+              ["Delivery Fee", "$12"],
+              ["Hangry Tax", "$7"]
+            ],
+            "total": "$38"
+          },
+          "line": "Ninety minutes later you end up paying thirty-eight dollars in delivery fees for lukewarm chicken tenders nobody even suggested."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "whoosh",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "EVERY EVENING",
+            "points": [
+              ["6:30", "\"Anything!\""],
+              ["7:40", "7 Vetoes"],
+              ["8:15", "Sad Fries"]
+            ]
+          },
+          "line": "And tomorrow evening at six-twenty-nine, you'll kick off the exact same hostage standoff by..."
+        }
+      ]
+    },
+    {
+      "id": "S105",
+      "chapter_id": 12,
+      "day": 35,
+      "slot": "19:30 EST",
+      "title": "Studying The Restaurant Menu PDF Online Before A Date #shorts",
+      "hook_badge": "DATING BRAINROT #6",
+      "palette": "slate_teal",
+      "description": "Forty minutes of covert menu reconnaissance at home just so you can act mildly surprised by the spicy rigatoni in person. #shorts #animation #firstdate #relatable",
+      "pinned_comment": "Be honest: do you pre-pick your exact order on Google Maps before walking into a restaurant?",
+      "tags": ["shorts", "animation", "menu anxiety", "first date", "overthinking", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "squint",
+          "sfx": "pop",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "MAPS RECON",
+            "header": "MENU_2026.PDF",
+            "body": "Zooming in on blurry pasta photos..."
+          },
+          "line": "Opening Google Maps forty minutes before a first date to study the restaurant's menu PDF like you're memorizing nuclear launch codes."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "buzz",
+          "visual": "pie_chart",
+          "visual_data": {
+            "title": "PRE-DATE RECON",
+            "slices": [
+              ["PRICE CHECK", 55],
+              ["PRONOUNCE IT", 45]
+            ]
+          },
+          "line": "Must check two things: how pronounce 'gnocchi' without sounding dumb, and whether appetizers cost thirty-four dollars!"
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "red_flag",
+          "visual_data": {
+            "title": "FANCY MENU WARNING",
+            "quote": "\"Rigatoni . . . [NO PRICE LISTED]\""
+          },
+          "line": "Careful, bro—if the menu on their website has zero numbers next to the pasta, bring a second mortgage."
+        },
+        {
+          "speaker": "milo",
+          "pose": "shrug",
+          "expression": "smirk",
+          "sfx": "ding",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "40M PREP",
+            "right": "FAKE BROWSE",
+            "winner": "right"
+          },
+          "line": "Then you sit down at the table, open the physical menu for ninety fake seconds, and casually say, 'Ooh, the spicy rigatoni looks interesting!'"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "whoosh",
+          "visual": "equation",
+          "visual_data": {
+            "left": "ANXIETY",
+            "op": "+",
+            "right": "PDF ZOOM",
+            "result": "OSCAR ACTING"
+          },
+          "line": "Peak modern romance is pretending to be spontaneous right after..."
+        }
+      ]
+    },
+    {
+      "id": "S106",
+      "chapter_id": 12,
+      "day": 36,
+      "slot": "09:00 EST",
+      "title": "Group-Chat FBI Forensics Over A 6-Word Text Message #shorts",
+      "hook_badge": "DATING BRAINROT #7",
+      "palette": "violet_brain",
+      "description": "Four chronically single friends assembling like the Warren Commission because a 'hey!' lost its exclamation point. #shorts #animation #groupchat #comedy",
+      "pinned_comment": "How many people in your group chat have to approve a risky text before you hit send?",
+      "tags": ["shorts", "animation", "group chat", "texting comedy", "dating", "friends"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "panic",
+          "expression": "wide_shock",
+          "sfx": "scratch",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "GROUP LAB",
+            "header": "EVIDENCE #4",
+            "body": "Analyze this lowercase 'hey.' ASAP"
+          },
+          "line": "Screenshotting a six-word text from your crush and dropping it into the group chat like an FBI forensics lab analyzing the Zodiac Killer's handwriting."
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "squint",
+          "sfx": "buzz",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "YESTERDAY: hey!",
+            "right": "TODAY: hey.",
+            "winner": "right"
+          },
+          "line": "Hold on—they normally say 'hey!' with an exclamation mark, and today they sent lowercase 'hey' with a period. Call the lawyers."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "pop",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "ADVISOR CREDENTIALS",
+            "bars": [
+              ["HEALTHY LOVE", 2],
+              ["CHAOS ADVICE", 99]
+            ]
+          },
+          "line": "Four single friends with terrible dating histories now drafting one reply by committee in Notes app!"
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "ding",
+          "visual": "equation",
+          "visual_data": {
+            "left": "1 'HA'",
+            "op": "vs",
+            "right": "2 'HA'S",
+            "result": "40M DEBATE"
+          },
+          "line": "Add a 'haha' so you seem breezy—no, wait, delete the 'haha,' two 'ha's screams desperation!"
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "exhausted",
+          "sfx": "whoosh",
+          "visual": "radar",
+          "visual_data": {
+            "title": "BRAIN CELLS",
+            "blip": "CRITICAL LOSS"
+          },
+          "line": "Three hours of peer-reviewed crisis debate among unqualified friends, all triggered immediately after..."
+        }
+      ]
+    },
+    {
+      "id": "S107",
+      "chapter_id": 12,
+      "day": 36,
+      "slot": "14:00 EST",
+      "title": "Ignoring 14 Glaring Red Flags Because They Have Good Hair #shorts",
+      "hook_badge": "DATING BRAINROT #8",
+      "palette": "crimson_alert",
+      "description": "They don't own a fitted sheet and snapped at the waiter, yet your dopamine button saw forearms and went completely colorblind. #shorts #animation #redflags #comedy",
+      "pinned_comment": "What's the wildest red flag you once excused as 'quirky' before reality hit?",
+      "tags": ["shorts", "animation", "red flags", "dating humor", "psychology", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "deadpan",
+          "sfx": "pop",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "DATE EVALUATION",
+            "bars": [
+              ["14 RED FLAGS", 12],
+              ["NICE HAIR", 99]
+            ]
+          },
+          "line": "Watching someone display fourteen glaring psychological red flags on a first date and deciding your brain is suddenly colorblind because they have great hair and forearms."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "ding",
+          "visual": "red_flag",
+          "visual_data": {
+            "title": "RED FLAG BINGO",
+            "quote": "\"All 4 of my exes were crazy, btw\""
+          },
+          "line": "Sure, I don't own bedsheets, all four of my exes were 'crazy,' and I snapped my fingers at the waiter—but check out this jawline."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "buzz",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "SAVIOR COMPLEX",
+            "value": "100%",
+            "label": "DOPAMINE JAMMED"
+          },
+          "line": "DOPAMINE BUTTON STUCK! Pretty hair shiny! Grug can fix whole personality by Thursday!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "slap",
+          "visual": "receipt",
+          "visual_data": {
+            "title": "FUTURE INVOICE",
+            "items": [
+              ["Character Arc", "$0"],
+              ["Therapy", "$1,400"]
+            ],
+            "total": "$1,400"
+          },
+          "line": "You aren't Mother Teresa running a rehabilitation clinic; you're signing up for six months of character development."
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "exhausted",
+          "sfx": "whoosh",
+          "visual": "funnel",
+          "visual_data": {
+            "title": "CANON EVENT",
+            "steps": [
+              "GOOD JAWLINE",
+              "IGNORE FLAGS",
+              "THERAPY BILLS"
+            ]
+          },
+          "line": "And six months of therapy bills always begin the exact moment you catch yourself..."
+        }
+      ]
+    },
+    {
+      "id": "S108",
+      "chapter_id": 12,
+      "day": 36,
+      "slot": "19:30 EST",
+      "title": "Why 'I'm Not Mad, It's Fine' Is A DEFCON-1 Nuclear Alarm #shorts",
+      "hook_badge": "DATING BRAINROT #9",
+      "palette": "amber_gold",
+      "description": "When 'do whatever you want' is accompanied by ceramic plates clanking at 90 decibels, do NOT do whatever you want. #shorts #animation #relationships #comedy",
+      "pinned_comment": "How fast does your survival instinct kick in when someone says 'It's fine' while aggressively shutting kitchen cabinets?",
+      "tags": ["shorts", "animation", "relationships", "its fine", "couples humor", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "panic",
+          "expression": "wide_shock",
+          "sfx": "slap",
+          "visual": "radar",
+          "visual_data": {
+            "title": "THREAT LEVEL",
+            "blip": "DEFCON 1: 'FINE'"
+          },
+          "line": "Hearing your partner say 'No, seriously, I'm not mad, do whatever you want, it's totally fine' while unloading the dishwasher at ninety decibels."
+        },
+        {
+          "speaker": "grug",
+          "pose": "panic",
+          "expression": "manic",
+          "sfx": "buzz",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "SURVIVAL ALARM",
+            "value": "100%",
+            "label": "ABORT ALL PLANS"
+          },
+          "line": "WARNING! Ceramic plates clanking like artillery! 'Do whatever you want' is ancient death trap! DO NOT DO WHATEVER YOU WANT!"
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "rimshot",
+          "visual": "red_flag",
+          "visual_data": {
+            "title": "FAMOUS LAST WORDS",
+            "quote": "\"Sweet, have fun! See ya at midnight!\""
+          },
+          "line": "Rookie mistake: last guy who heard 'have fun with the boys' and actually went hasn't been seen since twenty-nineteen."
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "ding",
+          "visual": "equation",
+          "visual_data": {
+            "left": "\"IT'S FINE\"",
+            "op": "+",
+            "right": "LOUD DISHES",
+            "result": "11S TO APOLOGIZE"
+          },
+          "line": "In human linguistics, 'it's fine' accompanied by aggressive cabinet-shutting means you have eleven seconds to remember what you said in the car."
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "exhausted",
+          "sfx": "whoosh",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "ROOM TEMP",
+            "points": [
+              ["0s", "72°F"],
+              ["2s", "\"It's Fine\""],
+              ["3s", "-14°F"]
+            ]
+          },
+          "line": "Nothing drops the room temperature forty degrees faster than..."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,883 @@
+{
+  "chapter_id": 11,
+  "chapter_title": "Subscription & SaaS Dark Patterns",
+  "full_episode": {
+    "ep_id": "EP11",
+    "youtube_title": "9 Subscription & SaaS Dark Patterns Built To Trap Your Wallet (Animated)",
+    "thumbnail_headline": "NO CANCEL BUTTON?!",
+    "thumbnail_sub": "9 SAAS TRAPS DRAINING YOU",
+    "thumbnail_pose": "panic",
+    "intro_beats": [
+      {
+        "speaker": "milo",
+        "pose": "coffee_stare",
+        "expression": "deadpan",
+        "sfx": "pop",
+        "visual": "title_card",
+        "visual_data": {
+          "headline": "SAAS HOSTAGE 101",
+          "sub": "Why owning nothing costs $412 a month"
+        },
+        "line": "Welcome back to Ape With WiFi, where today we celebrate the golden era of modern software: you own literally nothing, everything is rented monthly, and the cancel button is guarded by a Minotaur."
+      },
+      {
+        "speaker": "chadwick",
+        "pose": "smug_glasses",
+        "expression": "smirk",
+        "sfx": "kaching",
+        "visual": "funnel",
+        "visual_data": {
+          "title": "RECURRING REVENUE",
+          "steps": [
+            "$0.99 TRIAL",
+            "HIDE SETTINGS",
+            "YACHT MONEY"
+          ]
+        },
+        "line": "Milo, buddy, selling a product once is prehistoric! Why charge fifty bucks today when you can silently siphon nineteen ninety-nine from someone's forgotten debit card until the heat death of the universe?"
+      },
+      {
+        "speaker": "grug",
+        "pose": "caveman_buttons",
+        "expression": "manic",
+        "sfx": "buzz",
+        "visual": "brain_meter",
+        "visual_data": {
+          "title": "TRIAL MEMORY",
+          "value": "0%",
+          "label": "FORGOT IN 4 SECONDS"
+        },
+        "line": "Website say 'Cancel Anytime'! Grug tell self Grug definitely set calendar reminder before Day Seven! Spoiler: Grug did not set reminder!"
+      },
+      {
+        "speaker": "chloe",
+        "pose": "skeptic_arms",
+        "expression": "deadpan",
+        "sfx": "ding",
+        "visual": "radar",
+        "visual_data": {
+          "title": "DARK PATTERNS",
+          "blip": "9 ACTIVE LEECHES"
+        },
+        "line": "You're currently paying monthly rent to warm your own car seat and store blurry screenshots of soup. Roll the tape."
+      }
+    ],
+    "outro_beats": [
+      {
+        "speaker": "milo",
+        "pose": "pointer",
+        "expression": "exhausted",
+        "sfx": "thud",
+        "visual": "receipt",
+        "visual_data": {
+          "title": "MONTHLY AUTO-PAY",
+          "items": [
+            ["PDF Ransom", "$149"],
+            ["Seat Warmer", "$18"],
+            ["Ad-Free Ads", "$21"]
+          ],
+          "total": "$188"
+        },
+        "line": "Nine weaponized user-interface traps engineered by behavioral PhDs so that giving up costs three clicks less than getting your money back."
+      },
+      {
+        "speaker": "grug",
+        "pose": "panic",
+        "expression": "wide_shock",
+        "sfx": "slap",
+        "visual": "equation",
+        "visual_data": {
+          "left": "FREE TRIAL",
+          "op": "+",
+          "right": "ADHD",
+          "result": "ETERNAL DEBT"
+        },
+        "line": "Grug declaring fake death to bank just to escape ninety-nine-cent newspaper subscription!"
+      },
+      {
+        "speaker": "milo",
+        "pose": "shrug",
+        "expression": "smirk",
+        "sfx": "ding",
+        "visual": "vs_card",
+        "visual_data": {
+          "left": "SAAS RANSOM",
+          "right": "SUBSCRIBE FREE",
+          "winner": "right"
+        },
+        "line": "Go audit your bank statement tonight, and hit subscribe down below—zero early-termination fees, zero retention phone calls to Ohio, and zero surprise ad tiers."
+      }
+    ],
+    "description": "Why does canceling a monthly software plan trigger a $149 'early termination fee'? Why can you join a newspaper in one tap on your toilet, yet canceling requires calling Brenda in Ohio during a solar eclipse? And how did automakers convince humanity to pay $18/month for heating wires already bolted inside our own seats?\n\nIn Chapter 11 of Ape With WiFi, Milo, Grug, Chadwick, and Chloe dissect 9 Subscription & SaaS Dark Patterns weaponized against your 300,000-year-old caveman brain—from Adobe cancellation ransoms and LinkedIn profile-view bait to cloud photo hostage crises and 10x domain renewal traps.\n\nSubscribe to @ApeWithWiFi for animated behavioral satire & daily Shorts!\nTagline: 300,000-year-old cave brain. 5G problems.\n\n#animation #comedy #darkpatterns #subscriptions #personalfinance #techsatire #apewithwifi",
+    "tags": [
+      "ape with wifi",
+      "subscription dark patterns",
+      "saas scams comedy",
+      "adobe cancellation fee",
+      "heated seat subscription",
+      "streaming ad tiers",
+      "cloud storage full",
+      "behavioral economics animation",
+      "tech satire",
+      "sam onella style"
+    ]
+  },
+  "shorts": [
+    {
+      "id": "S091",
+      "chapter_id": 11,
+      "day": 31,
+      "slot": "09:00 EST",
+      "title": "Why Canceling Creative Software Costs A $149 Mafia Ransom #shorts",
+      "hook_badge": "DARK PATTERN #1",
+      "palette": "crimson_alert",
+      "description": "'Annual Plan, Paid Monthly' is the four most expensive words in the English language. Watch Ep 11 on @ApeWithWiFi! #shorts #animation #comedy #software",
+      "pinned_comment": "Have you ever canceled an entire debit card just to escape a 'monthly' annual software contract?",
+      "tags": ["shorts", "animation", "comedy", "dark patterns", "subscriptions", "tech satire"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "panic",
+          "expression": "wide_shock",
+          "sfx": "scratch",
+          "visual": "receipt",
+          "visual_data": {
+            "title": "EXIT RANSOM",
+            "items": [
+              ["1 PDF Edit", "$22"],
+              ["Leaving Fee", "$149"],
+              ["Tears", "$0"]
+            ],
+            "total": "$171"
+          },
+          "line": "Clicking 'Cancel Plan' on a creative software subscription and getting hit with a hundred-and-forty-nine-dollar early termination ransom like you're breaking a blood oath with the Sicilian mob."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "price_tag",
+          "visual_data": {
+            "old": "MONTHLY",
+            "new": "ANNUAL TRAP",
+            "caption": "4PT GRAY FINE PRINT"
+          },
+          "line": "Whoa, you signed our 'Annual Plan, Paid Monthly' agreement in four-point translucent gray font! Leaving early hurts our shareholders' feelings."
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "angry",
+          "sfx": "slap",
+          "visual": "equation",
+          "visual_data": {
+            "left": "0 HARDWARE",
+            "op": "+",
+            "right": "1 CLICK",
+            "result": "$149 FINE"
+          },
+          "line": "You aren't leasing a physical printing press in my garage; you're flipping one database bit from 'yes' to 'no.'"
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "buzz",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "REGRET LEVEL",
+            "value": "100%",
+            "label": "JUST NEEDED 1 PDF"
+          },
+          "line": "Grug just needed crop one PDF seven months ago! Now Grug owe software cartel half a mammoth!"
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "exhausted",
+          "sfx": "whoosh",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "PAY $149",
+            "right": "BURN CARD",
+            "winner": "right"
+          },
+          "line": "So you replace your debit card out of spite, right after..."
+        }
+      ]
+    },
+    {
+      "id": "S092",
+      "chapter_id": 11,
+      "day": 31,
+      "slot": "14:00 EST",
+      "title": "One Click To Subscribe, A Phone Call To Ohio To Cancel #shorts",
+      "hook_badge": "DARK PATTERN #2",
+      "palette": "amber_gold",
+      "description": "Subscribing lives in 2026; unsubscribing lives in 1994 behind forty minutes of smooth jazz flute. #shorts #animation #comedy #scams",
+      "pinned_comment": "What subscription forced you through the most ridiculous obstacle course just to quit?",
+      "tags": ["shorts", "animation", "paywall", "subscriptions", "comedy", "psychology"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "mind_blown",
+          "expression": "angry",
+          "sfx": "buzz",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "JOIN: 1 TAP",
+            "right": "QUIT: CALL OHIO",
+            "winner": "right"
+          },
+          "line": "Signing up for a ninety-nine-cent digital newspaper trial in one tap, only to discover canceling requires calling a landline in Ohio between ten and eleven A.M. on a Tuesday."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "funnel",
+          "visual_data": {
+            "title": "RETENTION MAZE",
+            "steps": [
+              "$0.99 HOOK",
+              "45M HOLD JAZZ",
+              "$28/MO FOREVER"
+            ]
+          },
+          "line": "Subscribing online is twenty-first-century magic, baby! Unsubscribing requires speaking directly to Brenda, our elite retention gladiator."
+        },
+        {
+          "speaker": "grug",
+          "pose": "panic",
+          "expression": "wide_shock",
+          "sfx": "scratch",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "CAVEMAN FEARS",
+            "bars": [
+              ["SABER TIGER", 35],
+              ["VOICE CALL", 99]
+            ]
+          },
+          "line": "Grug hate phone calls! Hold music playing smooth jazz flute for forty minutes! Grug rather pay twenty-eight dollars a month until sun explodes!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "rimshot",
+          "visual": "receipt",
+          "visual_data": {
+            "title": "ANNUAL DAMAGE",
+            "items": [
+              ["1 Bread Read", "$1"],
+              ["Phone Fear", "$335"]
+            ],
+            "total": "$336"
+          },
+          "line": "You paid three hundred bucks this year for an investigative article about sourdough starters you didn't even finish."
+        },
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "deadpan",
+          "sfx": "whoosh",
+          "visual": "radar",
+          "visual_data": {
+            "title": "ROACH MOTEL",
+            "blip": "NO EXIT FOUND"
+          },
+          "line": "Which is the exact business model waiting behind..."
+        }
+      ]
+    },
+    {
+      "id": "S093",
+      "chapter_id": 11,
+      "day": 31,
+      "slot": "19:30 EST",
+      "title": "How Dating App 'Paid Boosts' Monetize Friday Loneliness #shorts",
+      "hook_badge": "DARK PATTERN #3",
+      "palette": "violet_brain",
+      "description": "Those 12 blurred 'local admirers' instantly evaporate into three crypto bots the second your Visa clears. #shorts #animation #datingapps #comedy",
+      "pinned_comment": "Have you ever caved and paid to 'unblur' your likes, only to instantly regret every penny?",
+      "tags": ["shorts", "animation", "dating apps", "algorithms", "comedy", "dark patterns"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "exhausted",
+          "sfx": "pop",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "SWIPE GOLD",
+            "header": "12 BLURRED LIKES!",
+            "body": "Pay $19.99 to escape shadowban!"
+          },
+          "line": "Paying nineteen dollars for a thirty-minute dating app 'Super Neon Boost' so the algorithm stops hiding your profile behind a digital dumpster."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "price_tag",
+          "visual_data": {
+            "old": "LONELY",
+            "new": "$39.99 VIP",
+            "caption": "UNBLUR YOUR SOULMATES"
+          },
+          "line": "Psst—twelve mysterious blurred silhouettes already like you! Pay forty bucks for Platinum Gold VIP to unblur them."
+        },
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "deadpan",
+          "sfx": "thud",
+          "visual": "pie_chart",
+          "visual_data": {
+            "title": "UNBLURRED LIKES",
+            "slices": [
+              ["CRYPTO BOTS", 65],
+              ["4,000 MI AWAY", 35]
+            ]
+          },
+          "line": "Then the second you hand over your card, those twelve 'local soulmates' turn out to be three crypto bots and somebody four thousand miles away in Reykjavik."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "buzz",
+          "visual": "equation",
+          "visual_data": {
+            "left": "10X BOOST",
+            "op": "x",
+            "right": "0 MATCHES",
+            "result": "STILL ZERO"
+          },
+          "line": "Purple lightning button promised Grug ten times visibility! Ten times zero matches still zero!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "smirk",
+          "sfx": "whoosh",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "FRIDAY CYCLE",
+            "points": [
+              ["9PM", "Delete App"],
+              ["11PM", "Reinstall"],
+              ["11:04", "Buy Boost"]
+            ]
+          },
+          "line": "And yet Friday night loneliness always tricks you back into..."
+        }
+      ]
+    },
+    {
+      "id": "S094",
+      "chapter_id": 11,
+      "day": 32,
+      "slot": "09:00 EST",
+      "title": "The 'Someone Viewed Your Profile!' Career App Scam #shorts",
+      "hook_badge": "DARK PATTERN #4",
+      "palette": "cobalt_tech",
+      "description": "You thought Tim Cook was headhunting you; turns out it was an automated solar-panel recruiter and your ex's cousin. #shorts #animation #career #comedy",
+      "pinned_comment": "Who was the most disappointing person hiding behind a blurred 'Viewed Your Profile' alert?",
+      "tags": ["shorts", "animation", "linkedin", "career comedy", "dark patterns", "funny"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "mind_blown",
+          "expression": "wide_shock",
+          "sfx": "ding",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "CAREER NET",
+            "header": "VIP STALKER!",
+            "body": "A Senior Executive viewed you!"
+          },
+          "line": "Getting an urgent email screaming 'A Senior Executive just viewed your profile!' so you panic-buy forty-dollar career premium like the CEO of Apple is scouting you."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "pop",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "EGO DOPAMINE",
+            "value": "98%",
+            "label": "CORNER CAVE INCOMING"
+          },
+          "line": "Mystery recruiter stalking Grug! Maybe big corner cave with standing desk! Must unlock secret identity immediately!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "rimshot",
+          "visual": "pie_chart",
+          "visual_data": {
+            "title": "YOUR VIEWERS",
+            "slices": [
+              ["SPAM BOTS", 70],
+              ["NOSY EXES", 30]
+            ]
+          },
+          "line": "Congratulations, Sherlock. You paid thirty-nine ninety-nine to reveal an automated solar-panel salesman and your weird ex's cousin from dental school."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "red_flag",
+          "visual_data": {
+            "title": "EXECUTIVE BIO",
+            "quote": "\"CEO of My Own 0-Employee LLC\""
+          },
+          "line": "Hey, technically he is the 'Founder and Visionary' of his own dropshipping LLC—we never lied!"
+        },
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "exhausted",
+          "sfx": "whoosh",
+          "visual": "funnel",
+          "visual_data": {
+            "title": "CURIOSITY TAX",
+            "steps": [
+              "BLURRED PHOTO",
+              "$40 UPGRADE",
+              "INSTANT REGRET"
+            ]
+          },
+          "line": "Then you cancel in shame, until three months later you fall right back into..."
+        }
+      ]
+    },
+    {
+      "id": "S095",
+      "chapter_id": 11,
+      "day": 32,
+      "slot": "14:00 EST",
+      "title": "Paying $18/Month To Unlock Heated Seats You Already Own #shorts",
+      "hook_badge": "DARK PATTERN #5",
+      "palette": "emerald_money",
+      "description": "Butt-Warmth-as-a-Service is proof we took a very wrong turn as a species. #shorts #animation #cars #comedy #subscriptions",
+      "pinned_comment": "If your car demanded a monthly subscription for a physical button on your dashboard, what would you do?",
+      "tags": ["shorts", "animation", "cars", "subscriptions", "capitalism satire", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "angry",
+          "sfx": "slap",
+          "visual": "receipt",
+          "visual_data": {
+            "title": "CAR INVOICE",
+            "items": [
+              ["Sedan", "$45,000"],
+              ["Butt Coils", "$0"],
+              ["Warmth Rent", "$18/mo"]
+            ],
+            "total": "$45,216"
+          },
+          "line": "Buying an entire forty-five-thousand-dollar automobile and discovering the physical heating coils already bolted inside your own driver's seat cost eighteen dollars a month to turn on."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "title_card",
+          "visual_data": {
+            "headline": "BWaaS 2.0",
+            "sub": "Butt-Warmth-as-a-Service"
+          },
+          "line": "Think of it as Butt-Warmth-as-a-Service! Your car already carries the wires; we simply unlock their cozy cloud potential."
+        },
+        {
+          "speaker": "grug",
+          "pose": "panic",
+          "expression": "angry",
+          "sfx": "thud",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "MY CHAIR",
+            "right": "CLOUD PAYWALL",
+            "winner": "right"
+          },
+          "line": "Grug own chair! Metal wire already under Grug butt! Why car demand monthly tribute to toast Grug cheeks?!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "buzz",
+          "visual": "ipad_tip",
+          "visual_data": {
+            "title": "BRAKE PEDAL+",
+            "opt1": "WATCH AD",
+            "opt2": "$9.99 STOP",
+            "opt3": "GOOD LUCK"
+          },
+          "line": "Give automakers two more years and braking at red lights will require watching an unskippable insurance ad."
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "exhausted",
+          "sfx": "whoosh",
+          "visual": "radar",
+          "visual_data": {
+            "title": "RAGE METER",
+            "blip": "FROZEN TAILBONE"
+          },
+          "line": "Honestly, nothing in modern capitalism radicalizes a peaceful winter commuter faster than..."
+        }
+      ]
+    },
+    {
+      "id": "S096",
+      "chapter_id": 11,
+      "day": 32,
+      "slot": "19:30 EST",
+      "title": "How Streaming Apps Reinvented $90 Cable TV With Ads #shorts",
+      "hook_badge": "DARK PATTERN #6",
+      "palette": "slate_teal",
+      "description": "We escaped cable in 2014 just to pay six separate apps $90 a month to watch four detergent commercials per episode. #shorts #animation #streaming #comedy",
+      "pinned_comment": "How many streaming subscriptions have you rage-canceled after they snuck commercials into your paid plan?",
+      "tags": ["shorts", "animation", "streaming", "netflix", "cable tv", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "angry",
+          "sfx": "scratch",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "STREAMFLIX",
+            "header": "GREAT NEWS!",
+            "body": "Your $17 plan now has commercials!"
+          },
+          "line": "Paying seventeen dollars a month for 'ad-free' streaming, only to get an email cheerfully announcing your plan now includes commercials unless you pay four dollars more."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "price_tag",
+          "visual_data": {
+            "old": "$17 NO ADS",
+            "new": "$17 + ADS",
+            "caption": "PAY $21 FOR SILENCE"
+          },
+          "line": "Good news, movie lovers! We didn't raise your price—we generously upgraded you to our 'Ad-Supported Experience'!"
+        },
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "exhausted",
+          "sfx": "pop",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "STREAMING ARC",
+            "points": [
+              ["2014", "$8 Paradise"],
+              ["2021", "9 Apps"],
+              ["NOW", "$94 Cable"]
+            ]
+          },
+          "line": "Remember twenty-fourteen when we ditched cable for eight bucks a month? Now we pay six separate apps ninety dollars just to watch four pharmaceutical commercials per episode."
+        },
+        {
+          "speaker": "grug",
+          "pose": "mind_blown",
+          "expression": "wide_shock",
+          "sfx": "thud",
+          "visual": "equation",
+          "visual_data": {
+            "left": "6 APPS",
+            "op": "+",
+            "right": "ADS",
+            "result": "2006 CABLE"
+          },
+          "line": "Grug reinvented cable television with six passwords and worse buffering!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "whoosh",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "WILLPOWER",
+            "bars": [
+              ["CANCEL ALL", 8],
+              ["STAY ON COUCH", 96]
+            ]
+          },
+          "line": "And somehow every single month we all just sigh and keep..."
+        }
+      ]
+    },
+    {
+      "id": "S097",
+      "chapter_id": 11,
+      "day": 33,
+      "slot": "09:00 EST",
+      "title": "When Expired Antivirus Software Acts Worse Than A Virus #shorts",
+      "hook_badge": "DARK PATTERN #7",
+      "palette": "crimson_alert",
+      "description": "The call is coming from inside the taskbar. Nothing hogs 80% of your RAM quite like expired security bloatware. #shorts #animation #techcomedy #pc",
+      "pinned_comment": "Be real: how long did you let a pre-installed antivirus scream red popups on a new laptop before uninstalling it?",
+      "tags": ["shorts", "animation", "antivirus", "pc gaming", "tech satire", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "panic",
+          "expression": "wide_shock",
+          "sfx": "buzz",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "SHIELD PRO",
+            "header": "47 THREATS!!",
+            "body": "Hackers are inside your toaster!"
+          },
+          "line": "Pre-installed antivirus software flashing a blood-red skull siren at two A.M. claiming forty-seven Russian hackers are inside your toaster because your free trial expired."
+        },
+        {
+          "speaker": "grug",
+          "pose": "panic",
+          "expression": "manic",
+          "sfx": "slap",
+          "visual": "radar",
+          "visual_data": {
+            "title": "CYBER PANIC",
+            "blip": "IP EXPOSED?!"
+          },
+          "line": "Flashing red popup say IP address exposed! Identity melting! Grug throw laptop in bathtub!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "ding",
+          "visual": "pie_chart",
+          "visual_data": {
+            "title": "LAPTOP RAM USAGE",
+            "slices": [
+              ["ANTIVIRUS APP", 82],
+              ["ACTUAL WORK", 18]
+            ]
+          },
+          "line": "Relax, the 'virus' hogging eighty percent of your laptop's RAM and spawning six popups an hour IS the antivirus software."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "price_tag",
+          "visual_data": {
+            "old": "PEACE",
+            "new": "$89.99/YR",
+            "caption": "STOP THE POPUPS"
+          },
+          "line": "Look, it's a dangerous digital jungle out there! Pay eighty-nine bucks a year and we'll stop jump-scaring your taskbar."
+        },
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "squint",
+          "sfx": "whoosh",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "ACTUAL MALWARE",
+            "right": "TRIAL POPUPS",
+            "winner": "right"
+          },
+          "line": "It is literally a digital protection racket whose entire sales pitch relies on..."
+        }
+      ]
+    },
+    {
+      "id": "S098",
+      "chapter_id": 11,
+      "day": 33,
+      "slot": "14:00 EST",
+      "title": "Cloud Storage Holding Your Emails & Dog Photos Hostage #shorts",
+      "hook_badge": "DARK PATTERN #8",
+      "palette": "amber_gold",
+      "description": "You delete 400 blurry soup screenshots, the red bar drops 0.02%, and suddenly you're paying $2.99/month until 2084. #shorts #animation #tech #comedy",
+      "pinned_comment": "How many thousands of duplicate photos are currently holding your $2.99/month cloud tier hostage?",
+      "tags": ["shorts", "animation", "cloud storage", "phone storage", "comedy", "relatable"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "panic",
+          "expression": "angry",
+          "sfx": "buzz",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "CLOUD DRIVE",
+            "header": "99.9% FULL!",
+            "body": "Emails stop Friday. Cute dog btw."
+          },
+          "line": "Getting that passive-aggressive red banner warning that your cloud storage is ninety-nine percent full and your childhood dog photos—plus incoming emails—will stop working Friday."
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "exhausted",
+          "sfx": "thud",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "AFTER 400 DELETES",
+            "bars": [
+              ["BEFORE", 99],
+              ["AFTER", 99]
+            ]
+          },
+          "line": "You try deleting four hundred blurry screenshots of soup recipes, and the storage bar drops by zero point zero two percent."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "funnel",
+          "visual_data": {
+            "title": "CLOUD LADDER",
+            "steps": [
+              "FREE 15GB",
+              "BLOCK EMAILS",
+              "$2.99 FOR LIFE"
+            ]
+          },
+          "line": "Aw, deleting memories looks exhausting! For just two ninety-nine a month until you die, we'll stop threatening your inbox."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "pop",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "CLEAN GALLERY",
+            "right": "PAY $2.99",
+            "winner": "right"
+          },
+          "line": "Three shiny coins cheaper than sorting nine thousand duplicate sunset pictures! Grug surrender forever!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "smirk",
+          "sfx": "whoosh",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "200GB TIER",
+            "value": "98%",
+            "label": "ALMOST FULL AGAIN"
+          },
+          "line": "And once that tier fills up next year, you're right back to..."
+        }
+      ]
+    },
+    {
+      "id": "S099",
+      "chapter_id": 11,
+      "day": 33,
+      "slot": "19:30 EST",
+      "title": "The $0.99 Domain Name That Auto-Renews For $93 A Year #shorts",
+      "hook_badge": "DARK PATTERN #9",
+      "palette": "emerald_money",
+      "description": "Every graveyard of abandoned side-projects is funded by auto-renewing $74 domains nobody has the courage to let expire. #shorts #animation #startups #comedy",
+      "pinned_comment": "Confess: how many unused domain names are you currently paying annual rent on?",
+      "tags": ["shorts", "animation", "domain names", "side hustle", "dark patterns", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "mind_blown",
+          "expression": "manic",
+          "sfx": "pop",
+          "visual": "price_tag",
+          "visual_data": {
+            "old": "$49.99",
+            "new": "$0.99 YR 1",
+            "caption": "2AM STARTUP BRAIN"
+          },
+          "line": "Buying a genius dot-com domain name at midnight for ninety-nine cents because you briefly convinced yourself you were starting an artisanal hot-sauce empire."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "ding",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "FOUNDER DELUSION",
+            "value": "100%",
+            "label": "BUY 6 MORE DOMAINS"
+          },
+          "line": "Ninety-nine cents basically free! Grug buy six domains! 'Spicy-Cave-Sauce-Dot-AI' gonna make Grug billionaire!"
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "receipt",
+          "visual_data": {
+            "title": "YEAR 2 AUTO-BILL",
+            "items": [
+              ["6 Domains", "$444"],
+              ["Privacy Tax", "$114"]
+            ],
+            "total": "$558"
+          },
+          "line": "Happy one-year anniversary, founder! Auto-renew just billed your Visa seventy-four dollars per domain, plus nineteen bucks for 'WHOIS privacy.'"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "rimshot",
+          "visual": "pie_chart",
+          "visual_data": {
+            "title": "HOT SAUCE EMPIRE",
+            "slices": [
+              ["PARKED URLS", 100],
+              ["ACTUAL SAUCE", 0]
+            ]
+          },
+          "line": "You built zero websites, bottled zero peppers, and now pay rent on digital dirt you're too scared to let expire."
+        },
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "exhausted",
+          "sfx": "whoosh",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "EVERY 2AM",
+            "points": [
+              ["2:01", "New Idea"],
+              ["2:04", "$0.99 Cart"],
+              ["Yr 2", "Broke"]
+            ]
+          },
+          "line": "All because one dangerous burst of midnight entrepreneur delusion always tricks your brain into..."
+        }
+      ]
+    }
+  ]
+}

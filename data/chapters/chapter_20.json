@@ -1,0 +1,885 @@
+{
+  "chapter_id": 20,
+  "chapter_title": "Internet Culture, Comment Sections & Parasocial Weirdness",
+  "full_episode": {
+    "ep_id": "EP20",
+    "youtube_title": "9 Internet Habits Melting Our Caveman Brains (Animated)",
+    "thumbnail_headline": "TERMINALLY ONLINE?!",
+    "thumbnail_sub": "9 WEIRD THINGS WE ALL DO",
+    "thumbnail_pose": "coffee_stare",
+    "intro_beats": [
+      {
+        "speaker": "milo",
+        "pose": "coffee_stare",
+        "expression": "deadpan",
+        "sfx": "pop",
+        "visual": "title_card",
+        "visual_data": {
+          "headline": "TERMINALLY ONLINE 101",
+          "sub": "Comment bots, gym tripods & 2AM Wikipedia"
+        },
+        "line": "Welcome to Ape With WiFi, where today we celebrate the miracle of global fiber-optic internet—and how we use it to argue with Latvian bots and watch strangers peel plastic off blenders."
+      },
+      {
+        "speaker": "grug",
+        "pose": "caveman_buttons",
+        "expression": "manic",
+        "sfx": "buzz",
+        "visual": "brain_meter",
+        "visual_data": {
+          "title": "SCREEN DOPAMINE",
+          "value": "99%",
+          "label": "SLEEP SCHEDULE DESTROYED"
+        },
+        "line": "User938412 insult Grug honor under cat video! Grug cannot sleep until faceless robot admit defeat!"
+      },
+      {
+        "speaker": "chadwick",
+        "pose": "smug_glasses",
+        "expression": "smirk",
+        "sfx": "kaching",
+        "visual": "receipt",
+        "visual_data": {
+          "title": "CREATOR STARTER KIT",
+          "items": [
+            ["$90 Podcast Mic", "$90"],
+            ["Gym Tripod", "$45"],
+            ["Apology Hoodie", "$60"]
+          ],
+          "total": "$195"
+        },
+        "line": "Hey, modern culture runs on main-character syndrome, fake macroeconomics podcasts, and 3,500-word autumn memoirs hiding two cloves of garlic."
+      },
+      {
+        "speaker": "chloe",
+        "pose": "skeptic_arms",
+        "expression": "deadpan",
+        "sfx": "ding",
+        "visual": "radar",
+        "visual_data": {
+          "title": "CRINGE RADAR",
+          "blip": "9 DIRECT HITS"
+        },
+        "line": "Put your phone down only after this video. Here are nine terminally online traps quietly running your life."
+      }
+    ],
+    "outro_beats": [
+      {
+        "speaker": "milo",
+        "pose": "pointer",
+        "expression": "exhausted",
+        "sfx": "thud",
+        "visual": "pie_chart",
+        "visual_data": {
+          "title": "YOUR SCREEN TIME",
+          "slices": [
+            ["USEFUL INFO", 4],
+            ["PURE CHAOS", 96]
+          ]
+        },
+        "line": "So whether you're diagnosing Victorian hallway ghosts via your cat or reading Hittite copper history at three AM, at least we're all losing our minds together."
+      },
+      {
+        "speaker": "grug",
+        "pose": "mind_blown",
+        "expression": "wide_shock",
+        "sfx": "slap",
+        "visual": "equation",
+        "visual_data": {
+          "left": "TOASTER WIKI",
+          "op": "+",
+          "right": "3 HOURS",
+          "result": "SEA PEOPLES"
+        },
+        "line": "Grug finally solve Bronze Age Collapse! Just need click four more blue links!"
+      },
+      {
+        "speaker": "milo",
+        "pose": "shrug",
+        "expression": "smirk",
+        "sfx": "ding",
+        "visual": "vs_card",
+        "visual_data": {
+          "left": "ARGUING BOTS",
+          "right": "SUBSCRIBE FREE",
+          "winner": "right"
+        },
+        "line": "Step away from the comment section and click subscribe instead—we promise zero gray-hoodie floor apologies."
+      }
+    ],
+    "description": "Why do smart adults spend 40 minutes arguing in comment sections with a bot named User938412? Why does every influencer apology video feature a gray hoodie, hardwood floor, and confused dog? And how does checking Wikipedia for 'pop-up toaster' turn into researching the Late Bronze Age Collapse at 2:40 AM?\n\nIn Chapter 20 of Ape With WiFi, Milo, Grug, Chadwick, and Chloe roast 9 peak internet culture absurdities—from unboxing dopamine, useless 5-star unboxed Amazon reviews, and 3,500-word recipe memoirs to gym tripods and $90 podcast mic economists.\n\nSubscribe to @ApeWithWiFi for new animated episodes & daily Shorts!\nTagline: 300,000-year-old cave brain. 5G problems.\n\n#animation #comedy #internetculture #socialmediasatire #psychology #apewithwifi",
+    "tags": [
+      "ape with wifi",
+      "internet culture comedy",
+      "comment section bots",
+      "influencer apology video",
+      "recipe blog satire",
+      "podcast bros meme",
+      "wikipedia rabbit hole",
+      "animated satire",
+      "funny animation",
+      "sam onella style"
+    ]
+  },
+  "shorts": [
+    {
+      "id": "S172",
+      "chapter_id": 20,
+      "day": 58,
+      "slot": "09:00 EST",
+      "title": "Spending 40 Minutes Arguing In Comments With User938412 #shorts",
+      "hook_badge": "ONLINE BRAIN #1",
+      "palette": "crimson_alert",
+      "description": "Nothing humbles human evolution like writing a 4-paragraph essay to 26 lines of Python running in a Latvian warehouse. #shorts #animation #comedy #internet",
+      "pinned_comment": "How deep into typing an angry comment reply do you usually get before deleting it and closing the app?",
+      "tags": ["shorts", "animation", "comment section", "bots", "internet humor", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "panic",
+          "expression": "angry",
+          "sfx": "scratch",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "COMMENT WAR",
+            "header": "USER938412:",
+            "body": "\"Cope harder lol\" (0 followers, 0 posts)"
+          },
+          "line": "Drafting a four-paragraph constitutional rebuttal in a TikTok comment section against User938412, an account with zero followers, no profile picture, and a Russian toaster link."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "buzz",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "THUMB RAGE",
+            "value": "100%",
+            "label": "BLOOD PRESSURE CRITICAL"
+          },
+          "line": "Faceless egg icon call Grug 'low IQ sheep!' Grug blood pressure hit two hundred! Grug cite encyclopedia with sweaty thumbs!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "slap",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "YOUR SATURDAY",
+            "right": "26 LINES PYTHON",
+            "winner": "right"
+          },
+          "line": "You are literally losing forty minutes of your Saturday evening debating twenty-six lines of Python running on a warehouse server in Latvia."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "equation",
+          "visual_data": {
+            "left": "YOUR ANGER",
+            "op": "+",
+            "right": "TYPOS",
+            "result": "FREE AD MONEY"
+          },
+          "line": "And the engagement algorithm loves your rage—every furious typo you type prints another tenth of a cent in ad revenue."
+        },
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "exhausted",
+          "sfx": "whoosh",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "EVENING RUINED",
+            "points": [
+              ["7:00", "Read 1 Comment"],
+              ["7:40", "Still Typing"],
+              ["7:41", "It's A Bot"]
+            ]
+          },
+          "line": "Nothing humbles modern human intelligence faster than realizing you skipped dinner because you were..."
+        }
+      ]
+    },
+    {
+      "id": "S173",
+      "chapter_id": 20,
+      "day": 58,
+      "slot": "14:00 EST",
+      "title": "Influencer Apology Video Bingo (Hoodie, Heavy Sigh, Dog Cameo) #shorts",
+      "hook_badge": "ONLINE BRAIN #2",
+      "palette": "slate_teal",
+      "description": "They own 12 designer couches for haul videos, yet the moment the FTC calls they only own hardwood floor and a gray hoodie. #shorts #animation #satire #comedy",
+      "pinned_comment": "What's missing from the starter pack: the raw camera shake at 0:01 or 'I didn't want to make this video'?",
+      "tags": ["shorts", "animation", "influencer apology", "youtube drama", "satire", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "deadpan",
+          "sfx": "pop",
+          "visual": "funnel",
+          "visual_data": {
+            "title": "APOLOGY BINGO",
+            "steps": [
+              "GRAY HOODIE",
+              "7-SEC SIGH",
+              "FLOOR SITTING"
+            ]
+          },
+          "line": "Sitting cross-legged on a living-room rug in an oversized gray hoodie, pressing record manually, and unleashing a seven-second theatrical sigh after running a crypto rug-pull."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "ding",
+          "visual": "receipt",
+          "visual_data": {
+            "title": "CRISIS PR SCRIPT",
+            "items": [
+              ["No Ring Light", "$0"],
+              ["Messy Bun/Hair", "$0"],
+              ["Sad Dog Cameo", "PRICELESS"]
+            ],
+            "total": "FORGIVEN"
+          },
+          "line": "Rule one of crisis PR: ditch the ring light, skip the makeup, and carry a confused golden retriever past the lens at minute two."
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "squint",
+          "sfx": "rimshot",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "FURNITURE OWNED",
+            "bars": [
+              ["HAUL VLOGS", 99],
+              ["APOLOGY VIDEO", 4]
+            ]
+          },
+          "line": "Notice how they own twelve designer couches for haul videos, yet the moment the FTC calls, they suddenly only own beige drywall and hardwood floor."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "wide_shock",
+          "sfx": "buzz",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "PUPPY SYMPATHY",
+            "value": "94%",
+            "label": "DRY TEARS WORKING"
+          },
+          "line": "Sad hoodie human rub eyes with zero tears! Puppy yawn! Grug forgive four-million-dollar wire fraud!"
+        },
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "smirk",
+          "sfx": "whoosh",
+          "visual": "red_flag",
+          "visual_data": {
+            "title": "VIDEO TITLE",
+            "quote": "\"taking accountability. (no caps)\""
+          },
+          "line": "Every cancelled influencer follows the exact same PR hostage playbook, starting right on cue by..."
+        }
+      ]
+    },
+    {
+      "id": "S174",
+      "chapter_id": 20,
+      "day": 58,
+      "slot": "19:30 EST",
+      "title": "Watching $4,000 Unboxing Videos With $38 In Your Bank Account #shorts",
+      "hook_badge": "ONLINE BRAIN #3",
+      "palette": "amber_gold",
+      "description": "Nothing hits our mirror neurons quite like crispy plastic-peel ASMR while eating dry Cheerios at midnight. #shorts #animation #unboxing #psychology",
+      "pinned_comment": "What weirdly expensive product have you watched 10+ reviews of despite having zero intention of ever buying it?",
+      "tags": ["shorts", "animation", "unboxing", "dopamine", "psychology", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "deadpan",
+          "sfx": "pop",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "DRY CHEERIOS",
+            "right": "$4K ESPRESSO RIG",
+            "winner": "right"
+          },
+          "line": "Watching a stranger in black nitrile gloves peel plastic film off a four-thousand-dollar espresso machine at midnight while eating dry Cheerios straight out of the box."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "ding",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "MIRROR NEURONS",
+            "value": "98%",
+            "label": "CRISPY PLASTIC PEEL!"
+          },
+          "line": "Cardboard lid slide off real slow! Crispy peel sound tickle Grug mirror neurons! Grug brain think WE own shiny Italian chrome machine!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "slap",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "REALITY CHECK",
+            "bars": [
+              ["BANK BALANCE", 5],
+              ["BOX OPINIONS", 97]
+            ]
+          },
+          "line": "Your checking account holds thirty-eight dollars, yet you have strong opinions on the magnetic latch resistance of a titanium Swiss watch box."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "price_tag",
+          "visual_data": {
+            "old": "$4,000 BUY",
+            "new": "$0 WATCH",
+            "caption": "RENTED SEROTONIN!"
+          },
+          "line": "Vicarious consumerism, baby! Why buy luxury goods when you can rent three seconds of secondhand serotonin for free?"
+        },
+        {
+          "speaker": "milo",
+          "pose": "shrug",
+          "expression": "exhausted",
+          "sfx": "whoosh",
+          "visual": "equation",
+          "visual_data": {
+            "left": "MIDNIGHT",
+            "op": "+",
+            "right": "ASMR PEEL",
+            "result": "2 HOURS GONE"
+          },
+          "line": "Your mirror neurons hijack your reward circuit so hard you burn two hours..."
+        }
+      ]
+    },
+    {
+      "id": "S175",
+      "chapter_id": 20,
+      "day": 59,
+      "slot": "09:00 EST",
+      "title": "Useless Online Reviews: 'Haven't Opened Box Yet — 5 Stars!' #shorts",
+      "hook_badge": "ONLINE BRAIN #4",
+      "palette": "emerald_money",
+      "description": "Between polite grandmas reviewing sealed cardboard and angry guys rating shipping weather, 4.8 stars means nothing. #shorts #animation #shopping #comedy",
+      "pinned_comment": "What's the most hilariously unhelpful 1-star or 5-star review you've ever stumbled across online?",
+      "tags": ["shorts", "animation", "amazon reviews", "online shopping", "funny", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "mind_blown",
+          "expression": "wide_shock",
+          "sfx": "scratch",
+          "visual": "red_flag",
+          "visual_data": {
+            "title": "5-STAR REVIEW",
+            "quote": "\"Still in box!! Bought for Timmy!\""
+          },
+          "line": "Reading Amazon reviews to check if a blender catches fire, only to find Brenda giving five stars: 'Haven't opened the box yet, bought for my grandson!'"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "rimshot",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "GARY (1 STAR)",
+            "header": "TERRIBLE PAN!",
+            "body": "Mailman stepped on my petunias in rain."
+          },
+          "line": "Right underneath Gary's one-star review of a cast-iron skillet because the delivery driver stepped on his petunias during a thunderstorm."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "smirk",
+          "sfx": "ding",
+          "visual": "pie_chart",
+          "visual_data": {
+            "title": "REVIEW POOL",
+            "slices": [
+              ["UNOPENED BOX", 45],
+              ["SHIPPING RAGE", 50],
+              ["ACTUAL TEST", 5]
+            ]
+          },
+          "line": "Email ask Brenda 'How did we do?' Brenda polite grandma! Brenda give five shiny stars to sealed cardboard cube!"
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "manic",
+          "sfx": "buzz",
+          "visual": "radar",
+          "visual_data": {
+            "title": "BOT REVIEWS",
+            "blip": "4.8 FAKE STARS"
+          },
+          "line": "Throw in three hundred AI reviews praising 'very ergonomic mouthfeel' on a socket wrench, and your four-point-eight rating means nothing."
+        },
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "exhausted",
+          "sfx": "whoosh",
+          "visual": "funnel",
+          "visual_data": {
+            "title": "BUYER ROULETTE",
+            "steps": [
+              "TRUST 4.8 STARS",
+              "PLUG IT IN",
+              "SMOKE ALARM"
+            ]
+          },
+          "line": "Online shopping research is a psychological minefield that always drops you right back into..."
+        }
+      ]
+    },
+    {
+      "id": "S176",
+      "chapter_id": 20,
+      "day": 59,
+      "slot": "14:00 EST",
+      "title": "Recipe Blogs Hiding Garlic Under A 3,500-Word Autumn Memoir #shorts",
+      "hook_badge": "ONLINE BRAIN #5",
+      "palette": "crimson_alert",
+      "description": "My skillet is smoking and my hands are covered in raw chicken—please just tell me how many teaspoons of cumin without the Vermont backstory! #shorts #animation #cooking #comedy",
+      "pinned_comment": "How fast do you smash the 'Jump to Recipe' button before the 14 pop-up video ads crash your phone?",
+      "tags": ["shorts", "animation", "recipe blogs", "cooking humor", "seo", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "panic",
+          "expression": "angry",
+          "sfx": "slap",
+          "visual": "pie_chart",
+          "visual_data": {
+            "title": "RECIPE WEBPAGE",
+            "slices": [
+              ["AUTUMN MEMOIR", 65],
+              ["POP-UP ADS", 33],
+              ["GARLIC AMOUNT", 2]
+            ]
+          },
+          "line": "Scrolling past a thirty-five-hundred-word memoir about autumn breezes in Vermont and a blogger's childhood goldenrod allergies while your hands are covered in raw chicken juice."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "wide_shock",
+          "sfx": "buzz",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "KITCHEN PANIC",
+            "value": "99%",
+            "label": "ONIONS CHARCOAL BLACK"
+          },
+          "line": "Skillet smoking! Garlic burning! Grug just need know how many teaspoons cumin, not read chapter four of marriage in Connecticut!"
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "receipt",
+          "visual_data": {
+            "title": "BLOGGER AD STACK",
+            "items": [
+              ["Auto-Play Video", "$2"],
+              ["Newsletter Pop", "$1"],
+              ["14 Banner Ads", "$4"]
+            ],
+            "total": "PAGE 1 SEO"
+          },
+          "line": "Blame Google SEO, chef! A sixty-word chili recipe ranks on page nine, whereas trapping your thumb between fourteen pop-up video ads prints passive income."
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "squint",
+          "sfx": "scratch",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "BROWSER",
+            "header": "MISCLICK!",
+            "body": "'Jump to Recipe' shifted! Opening mattress store..."
+          },
+          "line": "And the tiny 'Jump to Recipe' button dodges your knuckle at the last millisecond so you tap a mattress ad."
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "exhausted",
+          "sfx": "whoosh",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "DINNER PREP",
+            "points": [
+              ["6:05", "Open Recipe"],
+              ["6:14", "Still Scrolling"],
+              ["6:15", "Order Pizza"]
+            ]
+          },
+          "line": "Every weeknight dinner turns into a hostage crisis with your smoke detector while..."
+        }
+      ]
+    },
+    {
+      "id": "S177",
+      "chapter_id": 20,
+      "day": 59,
+      "slot": "19:30 EST",
+      "title": "Gym Tripod Main-Character Syndrome Blocking The Dumbbells #shorts",
+      "hook_badge": "ONLINE BRAIN #6",
+      "palette": "violet_brain",
+      "description": "You leased a $20 public gym membership, not Warner Bros. Soundstage 4 at 5:30 PM on a Tuesday. #shorts #animation #gymhumor #comedy",
+      "pinned_comment": "Have you ever done that awkward crouch-duck shuffle just to grab a dumbbell behind someone's tripod?",
+      "tags": ["shorts", "animation", "gym tripod", "main character", "fitness humor", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "shrug",
+          "expression": "wide_shock",
+          "sfx": "scratch",
+          "visual": "radar",
+          "visual_data": {
+            "title": "TRIPOD ZONE",
+            "blip": "RACK BLOCKED"
+          },
+          "line": "Tip-toeing around a six-foot carbon-fiber tripod blocking the entire dumbbell rack at Planet Fitness while a guy films cinematic slow-motion B-roll of his lateral raises."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "angry",
+          "sfx": "buzz",
+          "visual": "red_flag",
+          "visual_data": {
+            "title": "DIRECTOR CUT!",
+            "quote": "\"Bro you ruined my 112-view reel!\""
+          },
+          "line": "Excuse you, bro, you just walked through frame seven of my 'Lonely Wolf Discipline' reel for my hundred and twelve followers!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "slap",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "PUBLIC GYM",
+            "right": "HOLLYWOOD SET",
+            "winner": "left"
+          },
+          "line": "You leased a twenty-dollar public gym membership, not Warner Brothers Soundstage Four during rush hour on a Tuesday."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "pop",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "AWKWARD CROUCH",
+            "value": "96%",
+            "label": "STAINED TEE ON TIKTOK"
+          },
+          "line": "Grug just want twenty-pound iron rock! Now Grug background extra in stranger's motivational TikTok wearing stained Ninja Turtles shirt!"
+        },
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "exhausted",
+          "sfx": "whoosh",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "GYM FLOOR SPACE",
+            "bars": [
+              ["ACTUAL LIFTING", 25],
+              ["RING LIGHTS", 75]
+            ]
+          },
+          "line": "Working out used to burn calories; now half your cardio is apologizing while..."
+        }
+      ]
+    },
+    {
+      "id": "S178",
+      "chapter_id": 20,
+      "day": 60,
+      "slot": "09:00 EST",
+      "title": "Two Guys Buying $90 Podcast Mics To Explain Economics Wrong #shorts",
+      "hook_badge": "ONLINE BRAIN #7",
+      "palette": "amber_gold",
+      "description": "There really needs to be a mandatory 7th-grade civics quiz before Best Buy sells foam pop-filters to guys named Bryce and Tanner. #shorts #animation #podcast #comedy",
+      "pinned_comment": "What's the dumbest 'clip that, bro!' take you've ever scrolled past on a fake-studio podcast?",
+      "tags": ["shorts", "animation", "podcast bros", "satire", "economics humor", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "deadpan",
+          "sfx": "pop",
+          "visual": "equation",
+          "visual_data": {
+            "left": "2 BROS",
+            "op": "+",
+            "right": "$90 USB MIC",
+            "result": "FAKE ECONOMISTS"
+          },
+          "line": "Listening to two guys named Bryce and Tanner plug ninety-dollar USB microphones into a folding table to confidently explain why the Federal Reserve should abolish math."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "manic",
+          "sfx": "ding",
+          "visual": "red_flag",
+          "visual_data": {
+            "title": "ALPHA POD #412",
+            "quote": "\"Why not just print SMALLER dollars?\""
+          },
+          "line": "Bro, think about it—if inflation goes up, why don't banks just print smaller dollars? Clip that for Shorts, Tanner!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "squint",
+          "sfx": "rimshot",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "PODCAST STATS",
+            "bars": [
+              ["MIC CONFIDENCE", 100],
+              ["BOOKS READ", 0]
+            ]
+          },
+          "line": "There should really be a mandatory background check and a seventh-grade civics quiz before Best Buy sells foam pop-filters to men in backwards hats."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "wide_shock",
+          "sfx": "buzz",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "RADIO VOICE AWE",
+            "value": "91%",
+            "label": "FOAM SQUARES = SMART!"
+          },
+          "line": "Deep radio voices sound official! Acoustic foam squares glued crooked on bedroom wall! Must be real economists!"
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "exhausted",
+          "sfx": "whoosh",
+          "visual": "funnel",
+          "visual_data": {
+            "title": "VIRAL PIPELINE",
+            "steps": [
+              "NEON LED SIGN",
+              "ZERO RESEARCH",
+              "2M VIEWS"
+            ]
+          },
+          "line": "A neon LED sign and zero reading comprehension are all it takes before millions end up..."
+        }
+      ]
+    },
+    {
+      "id": "S179",
+      "chapter_id": 20,
+      "day": 60,
+      "slot": "14:00 EST",
+      "title": "Googling Why Your Cat Stared At An Empty Wall Corner #shorts",
+      "hook_badge": "ONLINE BRAIN #8",
+      "palette": "cobalt_tech",
+      "description": "Pet forums only offer two diagnoses at midnight: a fruit fly, or a $4,000 haunting. Meanwhile your cat is licking a grocery bag. #shorts #animation #cats #comedy",
+      "pinned_comment": "What's the weirdest zero-brain-cell thing your pet has done that briefly convinced you your house was haunted?",
+      "tags": ["shorts", "animation", "cats", "pet humor", "relatable", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "panic",
+          "expression": "wide_shock",
+          "sfx": "scratch",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "TINY DUST SPECK",
+            "right": "VICTORIAN GHOST",
+            "winner": "right"
+          },
+          "line": "Frantically Googling 'why did my cat stare at an empty hallway corner for eleven seconds' at midnight and immediately diagnosing your apartment with either termites or Victorian ghosts."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "buzz",
+          "visual": "radar",
+          "visual_data": {
+            "title": "FELINE SONAR",
+            "blip": "DEMON AT 2 O'CLOCK"
+          },
+          "line": "Whisker beast freeze! Ears rotate like radar dish toward drywall! Invisible demon definitely standing behind coat rack!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "pop",
+          "visual": "receipt",
+          "visual_data": {
+            "title": "PET FORUM ADVICE",
+            "items": [
+              ["Option A: Fly", "$0"],
+              ["Option B: Ghost", "$666"],
+              ["Option C: Vet MRI", "$4,000"]
+            ],
+            "total": "PANIC"
+          },
+          "line": "Page one of pet forums gives two options: a microscopic fruit fly, or an immediate four-thousand-dollar emergency vet MRI."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "rimshot",
+          "visual": "pie_chart",
+          "visual_data": {
+            "title": "CAT THOUGHTS",
+            "slices": [
+              ["TV STATIC", 98],
+              ["CRUNCHY BAG", 2]
+            ]
+          },
+          "line": "Meanwhile your cat forgot why it turned its head nine seconds ago and is currently licking a plastic grocery bag."
+        },
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "exhausted",
+          "sfx": "whoosh",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "SEARCH HISTORY",
+            "header": "12:14 AM",
+            "body": "\"Can cats see interdimensional portals\""
+          },
+          "line": "One random blink from an orange tabby hijacks your nervous system into..."
+        }
+      ]
+    },
+    {
+      "id": "S180",
+      "chapter_id": 20,
+      "day": 60,
+      "slot": "19:30 EST",
+      "title": "2AM Wikipedia Drift: From 'Pop-Up Toaster' To 'Bronze Age Collapse' #shorts",
+      "hook_badge": "ONLINE BRAIN #9",
+      "palette": "slate_teal",
+      "description": "You have work in 5 hours, yet you now have fierce opinions on 12th-century BCE Hittite copper trade routes. #shorts #animation #wikipedia #comedy",
+      "pinned_comment": "What's the weirdest 2AM Wikipedia rabbit hole you remember waking up to on your phone screen?",
+      "tags": ["shorts", "animation", "wikipedia", "bronze age collapse", "adhd humor", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "mind_blown",
+          "expression": "wide_shock",
+          "sfx": "pop",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "WIKIPEDIA DRIFT",
+            "points": [
+              ["11:00PM", "Toaster Year"],
+              ["12:45AM", "Alloy Mining"],
+              ["2:40AM", "Sea Peoples"]
+            ]
+          },
+          "line": "Opening Wikipedia at eleven PM to check what year the pop-up toaster was invented, and somehow blinking at two-forty AM deep inside the Late Bronze Age Collapse."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "ding",
+          "visual": "funnel",
+          "visual_data": {
+            "title": "BLUE LINK CHAIN",
+            "steps": [
+              "NICHROME WIRE",
+              "TIN SMELTING",
+              "FALL OF MYCENAE"
+            ]
+          },
+          "line": "Blue hyperlink shiny! Toaster link to nichrome wire, nichrome link to metallurgy, metallurgy link to mysterious Sea Peoples burning Mycenae!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "slap",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "ALARM CLOCK",
+            "header": "4H 19M LEFT",
+            "body": "8:00 AM Performance Review!"
+          },
+          "line": "You have a performance review in five hours, Milo, yet you're memorizing twelfth-century BCE Hittite copper trade routes."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "3AM BRAIN RETENTION",
+            "bars": [
+              ["WORK EMAILS", 4],
+              ["ANCIENT LORE", 99]
+            ]
+          },
+          "line": "Zero pop-ups, zero algorithms—just pure, uncut encyclopedic rabbit-hole dopamine chaining thirty-two blue links together."
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "exhausted",
+          "sfx": "whoosh",
+          "visual": "equation",
+          "visual_data": {
+            "left": "1 QUICK FACT",
+            "op": "+",
+            "right": "32 LINKS",
+            "result": "NO SLEEP"
+          },
+          "line": "Your alarm says four hours of sleep remain, and it all snowballed straight from..."
+        }
+      ]
+    }
+  ]
+}

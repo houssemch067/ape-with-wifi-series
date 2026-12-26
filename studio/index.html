@@ -178,15 +178,15 @@
       <img src="../output/branding/channel_avatar_800x800.png" alt="Ape With WiFi Avatar" />
       <div>
         <h1>APE WITH WIFI (@ApeWithWiFi)</h1>
-        <p>"300,000-Year-Old Cave Brain. 5G Problems." • 30-Day Monetization Studio</p>
+        <p>"300,000-Year-Old Cave Brain. 5G Problems." • 300-Video / 90-Day Monetization Studio</p>
       </div>
     </div>
     <div class="stats-row">
-      <div class="stat-pill"><div class="val" id="st-total">100</div><div class="lbl">Rendered MP4s</div></div>
+      <div class="stat-pill"><div class="val" id="st-total">300</div><div class="lbl">Rendered MP4s</div></div>
+      <div class="stat-pill"><div class="val" id="st-eps">210</div><div class="lbl">16:9 Full Vids</div></div>
       <div class="stat-pill"><div class="val" id="st-shorts">90</div><div class="lbl">9:16 Shorts</div></div>
-      <div class="stat-pill"><div class="val" id="st-eps">10</div><div class="lbl">16:9 Full Eps</div></div>
       <div class="stat-pill"><div class="val" id="st-mins">--</div><div class="lbl">Total Minutes</div></div>
-      <div class="stat-pill"><div class="val" id="st-uploaded">0/100</div><div class="lbl">Uploaded Tracker</div></div>
+      <div class="stat-pill"><div class="val" id="st-uploaded">0/300</div><div class="lbl">Uploaded Tracker</div></div>
     </div>
   </header>
 
@@ -197,7 +197,7 @@
       </div>
       <div class="meta-box">
         <div class="badges" id="p-badges"></div>
-        <h2 id="p-title">Select any Short or Full Episode</h2>
+        <h2 id="p-title">Select any Full Video or Short</h2>
         <div class="copy-group">
           <button onclick="copyField('title')">Copy YT Title</button>
           <button onclick="copyField('desc')">Copy Description</button>
@@ -211,22 +211,28 @@
 
     <main>
       <div class="controls">
-        <input type="text" id="q-search" placeholder="Search 100 videos by topic, title, or joke..." oninput="renderGrid()" />
+        <input type="text" id="q-search" placeholder="Search 300 videos by topic, title, or joke..." oninput="renderGrid()" />
+        <select id="f-season" onchange="renderGrid()">
+          <option value="ALL">All 3 Seasons (300 Videos • Days 1–90)</option>
+          <option value="1">Season 1 (10 Full Vids + 90 Shorts • Days 1–30)</option>
+          <option value="2">Season 2 (100 Full 16:9 Videos • Days 31–60)</option>
+          <option value="3">Season 3 (100 Full 16:9 Videos • Days 61–90)</option>
+        </select>
         <select id="f-type" onchange="renderGrid()">
-          <option value="ALL">All 100 Videos (90 Shorts + 10 Full Eps)</option>
+          <option value="ALL">All Formats (210 Full 16:9 + 90 Shorts)</option>
+          <option value="FULL_EPISODE">210 Widescreen Full Videos (16:9 + Thumbnails)</option>
           <option value="SHORT">90 Vertical Shorts (9:16)</option>
-          <option value="FULL_EPISODE">10 Widescreen Full Episodes (16:9 + Thumbnails)</option>
         </select>
         <select id="f-chapter" onchange="renderGrid()">
-          <option value="ALL">All 10 Chapters</option>
+          <option value="ALL">All 30 Chapters</option>
         </select>
         <select id="f-day" onchange="renderGrid()">
-          <option value="ALL">All 30 Days</option>
+          <option value="ALL">All 90 Days</option>
         </select>
-        <a href="../output/metadata/30_day_upload_schedule.csv" download class="btn">Download 30-Day CSV</a>
+        <a href="../output/metadata/90_day_upload_schedule.csv" download class="btn">Download 90-Day CSV</a>
         <div style="width:100%;">
           <div style="display:flex;justify-content:space-between;font-size:0.76rem;color:var(--muted);">
-            <span>30-Day YouTube Monetization Upload Progress</span>
+            <span>90-Day YouTube Monetization Upload Progress (210 Full 16:9 Videos + 90 Shorts)</span>
             <span id="prog-pct">0%</span>
           </div>
           <div class="progress-bar-wrap"><div class="progress-bar" id="prog-bar"></div></div>
@@ -255,14 +261,15 @@
       document.getElementById("st-mins").textContent = CATALOG.stats.total_runtime_minutes + "m";
 
       const chSel = document.getElementById("f-chapter");
-      CATALOG.episodes.forEach(ep => {
+      CATALOG.episodes.filter(ep => ep.id.startsWith("EP")).forEach(ep => {
         const opt = document.createElement("option");
         opt.value = ep.chapter_id;
         opt.textContent = `Ch ${ep.chapter_id}: ${ep.chapter_title}`;
         chSel.appendChild(opt);
       });
+      const maxDay = CATALOG.stats.total_days || (CATALOG.episodes.length * 3) || 90;
       const daySel = document.getElementById("f-day");
-      for (let d = 1; d <= 30; d++) {
+      for (let d = 1; d <= maxDay; d++) {
         const opt = document.createElement("option");
         opt.value = d;
         opt.textContent = `Day ${d}`;
@@ -289,7 +296,7 @@
 
     function updateProgress() {
       const n = uploadedSet.size;
-      const tot = ALL_ITEMS.length || 100;
+      const tot = ALL_ITEMS.length || 300;
       const pct = Math.round((n / tot) * 100);
       document.getElementById("st-uploaded").textContent = `${n}/${tot}`;
       document.getElementById("prog-pct").textContent = `${pct}% (${n} of ${tot} uploaded)`;
@@ -298,11 +305,14 @@
 
     function renderGrid() {
       const q = document.getElementById("q-search").value.toLowerCase().trim();
+      const s = document.getElementById("f-season").value;
       const t = document.getElementById("f-type").value;
       const ch = document.getElementById("f-chapter").value;
       const dy = document.getElementById("f-day").value;
 
       const filtered = ALL_ITEMS.filter(item => {
+        const itemSeason = Math.floor((item.chapter_id - 1) / 10) + 1;
+        if (s !== "ALL" && String(itemSeason) !== s) return false;
         if (t !== "ALL" && item.type !== t) return false;
         if (ch !== "ALL" && String(item.chapter_id) !== ch) return false;
         if (dy !== "ALL" && String(item.day) !== dy) return false;

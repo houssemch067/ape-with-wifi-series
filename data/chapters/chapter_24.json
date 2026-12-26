@@ -1,0 +1,876 @@
+{
+  "chapter_id": 24,
+  "chapter_title": "Personal Finance Myths Your Uncle Believes",
+  "full_episode": {
+    "ep_id": "EP24",
+    "youtube_title": "9 Personal Finance Myths Your Uncle Swears By (Animated)",
+    "thumbnail_headline": "SKIP LATTES?!",
+    "thumbnail_sub": "9 DUMB MONEY MYTHS",
+    "thumbnail_pose": "facepalm",
+    "intro_beats": [
+      {
+        "speaker": "milo",
+        "pose": "coffee_stare",
+        "expression": "deadpan",
+        "sfx": "pop",
+        "visual": "title_card",
+        "visual_data": {
+          "headline": "UNCLE FINANCE 101",
+          "sub": " confident math from guys with mattress cash"
+        },
+        "line": "Welcome to Ape With WiFi, where today we audit every terrifying piece of financial wisdom dispensed over lukewarm holiday ham by an uncle who bought his four-bedroom house in 1983 for eleven raspberries."
+      },
+      {
+        "speaker": "grug",
+        "pose": "caveman_buttons",
+        "expression": "manic",
+        "sfx": "buzz",
+        "visual": "brain_meter",
+        "visual_data": {
+          "title": "CAVEMAN MATH",
+          "value": "6%",
+          "label": "SAVE 48¢, BURN $3 GAS"
+        },
+        "line": "Grug drive twenty miles across valley for four-cent cheaper mammoth grease! Grug financial genius!"
+      },
+      {
+        "speaker": "chadwick",
+        "pose": "smug_glasses",
+        "expression": "smirk",
+        "sfx": "kaching",
+        "visual": "price_tag",
+        "visual_data": {
+          "old": "$8 SCOTCHGARD",
+          "new": "$1,400 SHIELD",
+          "caption": "DEALER FINANCE SPECIAL"
+        },
+        "line": "Hey, while your uncle hides twenties inside a Sealy Posturepedic, let me interest you in some invisible dealership paint sealant and a timeshare in humid Orlando!"
+      },
+      {
+        "speaker": "chloe",
+        "pose": "skeptic_arms",
+        "expression": "deadpan",
+        "sfx": "ding",
+        "visual": "radar",
+        "visual_data": {
+          "title": "MYTH DETECTOR",
+          "blip": "9 WALLET HAZARDS"
+        },
+        "line": "Grab a calculator, decline your cousin's car loan, and let's dismantle all nine myths."
+      }
+    ],
+    "outro_beats": [
+      {
+        "speaker": "milo",
+        "pose": "pointer",
+        "expression": "exhausted",
+        "sfx": "thud",
+        "visual": "receipt",
+        "visual_data": {
+          "title": "BAD ADVICE TAB",
+          "items": [
+            ["Mattress Rot", "-25%"],
+            ["TruCoat Spray", "$1,400"],
+            ["Cousin's Charger", "$39,000"]
+          ],
+          "total": "CREDIT RUINED"
+        },
+        "line": "Nine timeless money myths proving that confidence at a barbecue has zero correlation with understanding marginal tax brackets or compound interest."
+      },
+      {
+        "speaker": "grug",
+        "pose": "panic",
+        "expression": "wide_shock",
+        "sfx": "slap",
+        "visual": "equation",
+        "visual_data": {
+          "left": "FREE WAFFLES",
+          "op": "=",
+          "right": "4-HR SIEGE",
+          "result": "NO TIMESHARE!"
+        },
+        "line": "Grug opening high-yield savings cave immediately and blocking tenth-grade lab partner on Instagram!"
+      },
+      {
+        "speaker": "milo",
+        "pose": "shrug",
+        "expression": "smirk",
+        "sfx": "ding",
+        "visual": "vs_card",
+        "visual_data": {
+          "left": "WHOLE-LIFE DM",
+          "right": "SUBSCRIBE FREE",
+          "winner": "right"
+        },
+        "line": "Drink your five-dollar coffee in peace and hit subscribe—zero annual maintenance fees, and we promise never to ask you to co-sign a Dodge."
+      }
+    ],
+    "description": "Will skipping $5 lattes actually buy a $650,000 starter house? Does getting a raise into a new tax bracket really make you lose money? And what actually happens when you sit down for 'free waffles' at a 90-minute timeshare presentation?\n\nIn Chapter 24 of Ape With WiFi, Milo, Grug, Chadwick, and Chloe roast 9 classic personal finance myths and bad money habits—from mattress cash rotting to inflation, dealership $1,400 TruCoat invisible paint shields, and high-school classmates DMing whole-life insurance, to 18-mile cheap-gas detours, 'overdue' lottery numbers, and co-signing a car loan for your crypto cousin.\n\nSubscribe to @ApeWithWiFi for new animated episodes & daily Shorts!\nTagline: 300,000-year-old cave brain. 5G problems.\n\n#animation #personalfinance #moneymyths #comedy #behavioraleconomics #apewithwifi",
+    "tags": [
+      "ape with wifi",
+      "personal finance myths",
+      "tax bracket myth",
+      "car dealership scams",
+      "timeshare presentation",
+      "money comedy animation",
+      "boomer housing advice",
+      "whole life insurance dm",
+      "behavioral economics",
+      "funny animation"
+    ]
+  },
+  "shorts": [
+    {
+      "id": "S208",
+      "chapter_id": 24,
+      "day": 70,
+      "slot": "09:00 EST",
+      "title": "Skipping $5 Lattes Takes 71 Years For A Down Payment #shorts",
+      "hook_badge": "UNCLE FINANCE #1",
+      "palette": "emerald_money",
+      "description": "Uncle Gary bought his 4-bedroom house in 1984 for the price of a used jet ski and blames oat milk for inflation. #shorts #personalfinance #animation #comedy",
+      "pinned_comment": "What's the most out-of-touch housing advice an older relative ever gave you with a straight face?",
+      "tags": ["shorts", "animation", "housing market", "coffee myth", "personal finance", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "angry",
+          "sfx": "slap",
+          "visual": "equation",
+          "visual_data": {
+            "left": "$130K DOWN",
+            "op": "/",
+            "right": "$5 LATTE",
+            "result": "71.2 YEARS"
+          },
+          "line": "Your uncle insists skipping a five-dollar iced latte every morning will buy you a six-hundred-fifty-thousand-dollar starter house, even though basic division says that twenty-percent down payment takes seventy-one years."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "1984 HOME: 3X PAY",
+            "right": "2026 HOME: 9X PAY",
+            "winner": "left"
+          },
+          "line": "Hey, back in '84 I marched into the bank with a firm handshake, sixty bucks, and a summer lifeguard paycheck and bought half a cul-de-sac!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "pop",
+          "visual": "receipt",
+          "visual_data": {
+            "title": "MONTHLY REALITY",
+            "items": [
+              ["Rent", "$2,250"],
+              ["Groceries", "$540"],
+              ["Oat Latte", "$35"]
+            ],
+            "total": "NOT THE COFFEE"
+          },
+          "line": "Blaming thirty-five dollars of coffee when a fixer-upper shed with raccoons in the drywall costs six hundred grand is mathematical fan-fiction."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "exhausted",
+          "sfx": "buzz",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "CAFFEINE NEED",
+            "value": "99%",
+            "label": "ONLY JOY LEFT"
+          },
+          "line": "If Grug still rent tiny cave at age forty, Grug at least drinking cold caramel bean juice!"
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "deadpan",
+          "sfx": "whoosh",
+          "visual": "radar",
+          "visual_data": {
+            "title": "HOLIDAY DINNER",
+            "blip": "LECTURE INBOUND"
+          },
+          "line": "Every Thanksgiving table goes dead silent the exact second..."
+        }
+      ]
+    },
+    {
+      "id": "S209",
+      "chapter_id": 24,
+      "day": 70,
+      "slot": "14:00 EST",
+      "title": "Why Hiding Cash In A Mattress Quietly Deletes 25% Of It #shorts",
+      "hook_badge": "UNCLE FINANCE #2",
+      "palette": "amber_gold",
+      "description": "The bills still say $100, so your caveman brain doesn't notice inflation eating a quarter of the grocery cart. #shorts #money #inflation #animation",
+      "pinned_comment": "Did you grow up with a relative who hid emergency cash in coffee cans, freezers, or curtain rods?",
+      "tags": ["shorts", "animation", "inflation", "saving money", "personal finance", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "mind_blown",
+          "expression": "wide_shock",
+          "sfx": "scratch",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "MATTRESS $20K VALUE",
+            "bars": [
+              ["YEAR 1", 100],
+              ["YEAR 5", 86],
+              ["YEAR 9", 75]
+            ]
+          },
+          "line": "Stuffing twenty grand of emergency cash inside a guest-room mattress feels safe right until cumulative inflation quietly eats a quarter of its buying power like invisible moths."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "thud",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "HOARD ILLUSION",
+            "value": "100%",
+            "label": "PAPER PILE SAME SIZE!"
+          },
+          "line": "Grug count green paper under pillow! Still two hundred bills! Bank computer can't touch Grug treasure!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "ding",
+          "visual": "price_tag",
+          "visual_data": {
+            "old": "$20,000 CASH",
+            "new": "$15,000 GOODS",
+            "caption": "0% INTEREST PENALTY"
+          },
+          "line": "Except groceries jumped thirty percent while your lint-covered twenties earned zero percent interest instead of four percent in an FDIC savings account."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "rimshot",
+          "visual": "red_flag",
+          "visual_data": {
+            "title": "INSURANCE FINE PRINT",
+            "quote": "\"Cash limit on house fire: $200.\""
+          },
+          "line": "Plus, standard homeowners policies usually cap stolen or burned physical cash around two hundred bucks—enjoy your expensive lumbar support!"
+        },
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "exhausted",
+          "sfx": "whoosh",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "MATTRESS FOAM",
+            "right": "4.5% HYSA",
+            "winner": "right"
+          },
+          "line": "You didn't beat the banking system—you subsidized it, because..."
+        }
+      ]
+    },
+    {
+      "id": "S210",
+      "chapter_id": 24,
+      "day": 70,
+      "slot": "19:30 EST",
+      "title": "No, Moving Up A Tax Bracket Cannot Make You Lose Money #shorts",
+      "hook_badge": "UNCLE FINANCE #3",
+      "palette": "crimson_alert",
+      "description": "Every breakroom has one guy loudly warning coworkers not to work overtime 'because the IRS takes more than the raise.' #shorts #taxes #finance #animation",
+      "pinned_comment": "Have you ever actually heard a coworker refuse overtime or a raise because of 'the next tax bracket'?",
+      "tags": ["shorts", "animation", "tax brackets", "money myths", "personal finance", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "angry",
+          "sfx": "buzz",
+          "visual": "red_flag",
+          "visual_data": {
+            "title": "BREAKROOM MYTH",
+            "quote": "\"Reject the raise, you'll net less!\""
+          },
+          "line": "Grown coworkers still turn down overtime or actual promotions because they sincerely believe crossing into a higher tax bracket taxes their entire paycheck retroactively and leaves them poorer."
+        },
+        {
+          "speaker": "grug",
+          "pose": "panic",
+          "expression": "wide_shock",
+          "sfx": "slap",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "CAVEMAN CPA",
+            "header": "DANGER: +$100!",
+            "body": "IRS steals whole mammoth now?!"
+          },
+          "line": "Boss offer Grug thousand extra shiny rocks, but breakroom Carl say twenty-four-percent bracket eat Grug whole salary!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "squint",
+          "sfx": "ding",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "MARGINAL BUCKETS",
+            "bars": [
+              ["BUCKET 1: 12%", 45],
+              ["BUCKET 2: 22%", 80],
+              ["NEW $ ONLY: 24%", 25]
+            ]
+          },
+          "line": "Tax brackets are progressive buckets—only the brand-new dollars above the cutoff get taxed at the higher rate, never the money underneath."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "YOUR RAISE",
+            "right": "BOSS'S BOAT FUND",
+            "winner": "right"
+          },
+          "line": "Shh, don't educate him, Chloe! Every time an employee declines a raise to 'outsmart the IRS,' management buys nicer golf clubs!"
+        },
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "exhausted",
+          "sfx": "whoosh",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "MATH LITERACY",
+            "value": "11%",
+            "label": "CARL STRIKES AGAIN"
+          },
+          "line": "Payroll departments quietly weep into their spreadsheets every time..."
+        }
+      ]
+    },
+    {
+      "id": "S211",
+      "chapter_id": 24,
+      "day": 71,
+      "slot": "09:00 EST",
+      "title": "The Car Dealership $1,400 Invisible Paint Shield Scam #shorts",
+      "hook_badge": "UNCLE FINANCE #4",
+      "palette": "cobalt_tech",
+      "description": "Spoiler: they already sprayed the $8 fabric guard on the seats—or didn't spray anything at all—before you walked in. #shorts #cars #scams #animation",
+      "pinned_comment": "What was the most ridiculous add-on fee a car dealership ever tried sneaking onto your final contract?",
+      "tags": ["shorts", "animation", "car dealership", "trucoat", "hidden fees", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "wide_shock",
+          "sfx": "scratch",
+          "visual": "receipt",
+          "visual_data": {
+            "title": "FINANCE OFFICE",
+            "items": [
+              ["Nitrogen Air", "$299"],
+              ["VIN Etch Sticker", "$399"],
+              ["TruCoat Shield", "$1,400"]
+            ],
+            "total": "+$2,098 AIR"
+          },
+          "line": "Auto dealership finance managers lock you in a windowless office for two hours just to pitch a fourteen-hundred-dollar invisible 'polymer fabric and paint shield' out of an eight-dollar spray can."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "manic",
+          "sfx": "kaching",
+          "visual": "price_tag",
+          "visual_data": {
+            "old": "FACTORY CLEARCOAT",
+            "new": "+$24/MONTH!",
+            "caption": "\"ALREADY INSTALLED!\""
+          },
+          "line": "Look pal, they install that nano-ceramic armor at the factory, so I can't scrape it off—besides, it's only twenty-two bucks a month over eighty-four months!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "pop",
+          "visual": "pie_chart",
+          "visual_data": {
+            "title": "$1,400 SPRAY COST",
+            "slices": [
+              ["SCOTCHGARD", 1],
+              ["DEALER PROFIT", 99]
+            ]
+          },
+          "line": "Modern cars already leave the plant with UV clearcoat, and nitrogen tire air is hilarious considering Earth's atmosphere is already seventy-eight percent nitrogen."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "exhausted",
+          "sfx": "buzz",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "ATTRITION TACTIC",
+            "points": [
+              ["1PM", "Agree On Price"],
+              ["4PM", "Blood Sugar 0"],
+              ["5PM", "Sign Anything"]
+            ]
+          },
+          "line": "Grug starving after four hours in beige room! Grug sign away kidney just to get keys and go eat!"
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "deadpan",
+          "sfx": "whoosh",
+          "visual": "radar",
+          "visual_data": {
+            "title": "UPSELL RADAR",
+            "blip": "MAX DANGER"
+          },
+          "line": "Buying the car is easy; surviving checkout is impossible while..."
+        }
+      ]
+    },
+    {
+      "id": "S212",
+      "chapter_id": 24,
+      "day": 71,
+      "slot": "14:00 EST",
+      "title": "When A High School Classmate DMs You As A 'Wealth Mentor' #shorts",
+      "hook_badge": "UNCLE FINANCE #5",
+      "palette": "violet_brain",
+      "description": "Whenever an old acquaintance opens with 'Hey stranger! Crazy seeing you crushing it 🔥', a whole-life insurance pitch is 3 texts away. #shorts #finance #comedy #animation",
+      "pinned_comment": "How many fire emojis were in the last 'let's hop on a 15-minute Zoom coffee' DM you got from high school?",
+      "tags": ["shorts", "animation", "whole life insurance", "mlm comedy", "personal finance", "funny"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "shrug",
+          "expression": "squint",
+          "sfx": "pop",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "INSTAGRAM DM",
+            "header": "HEY STRANGER! 🔥",
+            "body": "Are you open to Infinite Banking?"
+          },
+          "line": "A guy who copied your tenth-grade biology homework sliding into your Instagram DMs as a self-appointed 'wealth architect' is never catching up—he is pitching overpriced whole-life insurance."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "funnel",
+          "visual_data": {
+            "title": "BRO-ADVISOR SCRIPT",
+            "steps": [
+              "FAKE COFFEE CATCH-UP",
+              "\"BE YOUR OWN BANK!\"",
+              "85% YEAR-1 COMMISSION"
+            ]
+          },
+          "line": "Bro, index funds are for sheep! Why pay thirty bucks for term life when you can pay six hundred a month and borrow your own cash back with interest?!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "thud",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "YEAR 1 PREMIUM SPLIT",
+            "bars": [
+              ["YOUR CASH VALUE", 8],
+              ["CHAD'S BONUS", 92]
+            ]
+          },
+          "line": "He passed a weekend licensing quiz twelve days ago, and his upline told him to harvest his entire yearbook contact list."
+        },
+        {
+          "speaker": "grug",
+          "pose": "panic",
+          "expression": "wide_shock",
+          "sfx": "buzz",
+          "visual": "red_flag",
+          "visual_data": {
+            "title": "BIO RED FLAGS",
+            "quote": "\"🦁 Faith • Mindset • 6-Fig Mentor\""
+          },
+          "line": "He wear suit jacket with no socks at Panera Bread! Grug fake own disappearance and mute chat!"
+        },
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "exhausted",
+          "sfx": "whoosh",
+          "visual": "radar",
+          "visual_data": {
+            "title": "YEARBOOK RAID",
+            "blip": "INCOMING ZOOM"
+          },
+          "line": "Keep your block button ready, because nothing triggers fight-or-flight like seeing how..."
+        }
+      ]
+    },
+    {
+      "id": "S213",
+      "chapter_id": 24,
+      "day": 71,
+      "slot": "19:30 EST",
+      "title": "Driving 18 Miles To Save 4 Cents A Gallon On Gas #shorts",
+      "hook_badge": "UNCLE FINANCE #6",
+      "palette": "slate_teal",
+      "description": "Dads will refuse to buy name-brand ketchup for $0.40 extra, then burn half a gallon of fuel hunting a $0.48 pump discount. #shorts #comedy #money #animation",
+      "pinned_comment": "What's the pettiest distance someone in your family will drive just to save less than a dollar?",
+      "tags": ["shorts", "animation", "gas prices", "dad logic", "behavioral economics", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "smirk",
+          "sfx": "scratch",
+          "visual": "receipt",
+          "visual_data": {
+            "title": "CHEAP GAS DETOUR",
+            "items": [
+              ["12 Gal x $0.04", "+$0.48"],
+              ["Detour Fuel Burned", "-$2.40"],
+              ["35 Mins In Traffic", "Lost"]
+            ],
+            "total": "-$1.92 NET LOSS"
+          },
+          "line": "Suburban dads will proudly detour eighteen miles through crosstown traffic to save four cents a gallon on regular unleaded, burning two dollars of gas to rescue forty-eight cents."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "ding",
+          "visual": "price_tag",
+          "visual_data": {
+            "old": "$3.39 9/10",
+            "new": "$3.35 9/10",
+            "caption": "VICTORY DOPAMINE!"
+          },
+          "line": "Giant glowing road sign have smaller number! Grug wait twenty-five minutes in Costco idling line to defeat oil cartel!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "rimshot",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "SAVE 48¢ AT PUMP",
+            "right": "$9 GAS-STATION JERKY",
+            "winner": "right"
+          },
+          "line": "Then he walks inside the convenience store and impulse-buys nine dollars of beef jerky and an oversized fountain soda without blinking."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "pie_chart",
+          "visual_data": {
+            "title": "STATION MARGIN",
+            "slices": [
+              ["GASOLINE", 12],
+              ["ROLLER DOGS & SODA", 88]
+            ]
+          },
+          "line": "Why do you think we put gas prices on twenty-foot billboards? Shave three pennies off fuel and y'all buy four-hundred-percent-markup corn nuts!"
+        },
+        {
+          "speaker": "milo",
+          "pose": "shrug",
+          "expression": "deadpan",
+          "sfx": "whoosh",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "HOURLY WAGE",
+            "value": "$0.82",
+            "label": "WORTH IT TO DAD"
+          },
+          "line": "Behavioral economists call it unit-price blindness, proving logic vanishes whenever..."
+        }
+      ]
+    },
+    {
+      "id": "S214",
+      "chapter_id": 24,
+      "day": 72,
+      "slot": "09:00 EST",
+      "title": "Why 'Overdue' Lottery Numbers Are Pure Caveman Fiction #shorts",
+      "hook_badge": "UNCLE FINANCE #7",
+      "palette": "amber_gold",
+      "description": "Forty bouncing plastic ping-pong balls do not have a diary tracking what happened last Wednesday. #shorts #psychology #math #animation",
+      "pinned_comment": "What's the wildest 'lucky lottery system' you've ever heard someone explain in a convenience store line?",
+      "tags": ["shorts", "animation", "gamblers fallacy", "lottery math", "psychology", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "mind_blown",
+          "expression": "deadpan",
+          "sfx": "pop",
+          "visual": "equation",
+          "visual_data": {
+            "left": "BALL #17",
+            "op": "+",
+            "right": "MEMORY",
+            "result": "404 NOT FOUND"
+          },
+          "line": "Gas-station lottery regulars keep laminated notebooks tracking 'overdue' Powerball numbers as if forty bouncing plastic ping-pong balls remember what happened last Wednesday night."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "buzz",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "PATTERN FEVER",
+            "value": "98%",
+            "label": "NUMBER 23 IS DUE!!"
+          },
+          "line": "Number twenty-three hide for nine weeks! Universe owe Grug twenty-three! Plus Grug combine dog birthday with fortune cookie!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "thud",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "1-2-3-4-5-6",
+            "right": "\"SECRET SYSTEM\"",
+            "winner": "left"
+          },
+          "line": "Picking one-two-three-four-five-six has the exact same one-in-two-hundred-ninety-two-million odds as your uncle's color-coded astrology spreadsheet."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "receipt",
+          "visual_data": {
+            "title": "30-YEAR TICKET TAB",
+            "items": [
+              ["$15/Week Tickets", "$23,400"],
+              ["7% Index Fund Missed", "$76,000"],
+              ["Scratch-Off Wins", "$140"]
+            ],
+            "total": "-$75,860 OOPS"
+          },
+          "line": "Hey, keep buying fifteen bucks of 'due' numbers every Friday! Over thirty years you could've retired on seventy-six grand, or won a free two-dollar ticket!"
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "exhausted",
+          "sfx": "whoosh",
+          "visual": "radar",
+          "visual_data": {
+            "title": "REGISTER LINE",
+            "blip": "14 TICKETS AHEAD"
+          },
+          "line": "Probability textbooks burst into flames at every corner register where..."
+        }
+      ]
+    },
+    {
+      "id": "S215",
+      "chapter_id": 24,
+      "day": 72,
+      "slot": "14:00 EST",
+      "title": "Never Co-Sign A Car Loan For Your 'Crypto Plan' Cousin #shorts",
+      "hook_badge": "UNCLE FINANCE #8",
+      "palette": "crimson_alert",
+      "description": "If a bank with 4,000 actuaries refuses to lend Trevor money for a tinted Dodge Charger, why do you think you know better? #shorts #finance #credit #animation",
+      "pinned_comment": "Golden rule of family money: have you or someone you know ever gotten burned co-signing a loan?",
+      "tags": ["shorts", "animation", "cosigning loan", "credit score", "personal finance", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "panic",
+          "expression": "wide_shock",
+          "sfx": "scratch",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "CREDIT ALERT",
+            "header": "SCORE -142 PTS",
+            "body": "Cousin Trevor missed Payment #2"
+          },
+          "line": "Co-signing a twenty-nine-percent APR Dodge Charger loan for your cousin because he 'has a foolproof altcoin arbitrage strategy' makes you the bank's favorite backup victim on Earth."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "red_flag",
+          "visual_data": {
+            "title": "COUSIN PITCH",
+            "quote": "\"It's just a signature, bro, zero money!\""
+          },
+          "line": "Relax, cuz, you're just lending your credit score on paper! Once my Solana frog token moons next Thursday, I'll refinance immediately!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "angry",
+          "sfx": "slap",
+          "visual": "equation",
+          "visual_data": {
+            "left": "100% DEBT",
+            "op": "+",
+            "right": "0% CAR KEYS",
+            "result": "CO-SIGNER TRAP"
+          },
+          "line": "Legally, co-signing means you owe one hundred percent of the loan, your name isn't even on the title, and a trillion-dollar bank already predicted he wouldn't pay."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "wide_shock",
+          "sfx": "buzz",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "TREVOR TIMELINE",
+            "points": [
+              ["May", "\"Thanks Fam!\""],
+              ["Jul", "Repo Truck"],
+              ["Aug", "Ghosts Texts"]
+            ]
+          },
+          "line": "Month three, Trevor post Miami jetski story while repo man call Grug phone at dinner!"
+        },
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "exhausted",
+          "sfx": "whoosh",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "FICO SURVIVAL",
+            "value": "0%",
+            "label": "RIP 760 SCORE"
+          },
+          "line": "Your 760 credit score starts packing its bags the instant you realize..."
+        }
+      ]
+    },
+    {
+      "id": "S216",
+      "chapter_id": 24,
+      "day": 72,
+      "slot": "19:30 EST",
+      "title": "Trapped In A 4-Hour Timeshare Siege Over Free Cold Waffles #shorts",
+      "hook_badge": "UNCLE FINANCE #9",
+      "palette": "violet_brain",
+      "description": "They promise 90 minutes and theme-park passes, then bring out three tiers of increasingly intense closer bosses. #shorts #timeshare #vacation #animation",
+      "pinned_comment": "Have you ever survived a 'free breakfast' timeshare presentation just for the gift card or theme park tickets?",
+      "tags": ["shorts", "animation", "timeshare scam", "vacation comedy", "personal finance", "funny"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "panic",
+          "expression": "exhausted",
+          "sfx": "thud",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "\"90-MINUTE\" TOUR",
+            "points": [
+              ["9AM", "Cold Waffle"],
+              ["11AM", "Manager #2"],
+              ["1PM", "Hostage Crisis"]
+            ]
+          },
+          "line": "Accepting a 'free' resort buffet breakfast in exchange for a ninety-minute timeshare tour always mutates into a four-hour psychological siege over cold waffles and perpetual maintenance fees."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "manic",
+          "sfx": "kaching",
+          "visual": "receipt",
+          "visual_data": {
+            "title": "WEEK 11 OWNERSHIP",
+            "items": [
+              ["Buy-In Loan", "$24,900"],
+              ["Annual Dues Forever", "$1,650"],
+              ["Resale Value on eBay", "$1.00"]
+            ],
+            "total": "HEIRS INHERIT BILL!"
+          },
+          "line": "Think about it: instead of booking any hotel on Earth whenever you want, pay twenty-five grand plus rising annual dues forever for rainy Week Eleven in Branson!"
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "wide_shock",
+          "sfx": "buzz",
+          "visual": "funnel",
+          "visual_data": {
+            "title": "CLOSER GAUNTLET",
+            "steps": [
+              "FRIENDLY REP",
+              "GUILT-TRIP BOSS",
+              "\"TODAY-ONLY\" VIP"
+            ]
+          },
+          "line": "Every time Grug say no, shiny tan man summon bigger boss with laminated binder and loud applause bell!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "ding",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "$100 BUFFET VOUCHER",
+            "right": "YOUR LIFETIME SANITY",
+            "winner": "right"
+          },
+          "line": "An entire industry of lawyers gets paid thousands just to free desperate owners from timeshares nobody can give away for a dollar."
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "deadpan",
+          "sfx": "whoosh",
+          "visual": "radar",
+          "visual_data": {
+            "title": "LOBBY KIOSK",
+            "blip": "DO NOT MAKE EYE CONTACT"
+          },
+          "line": "Vacation peace dies in the hotel lobby the moment you forget why..."
+        }
+      ]
+    }
+  ]
+}

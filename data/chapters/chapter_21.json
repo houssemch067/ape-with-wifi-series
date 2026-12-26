@@ -1,0 +1,889 @@
+{
+  "chapter_id": 21,
+  "chapter_title": "Restaurant, Fast-Food & Grocery Mind Games",
+  "full_episode": {
+    "ep_id": "EP21",
+    "youtube_title": "9 Food & Grocery Store Mind Games Draining Your Wallet (Animated)",
+    "thumbnail_headline": "RIGGED MENUS?!",
+    "thumbnail_sub": "9 FOOD TRAPS YOU FALL FOR",
+    "thumbnail_pose": "panic",
+    "intro_beats": [
+      {
+        "speaker": "milo",
+        "pose": "pointer",
+        "expression": "deadpan",
+        "sfx": "pop",
+        "visual": "title_card",
+        "visual_data": {
+          "headline": "HUNGRY & BAMBOOZLED",
+          "sub": "9 psychological traps between aisle 1 and dessert"
+        },
+        "line": "Welcome to Ape With WiFi, where today we investigate why buying basic calories now involves location-tracking burger apps, snitching self-checkout scales, and fries served inside miniature shopping carts."
+      },
+      {
+        "speaker": "chadwick",
+        "pose": "smug_glasses",
+        "expression": "smirk",
+        "sfx": "kaching",
+        "visual": "receipt",
+        "visual_data": {
+          "title": "GASTRONOMY INC.",
+          "items": [
+            ["84% Ice Latte", "$8"],
+            ["Barn-Wood Burger", "$22"],
+            ["Cart Fries", "$9"]
+          ],
+          "total": "$39"
+        },
+        "line": "Come on, Milo, whether we're venting warm cinnamon air up mall escalators or parking $4.99 rotisserie chickens behind the kayaks, we call it 'culinary journey architecture.'"
+      },
+      {
+        "speaker": "grug",
+        "pose": "caveman_buttons",
+        "expression": "manic",
+        "sfx": "buzz",
+        "visual": "brain_meter",
+        "visual_data": {
+          "title": "SNACK DEFENSE",
+          "value": "1%",
+          "label": "FAJITA SIZZLE DETECTED"
+        },
+        "line": "One sizzling onion skillet walk past table and Grug forget entire budget, diet, and maiden name!"
+      },
+      {
+        "speaker": "chloe",
+        "pose": "skeptic_arms",
+        "expression": "deadpan",
+        "sfx": "ding",
+        "visual": "radar",
+        "visual_data": {
+          "title": "MENU RADAR",
+          "blip": "9 TRAPS ACTIVE"
+        },
+        "line": "Never shop hungry, and never trust a chef in black nitrile gloves. Roll all nine traps."
+      }
+    ],
+    "outro_beats": [
+      {
+        "speaker": "milo",
+        "pose": "coffee_stare",
+        "expression": "exhausted",
+        "sfx": "thud",
+        "visual": "pie_chart",
+        "visual_data": {
+          "title": "MODERN ICED LATTE",
+          "slices": [
+            ["GLACIAL ICE", 84],
+            ["ACTUAL COFFEE", 16]
+          ]
+        },
+        "line": "So the next time a self-checkout machine accuses you of cilantro smuggling or a waiter ambushes you mid-bite, remember every square inch of that store was weaponized."
+      },
+      {
+        "speaker": "grug",
+        "pose": "panic",
+        "expression": "wide_shock",
+        "sfx": "slap",
+        "visual": "equation",
+        "visual_data": {
+          "left": "$5 CHICKEN",
+          "op": "+",
+          "right": "BACK WALL",
+          "result": "$280 RECEIPT"
+        },
+        "line": "Grug foraging wild berries in forest from now on! Berries never demand six-digit SMS app login!"
+      },
+      {
+        "speaker": "milo",
+        "pose": "shrug",
+        "expression": "smirk",
+        "sfx": "ding",
+        "visual": "vs_card",
+        "visual_data": {
+          "left": "$9 CART FRIES",
+          "right": "SUBSCRIBE FREE",
+          "winner": "right"
+        },
+        "line": "Save your nine dollars and hit subscribe—zero QR-code menus, zero app downloads, and full refills."
+      }
+    ],
+    "description": "Why do fast-food drive-thrus charge double unless you download their tracking app? Why do $4.99 rotisserie chickens always sit at the absolute back wall of the warehouse? And why does every hipster burger joint charge $22 on a backless metal stool with fries sold separately in a miniature shopping cart?\n\nIn Chapter 21 of Ape With WiFi, Milo, Grug, Chadwick, and Chloe expose 9 restaurant, fast-food, and grocery mind games—from snitching self-checkout scales, 0.4-fry ketchup packets, and 84%-ice lattes to the sizzling fajita parade and mall cinnamon escalator vents.\n\nSubscribe to @ApeWithWiFi for new animated episodes & daily Shorts!\nTagline: 300,000-year-old cave brain. 5G problems.\n\n#animation #comedy #fastfood #groceryshopping #marketingpsychology #apewithwifi",
+    "tags": [
+      "ape with wifi",
+      "fast food app prices",
+      "self checkout funny",
+      "costco rotisserie chicken",
+      "hipster burger restaurant",
+      "restaurant psychology tricks",
+      "sizzling fajita effect",
+      "cinnabon smell trick",
+      "funny animation",
+      "sam onella style"
+    ]
+  },
+  "shorts": [
+    {
+      "id": "S181",
+      "chapter_id": 21,
+      "day": 61,
+      "slot": "09:00 EST",
+      "title": "Fast-Food Menus Charging Double Unless You Download Their App #shorts",
+      "hook_badge": "FOOD TRAP #1",
+      "palette": "amber_gold",
+      "description": "Fast-food chains aren't fry cooks anymore—they're data brokers holding your hash browns hostage for GPS permissions. #shorts #animation #fastfood #comedy",
+      "pinned_comment": "How many fast-food apps are rotting on page 4 of your phone screen just so you don't pay $14 for nuggets?",
+      "tags": ["shorts", "animation", "fast food", "drive thru", "money traps", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "mind_blown",
+          "expression": "angry",
+          "sfx": "slap",
+          "visual": "price_tag",
+          "visual_data": {
+            "old": "$14.29 MENU",
+            "new": "$4.99 IN APP",
+            "caption": "JUST SURRENDER YOUR GPS!"
+          },
+          "line": "Paying fourteen dollars for six lukewarm chicken nuggets at the drive-thru window unless you surrender your email, birthday, and GPS coordinates to a fast-food mobile app."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "CASH PRIVACY",
+            "right": "DATA COUPON",
+            "winner": "right"
+          },
+          "line": "Look, walk-in cash customers pay the 'privacy tax,' whereas selling us your location history at two AM unlocks a four-dollar combo coupon!"
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "wide_shock",
+          "sfx": "buzz",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "BURGER AUTH",
+            "header": "ENTER 6-DIGIT PIN",
+            "body": "Reset password before ordering fries!"
+          },
+          "line": "Grug just want salty fried potato in parking lot, not verify six-digit SMS security code for cheeseburger!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "pop",
+          "visual": "equation",
+          "visual_data": {
+            "left": "FRY COOK",
+            "op": "+",
+            "right": "SPYWARE",
+            "result": "MODERN DRIVE-THRU"
+          },
+          "line": "Fast-food chains aren't fry cooks anymore; they're data brokers holding your hash browns hostage for push-notification permissions."
+        },
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "exhausted",
+          "sfx": "whoosh",
+          "visual": "receipt",
+          "visual_data": {
+            "title": "NO-APP PENALTY",
+            "items": [
+              ["6 Nuggets", "$9"],
+              ["Small Fries", "$5"],
+              ["No-App Punishment", "$4"]
+            ],
+            "total": "$18"
+          },
+          "line": "Forgot your password in lane two? Enjoy remortgaging your sedan by..."
+        }
+      ]
+    },
+    {
+      "id": "S182",
+      "chapter_id": 21,
+      "day": 61,
+      "slot": "14:00 EST",
+      "title": "Self-Checkout Screaming 'UNEXPECTED ITEM' Like A Police Snitch #shorts",
+      "hook_badge": "FOOD TRAP #2",
+      "palette": "crimson_alert",
+      "description": "They fired 6 human cashiers so you could work unpaid retail labor and get interrogated by a defective bathroom scale. #shorts #animation #grocery #comedy",
+      "pinned_comment": "Nothing humbles you faster than staring up at that awful overhead self-checkout security camera waiting for an employee.",
+      "tags": ["shorts", "animation", "self checkout", "grocery store", "relatable", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "panic",
+          "expression": "wide_shock",
+          "sfx": "buzz",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "REGISTER #4",
+            "header": "RED LIGHT ALERT!",
+            "body": "UNEXPECTED ITEM IN BAGGING AREA!!"
+          },
+          "line": "Scanning a two-dollar bunch of cilantro at self-checkout only for a ceiling light to flash crimson while a robotic megaphone screams 'UNEXPECTED ITEM IN BAGGING AREA!'"
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "scratch",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "PUBLIC SHAME",
+            "value": "100%",
+            "label": "HANDS UP! NOT A THIEF!"
+          },
+          "line": "Metal box accuse Grug of grand parsley theft in front of whole village! Grug hold hands up like bank robber!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "slap",
+          "visual": "equation",
+          "visual_data": {
+            "left": "0 CASHIERS",
+            "op": "+",
+            "right": "BROKEN SCALE",
+            "result": "YOU WORK FREE"
+          },
+          "line": "They fired six human cashiers so you could work unpaid retail labor and get publicly interrogated by a defective bathroom scale."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "rimshot",
+          "visual": "radar",
+          "visual_data": {
+            "title": "CHIN CAMERA",
+            "blip": "4K DOUBLE CHIN"
+          },
+          "line": "Now stand motionless under the overhead security camera playing your tired double-chin live while one exhausted teenager walks over with a keycard."
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "exhausted",
+          "sfx": "whoosh",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "EXPRESS LANE",
+            "points": [
+              ["0:10", "Scan Herb"],
+              ["0:11", "Siren Blasts"],
+              ["4:30", "Still Waiting"]
+            ]
+          },
+          "line": "Every quick Tuesday grocery run turns into a parole hearing simply from..."
+        }
+      ]
+    },
+    {
+      "id": "S183",
+      "chapter_id": 21,
+      "day": 61,
+      "slot": "19:30 EST",
+      "title": "Why Ketchup Packets Hold Exactly 0.4 Fries Worth Of Sauce #shorts",
+      "hook_badge": "FOOD TRAP #3",
+      "palette": "crimson_alert",
+      "description": "Humanity landed a helicopter on Mars, yet drive-thru ketchup technology still peaks at 9-gram foil origami packets. #shorts #animation #fastfood #comedy",
+      "pinned_comment": "How many ketchup packets does an actual large order of fries realistically require? (Minimum 8, right?)",
+      "tags": ["shorts", "animation", "ketchup packets", "fast food", "observation", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "angry",
+          "sfx": "scratch",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "1 KETCHUP PACKET",
+            "bars": [
+              ["FRIES IN BAG", 95],
+              ["SAUCE CAPACITY", 4]
+            ]
+          },
+          "line": "Tearing open eleven greasy foil ketchup packets with your teeth because each pouch was engineered in 1968 to hold zero-point-four French fries worth of tomato paste."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "wide_shock",
+          "sfx": "slap",
+          "visual": "pie_chart",
+          "visual_data": {
+            "title": "PACKET SQUIRT",
+            "slices": [
+              ["WHITE HOODIE", 88],
+              ["ACTUAL FRY", 12]
+            ]
+          },
+          "line": "Corner tear slip! Red vinegar laser squirt straight onto Grug clean white hoodie! Still only three drops left for potato!"
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "funnel",
+          "visual_data": {
+            "title": "SAUCE STINGINESS",
+            "steps": [
+              "TINY 9G FOIL",
+              "THUMB CRAMPS",
+              "MILLIONS SAVED"
+            ]
+          },
+          "line": "Tiny nine-gram packets create tactical friction—most drivers give up peeling foil after packet four, saving our franchise millions in condiment overhead!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "pop",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "MARS ROVER",
+            "right": "DECENT PACKET",
+            "winner": "left"
+          },
+          "line": "Humanity landed a helicopter on Mars, yet drive-thru sauce technology still peaks at thumb-cramping origami packets."
+        },
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "exhausted",
+          "sfx": "whoosh",
+          "visual": "equation",
+          "visual_data": {
+            "left": "LARGE FRIES",
+            "op": "+",
+            "right": "2 PACKETS",
+            "result": "DRY DESPAIR"
+          },
+          "line": "Ask for extra sauce and they hand you two microscopic pillows, leaving you..."
+        }
+      ]
+    },
+    {
+      "id": "S184",
+      "chapter_id": 21,
+      "day": 62,
+      "slot": "09:00 EST",
+      "title": "Hipster Burger Joints Charging $22 With Fries Sold Separately #shorts",
+      "hook_badge": "FOOD TRAP #4",
+      "palette": "slate_teal",
+      "description": "If you see Edison lightbulbs, an ampersand logo, and a chef in black rubber gloves, kiss $38 and your lower back goodbye. #shorts #animation #restaurants #comedy",
+      "pinned_comment": "What's the biggest red flag at an overpriced gastropub: backless metal stools, QR menus, or 'truffle parmesan fries +$11'?",
+      "tags": ["shorts", "animation", "hipster burger", "restaurant humor", "overpriced", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "mind_blown",
+          "expression": "wide_shock",
+          "sfx": "kaching",
+          "visual": "receipt",
+          "visual_data": {
+            "title": "OAK & BRIOCHE CO.",
+            "items": [
+              ["Smash Burger", "$22"],
+              ["Mini Cart Fries", "$9"],
+              ["Truffle Aioli", "$4"]
+            ],
+            "total": "$35"
+          },
+          "line": "Ordering a twenty-two-dollar burger off a QR code taped to reclaimed barn wood and learning fries cost nine dollars extra inside a miniature wire shopping cart."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "pop",
+          "visual": "red_flag",
+          "visual_data": {
+            "title": "GASTROPUB SIGN",
+            "quote": "\"BEARD & MARROW (No $ signs)\""
+          },
+          "line": "Whenever the menu says 'hand-smashed grass-fed brioche experience' with no dollar signs and an ampersand logo, prepare to sit on a backless metal stool."
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "squint",
+          "sfx": "slap",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "BURGER GEOMETRY",
+            "bars": [
+              ["HUMAN JAW", 22],
+              ["BURGER HEIGHT", 96]
+            ]
+          },
+          "line": "Plus the burger is nine inches tall instead of wide, requiring you to unhinge your jaw like a boa constrictor while garlic aioli ruins your jeans."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "ding",
+          "visual": "equation",
+          "visual_data": {
+            "left": "BLACK GLOVES",
+            "op": "+",
+            "right": "EDISON BULB",
+            "result": "$38 SANDWICH"
+          },
+          "line": "Chef wear black rubber gloves! Black gloves mean burger automatically cost thirty-eight dollars!"
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "exhausted",
+          "sfx": "whoosh",
+          "visual": "radar",
+          "visual_data": {
+            "title": "WALLET DANGER",
+            "blip": "STOOL DETECTED"
+          },
+          "line": "Edison lightbulbs dangling from exposed ductwork are nature's warning sign that you're soon..."
+        }
+      ]
+    },
+    {
+      "id": "S185",
+      "chapter_id": 21,
+      "day": 62,
+      "slot": "14:00 EST",
+      "title": "Why The $4.99 Rotisserie Chicken Is Always At The Very Back Wall #shorts",
+      "hook_badge": "FOOD TRAP #5",
+      "palette": "emerald_money",
+      "description": "Walk in for one $4.99 roasted bird, walk out pushing 48 paper towel rolls, patio lanterns, and an inflatable kayak. #shorts #animation #costco #psychology",
+      "pinned_comment": "Has anyone in human history ever walked into Costco for ONE $4.99 chicken and actually left spending under $100?",
+      "tags": ["shorts", "animation", "costco", "rotisserie chicken", "marketing tricks", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "deadpan",
+          "sfx": "pop",
+          "visual": "funnel",
+          "visual_data": {
+            "title": "WAREHOUSE MAZE",
+            "steps": [
+              "ENTER FOR $5 BIRD",
+              "PASS 80TVS & KAYAKS",
+              "SPEND $280"
+            ]
+          },
+          "line": "Marching four hundred yards past flat-screen TVs, kayaks, and five-gallon tubs of pretzels just to reach a four-ninety-nine rotisserie chicken parked against the warehouse back wall."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "price_tag",
+          "visual_data": {
+            "old": "$9.00 COST",
+            "new": "$4.99 BAIT",
+            "caption": "LOSS-LEADER LABYRINTH!"
+          },
+          "line": "It's called a loss-leader labyrinth, champ! We lose fifty cents on that glorious roasted bird so your cart accidentally absorbs two hundred dollars of patio lanterns."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "wide_shock",
+          "sfx": "buzz",
+          "visual": "receipt",
+          "visual_data": {
+            "title": "WAREHOUSE EXIT",
+            "items": [
+              ["Hot Bird", "$4.99"],
+              ["48 Paper Towels", "$44"],
+              ["2-Seat Kayak", "$231"]
+            ],
+            "total": "$279.99"
+          },
+          "line": "Grug enter cave ONLY for five-dollar hot bird! Somehow Grug exit cave pushing forty-eight rolls paper towels and inflatable kayak!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "rimshot",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "YOUR WILLPOWER",
+            "right": "AISLE SAMPLES",
+            "winner": "right"
+          },
+          "line": "Putting cheap staples by the front entrance would let you escape with your paycheck intact, which violates warehouse architecture law."
+        },
+        {
+          "speaker": "milo",
+          "pose": "shrug",
+          "expression": "smirk",
+          "sfx": "whoosh",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "IMPULSE CART",
+            "value": "99%",
+            "label": "TRUNK WON'T CLOSE"
+          },
+          "line": "That five-dollar chicken ends up costing two hundred and eighty bucks right after..."
+        }
+      ]
+    },
+    {
+      "id": "S186",
+      "chapter_id": 21,
+      "day": 62,
+      "slot": "19:30 EST",
+      "title": "Iced Coffee Cups Being 84% Glacial Ice & 3 Sips Of Liquid #shorts",
+      "hook_badge": "FOOD TRAP #6",
+      "palette": "cobalt_tech",
+      "description": "Sip 1: heaven. Sip 2: decent. Sip 3: deafening straw-slurp echo across a silent room while 40 ice boulders rattle at you. #shorts #animation #coffee #comedy",
+      "pinned_comment": "Do you dare ask for 'light ice,' or do you fear receiving a cup filled only halfway up the plastic?",
+      "tags": ["shorts", "animation", "iced coffee", "cafe humor", "money traps", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "angry",
+          "sfx": "scratch",
+          "visual": "pie_chart",
+          "visual_data": {
+            "title": "$7.75 ICED LATTE",
+            "slices": [
+              ["FROZEN WATER", 84],
+              ["OAT ESPRESSO", 16]
+            ]
+          },
+          "line": "Paying seven dollars and seventy-five cents for a large iced oat latte that turns out to be eighty-four percent glacial ice boulders and three frantic sips."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "wide_shock",
+          "sfx": "slap",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "LATTE LIFESPAN",
+            "points": [
+              ["9:01", "First Sip"],
+              ["9:02", "Third Sip"],
+              ["9:03", "EMPTY SLURP"]
+            ]
+          },
+          "line": "Straw hit bottom on sip number three! Loud airplane slurp echo across quiet office! Only frozen water rocks remain!"
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "CAFE PROFIT MARGIN",
+            "bars": [
+              ["ICE COST", 2],
+              ["MARKUP", 98]
+            ]
+          },
+          "line": "Hey, filtered tap water frozen into cubes costs zero-point-two cents, whereas espresso beans cost real money—do the margin math!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "squint",
+          "sfx": "pop",
+          "visual": "red_flag",
+          "visual_data": {
+            "title": "LIGHT ICE TAX",
+            "quote": "\"Enjoy your half-empty cup, pal.\""
+          },
+          "line": "Ask for 'light ice' and the barista stares into your soul before handing you a cup filled halfway down the logo."
+        },
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "exhausted",
+          "sfx": "whoosh",
+          "visual": "receipt",
+          "visual_data": {
+            "title": "ARTISAN CAFE",
+            "items": [
+              ["3 Sips Coffee", "$2.00"],
+              ["Oat Splash", "$1.50"],
+              ["22 Ice Cubes", "$4.25"]
+            ],
+            "total": "$7.75"
+          },
+          "line": "Now you rattle a plastic cup of sad melting ice cubes for an hour after..."
+        }
+      ]
+    },
+    {
+      "id": "S187",
+      "chapter_id": 21,
+      "day": 63,
+      "slot": "09:00 EST",
+      "title": "Waiters Asking 'How Is Everything?' Mid-Bite Every Single Time #shorts",
+      "hook_badge": "FOOD TRAP #7",
+      "palette": "violet_brain",
+      "description": "Waitstaff wait behind the kitchen doors with sniper scopes for maximum mouth-volume before asking a 3-part question. #shorts #animation #restaurants #relatable",
+      "pinned_comment": "Do you hit them with the panic double-thumbs-up, or cover your mouth like a Victorian Victorian lady and nod?",
+      "tags": ["shorts", "animation", "waiter humor", "restaurant", "awkward", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "panic",
+          "expression": "wide_shock",
+          "sfx": "scratch",
+          "visual": "radar",
+          "visual_data": {
+            "title": "WAITER SNIPER",
+            "blip": "MOUTH 100% FULL"
+          },
+          "line": "Unhinging your jaw around a drippy triple-decker bacon burger at the exact microsecond your waiter materializes tableside to cheerfully ask, 'So how are those first few bites?'"
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "buzz",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "CHIPMUNK CHEEKS",
+            "value": "100%",
+            "label": "DEPLOY THUMBS-UP!"
+          },
+          "line": "Cheeks stuffed like winter chipmunk! Cannot speak English! Grug panic-flash aggressive double thumbs-up while nodding violently with mayo on nose!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "rimshot",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "SERVER VISIBILITY",
+            "points": [
+              ["MID-BITE", "Right There!"],
+              ["EMPTY GLASS", "Vanished"],
+              ["NEED CHECK", "In Narnia"]
+            ]
+          },
+          "line": "Meanwhile, when you need the check twenty minutes later, your server enters the Witness Protection Program until fiscal quarter three."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "pop",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "YOUR DIGNITY",
+            "right": "PERFECT TIMING",
+            "winner": "right"
+          },
+          "line": "Waitstaff train like Navy SEALs behind the kitchen swinging doors, waiting on thermal sniper scopes for maximum mouth-volume vulnerability."
+        },
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "exhausted",
+          "sfx": "whoosh",
+          "visual": "equation",
+          "visual_data": {
+            "left": "GIANT BITE",
+            "op": "+",
+            "right": "QUESTION",
+            "result": "\"MMPH-GURD!!\""
+          },
+          "line": "You choke out a muffled 'mmph-gurd!' and pray nobody saw you..."
+        }
+      ]
+    },
+    {
+      "id": "S188",
+      "chapter_id": 21,
+      "day": 63,
+      "slot": "14:00 EST",
+      "title": "The Sizzling Fajita Skillet Parade Psychological Trick #shorts",
+      "hook_badge": "FOOD TRAP #8",
+      "palette": "amber_gold",
+      "description": "One waiter walks a smoking cast-iron skillet across the dining room and 14 tables instantly snap their necks like meerkats. #shorts #animation #marketing #comedy",
+      "pinned_comment": "Have you ever completely abandoned what you planned to order just because a sizzling fajita tray walked past your table?",
+      "tags": ["shorts", "animation", "fajita effect", "restaurant tricks", "psychology", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "mind_blown",
+          "expression": "wide_shock",
+          "sfx": "whoosh",
+          "visual": "funnel",
+          "visual_data": {
+            "title": "THE FAJITA EFFECT",
+            "steps": [
+              "HEAR LOUD SIZZLE",
+              "SMELL ONION CLOUD",
+              "ORDER FAJITAS"
+            ]
+          },
+          "line": "Sitting happily with your menu closed at Chili's until a waiter parades a cast-iron fajita skillet past your nose hissing like a steam locomotive in an onion sauna."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "ding",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "MEERKAT NECK SNAP",
+            "value": "100%",
+            "label": "CANCEL BORING SALAD!"
+          },
+          "line": "Sizzle sound! Caramelized pepper cloud hit nostrils! Entire dining room snap necks in unison like meerkats! Grug cancel salad immediately!"
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "equation",
+          "visual_data": {
+            "left": "HOT IRON",
+            "op": "+",
+            "right": "FAKE WATER SPLASH",
+            "result": "6 EXTRA ORDERS"
+          },
+          "line": "Secret restaurant confession: cooks squirt a splash of water or oil onto a scorching dry rim right before leaving the kitchen purely for theatrical smoke."
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "pop",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "FAJITA SALES SPIKE",
+            "bars": [
+              ["BEFORE PARADE", 14],
+              ["90S AFTER", 94]
+            ]
+          },
+          "line": "It's sensory domino marketing—one sizzling platter triggers six copycat fajita orders within ninety seconds."
+        },
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "smirk",
+          "sfx": "pop",
+          "visual": "radar",
+          "visual_data": {
+            "title": "SMOKE TRAIL",
+            "blip": "TABLE 7 HOOKED"
+          },
+          "line": "Multi-sensory peer pressure hijacks every table in the building, starting the second you're..."
+        }
+      ]
+    },
+    {
+      "id": "S189",
+      "chapter_id": 21,
+      "day": 63,
+      "slot": "19:30 EST",
+      "title": "Mall Bakeries Venting Cinnamon Air Up The Escalator Shaft #shorts",
+      "hook_badge": "FOOD TRAP #9",
+      "palette": "emerald_money",
+      "description": "You came to return HDMI cables and somehow left holding 900 calories of warm cream-cheese frosting with a plastic fork. #shorts #animation #marketing #psychology",
+      "pinned_comment": "Is mall Cinnabon air the single strongest scent weapon ever deployed on the human nervous system?",
+      "tags": ["shorts", "animation", "cinnabon", "mall nostalgia", "marketing psychology", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "panic",
+          "expression": "wide_shock",
+          "sfx": "whoosh",
+          "visual": "radar",
+          "visual_data": {
+            "title": "PASTRY PLUME",
+            "blip": "300FT RANGE"
+          },
+          "line": "Walking past a mall Cinnabon on an empty stomach and getting ambushed by warm buttered-sugar vapor pumped straight into the escalator shaft like weaponized pastry tear gas."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "funnel",
+          "visual_data": {
+            "title": "SCENT ARCHITECTURE",
+            "steps": [
+              "FRONT-WALL OVENS",
+              "LOW EXHAUST HOOD",
+              "INSTANT LINE"
+            ]
+          },
+          "line": "No accident, my friend! Mall bakeries place ovens near the front storefront and tune exhaust hoods so frosting aroma drifts three hundred feet down the concourse."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "buzz",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "WILLPOWER LEFT",
+            "value": "0%",
+            "label": "LEGS AUTO-WALKING!"
+          },
+          "line": "Nose bypass prefrontal cortex! Smell bulb hardwired straight to caveman hunger button! Legs walk toward nine-hundred-calorie dough spiral automatically!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "rimshot",
+          "visual": "receipt",
+          "visual_data": {
+            "title": "MALL ERRAND",
+            "items": [
+              ["Return Cable", "$0"],
+              ["Mega Roll", "$6.79"],
+              ["Extra Frosting", "$1.50"]
+            ],
+            "total": "SUGAR COMA"
+          },
+          "line": "You came to the mall to return HDMI cables and somehow left holding warm cream-cheese icing with a fork."
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "exhausted",
+          "sfx": "pop",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "12-WEEK DIET",
+            "right": "CINNAMON VENT",
+            "winner": "right"
+          },
+          "line": "Olfactory engineering defeats twelve weeks of willpower within four seconds of..."
+        }
+      ]
+    }
+  ]
+}

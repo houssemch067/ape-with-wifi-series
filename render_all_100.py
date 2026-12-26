@@ -53,10 +53,10 @@ def probe_mp4(path: str) -> dict:
     }
 
 
-def load_all_chapters():
+def load_all_chapters(expected_count: int = None):
     paths = sorted(glob.glob(os.path.join(CHAPTERS_DIR, "chapter_*.json")))
-    if len(paths) != 10:
-        raise RuntimeError(f"Expected 10 chapter JSON files, found {len(paths)}: {paths}")
+    if expected_count and len(paths) != expected_count:
+        raise RuntimeError(f"Expected {expected_count} chapter JSON files, found {len(paths)}: {paths}")
     chapters = []
     for p in paths:
         with open(p, "r", encoding="utf-8") as f:
@@ -210,6 +210,7 @@ def main():
                 }
             )
 
+        season_num = ((cid - 1) // 10) + 1
         schedule_rows.append(
             {
                 "Day": ep_day,
@@ -218,7 +219,7 @@ def main():
                 "Video_ID": ep_id,
                 "File": f"output/episodes/{ep_id}.mp4",
                 "Thumbnail": ep_thumb,
-                "Link_Related_Video_To": "Playlist: Ape With WiFi Season 1",
+                "Link_Related_Video_To": f"Playlist: Ape With WiFi Season {season_num}",
                 "YouTube_Title": ep["youtube_title"],
                 "Pinned_Comment": f"Which of the 9 {ch['chapter_title'].lower()} got you the worst? Drop your story below!",
                 "Description": ep.get("description", ""),
@@ -229,16 +230,20 @@ def main():
 
     schedule_rows.sort(key=lambda r: (int(r["Day"]), r["Upload_Time_EST"]))
 
-    csv_path = os.path.join(meta_dir, "30_day_upload_schedule.csv")
-    with open(csv_path, "w", newline="", encoding="utf-8") as cf:
-        writer = csv.DictWriter(cf, fieldnames=list(schedule_rows[0].keys()))
-        writer.writeheader()
-        writer.writerows(schedule_rows)
+    for csv_name in ("90_day_upload_schedule.csv", "30_day_upload_schedule.csv"):
+        csv_path = os.path.join(meta_dir, csv_name)
+        with open(csv_path, "w", newline="", encoding="utf-8") as cf:
+            writer = csv.DictWriter(cf, fieldnames=list(schedule_rows[0].keys()))
+            writer.writeheader()
+            writer.writerows(schedule_rows)
 
+    total_vids = len(catalog["shorts"]) + len(catalog["episodes"])
     catalog["stats"] = {
-        "total_videos": len(catalog["shorts"]) + len(catalog["episodes"]),
+        "total_videos": total_vids,
         "shorts_count": len(catalog["shorts"]),
         "episodes_count": len(catalog["episodes"]),
+        "total_days": len(chapters) * 3,
+        "seasons_count": max(1, len(chapters) // 10),
         "total_runtime_minutes": round(total_duration_sec / 60.0, 1),
         "total_size_mb": round(total_size_mb, 1),
         "render_wall_time_sec": round(time.time() - t_start, 1),
@@ -249,7 +254,7 @@ def main():
         json.dump(catalog, jf, indent=2)
 
     print("====================================================")
-    print("ALL 100 VIDEOS RENDERED & VERIFIED SUCCESSFULLY!")
+    print(f"ALL {total_vids} VIDEOS RENDERED & VERIFIED SUCCESSFULLY!")
     print(json.dumps(catalog["stats"], indent=2))
     print("====================================================")
 

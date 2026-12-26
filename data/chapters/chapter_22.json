@@ -1,0 +1,887 @@
+{
+  "chapter_id": 22,
+  "chapter_title": "Cars, Traffic & Commuter Madness",
+  "full_episode": {
+    "ep_id": "EP22",
+    "youtube_title": "9 Driving & Traffic Traps Melting Every Commuter's Brain (Animated)",
+    "thumbnail_headline": "ROAD RAGE MATH?!",
+    "thumbnail_sub": "9 COMMUTER MADNESS TRAPS",
+    "thumbnail_pose": "panic",
+    "intro_beats": [
+      {
+        "speaker": "milo",
+        "pose": "pointer",
+        "expression": "deadpan",
+        "sfx": "pop",
+        "visual": "title_card",
+        "visual_data": {
+          "headline": "2-TON APE BOXES",
+          "sub": "9 reasons driving ages you in dog years"
+        },
+        "line": "Welcome to Ape With WiFi, where today we examine what happens when you strap three-hundred-thousand-year-old primates into two-ton steel boxes and tell them to zipper merge politely."
+      },
+      {
+        "speaker": "grug",
+        "pose": "caveman_buttons",
+        "expression": "angry",
+        "sfx": "buzz",
+        "visual": "brain_meter",
+        "visual_data": {
+          "title": "HIGHWAY CHILL",
+          "value": "0%",
+          "label": "HONKED IN 0.004 SECONDS!"
+        },
+        "line": "Silver sedan try merge ahead of Grug at orange cone! This declaration of tribal blood feud!"
+      },
+      {
+        "speaker": "chadwick",
+        "pose": "smug_glasses",
+        "expression": "smirk",
+        "sfx": "kaching",
+        "visual": "receipt",
+        "visual_data": {
+          "title": "AUTO INDUSTRY INC.",
+          "items": [
+            ["84-Mo 14% Loan", "$52K"],
+            ["Lava Disco Wash", "$26"],
+            ["$30.01 Gas Pump", "$30.01"]
+          ],
+          "total": "PAIN"
+        },
+        "line": "Between our dealership Sharpie four-square worksheets and neon-pink 'Triple Titanium Lava' car-wash foam, your commute is our favorite goldmine."
+      },
+      {
+        "speaker": "chloe",
+        "pose": "skeptic_arms",
+        "expression": "deadpan",
+        "sfx": "ding",
+        "visual": "radar",
+        "visual_data": {
+          "title": "TRAFFIC RADAR",
+          "blip": "17 LEFT TURNS"
+        },
+        "line": "Turn down the radio so you can see better and buckle up. Here are nine everyday driving nightmares."
+      }
+    ],
+    "outro_beats": [
+      {
+        "speaker": "milo",
+        "pose": "coffee_stare",
+        "expression": "exhausted",
+        "sfx": "thud",
+        "visual": "timeline",
+        "visual_data": {
+          "title": "DAILY COMMUTE",
+          "points": [
+            ["8:00", "Phantom Jam"],
+            ["8:42", "17 Left Turns"],
+            ["8:45", "Save 0 Secs"]
+          ]
+        },
+        "line": "So the next time your GPS hurls you across six lanes of traffic to save twenty-two seconds or your engine rattle vanishes for the mechanic, take a deep breath."
+      },
+      {
+        "speaker": "grug",
+        "pose": "facepalm",
+        "expression": "exhausted",
+        "sfx": "slap",
+        "visual": "equation",
+        "visual_data": {
+          "left": "PARALLEL PARK",
+          "op": "+",
+          "right": "12 BRUNCHERS",
+          "result": "MOVE CITIES"
+        },
+        "line": "Grug selling car and walking everywhere! Sidewalk never charge twenty-six dollars for pink berry bubbles!"
+      },
+      {
+        "speaker": "milo",
+        "pose": "shrug",
+        "expression": "smirk",
+        "sfx": "ding",
+        "visual": "vs_card",
+        "visual_data": {
+          "left": "84-MONTH APR",
+          "right": "SUBSCRIBE FREE",
+          "winner": "right"
+        },
+        "line": "Park safely first, then smash subscribe—no four-square Sharpie tricks and zero nitrogen tire fees."
+      }
+    ],
+    "description": "Why do 40-minute highway traffic jams mysteriously vanish with zero crash at the front? Why do drivers guard a closing zipper-merge lane like medieval knights? And why does turning down the car radio somehow feel mandatory when parallel parking in front of 12 people eating patio brunch?\n\nIn Chapter 22 of Ape With WiFi, Milo, Grug, Chadwick, and Chloe break down 9 cars, traffic, and commuter madness classics—from car dealership 4-square Sharpie traps, $30.01 gas-pump roulette, and vanishing mechanic noises to suicidal GPS shortcuts and $26 'Lava Ceramic' disco car washes.\n\nSubscribe to @ApeWithWiFi for new animated episodes & daily Shorts!\nTagline: 300,000-year-old cave brain. 5G problems.\n\n#animation #comedy #drivinghumor #traffic #cardealerships #apewithwifi",
+    "tags": [
+      "ape with wifi",
+      "phantom traffic jam",
+      "zipper merge debate",
+      "car dealership four square",
+      "parallel parking funny",
+      "gps shortcut meme",
+      "car wash scam",
+      "driving psychology",
+      "funny animation",
+      "sam onella style"
+    ]
+  },
+  "shorts": [
+    {
+      "id": "S190",
+      "chapter_id": 22,
+      "day": 64,
+      "slot": "09:00 EST",
+      "title": "Phantom Traffic Jams Caused By One Driver 4 Miles Ago #shorts",
+      "hook_badge": "ROAD BRAIN #1",
+      "palette": "crimson_alert",
+      "description": "One guy in a silver Camry tapped his brakes to sip lukewarm coffee 4 miles ago and created a 40-minute shockwave. #shorts #animation #traffic #science",
+      "pinned_comment": "Nothing triggers darker thoughts than crawling for 45 minutes and finding ZERO crash, ZERO cones, and an empty highway.",
+      "tags": ["shorts", "animation", "phantom traffic", "driving humor", "commute", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "panic",
+          "expression": "angry",
+          "sfx": "scratch",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "HIGHWAY MYSTERY",
+            "points": [
+              ["0m", "2 MPH Crawl"],
+              ["40m", "Expect Wreck"],
+              ["41m", "EMPTY ROAD?!"]
+            ]
+          },
+          "line": "Crawling down a four-lane interstate at two miles an hour for forty minutes, expecting a flaming overturned tanker truck, and finding zero obstacles anywhere."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "wide_shock",
+          "sfx": "buzz",
+          "visual": "radar",
+          "visual_data": {
+            "title": "CRASH SCANNER",
+            "blip": "NOTHING THERE!"
+          },
+          "line": "Road suddenly wide open! Where crash?! Who steal Grug forty minutes?!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "pop",
+          "visual": "funnel",
+          "visual_data": {
+            "title": "SHOCKWAVE JAM",
+            "steps": [
+              "1 CAMRY TAPS BRAKE",
+              "TAILGATERS PANIC",
+              "4-MILE GRIDLOCK"
+            ]
+          },
+          "line": "It's a phantom shockwave jam: one driver in a silver Camry tapped their brakes to sip lukewarm coffee four miles ago, and every tailgater amplified the panic."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "whoosh",
+          "visual": "equation",
+          "visual_data": {
+            "left": "1 COFFEE SIP",
+            "op": "+",
+            "right": "TAILGATING",
+            "result": "12MPH WAVE BACK"
+          },
+          "line": "Fluid dynamics in action, baby—human reaction delays ripple backward down the highway at twelve miles per hour like a metal slinky."
+        },
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "exhausted",
+          "sfx": "thud",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "CAUSE OF DELAY",
+            "bars": [
+              ["ACTUAL CRASH", 5],
+              ["1 BRAKE TAP", 95]
+            ]
+          },
+          "line": "One distracted coffee sip snowballs across three exits until six hundred commuters end up..."
+        }
+      ]
+    },
+    {
+      "id": "S191",
+      "chapter_id": 22,
+      "day": 64,
+      "slot": "14:00 EST",
+      "title": "Why The Highway Zipper Merge Turns Normal People Feral #shorts",
+      "hook_badge": "ROAD BRAIN #2",
+      "palette": "amber_gold",
+      "description": "Traffic engineers beg drivers to use both lanes until the cones, while minivan vigilantes block the dotted line like medieval knights. #shorts #animation #driving #comedy",
+      "pinned_comment": "Settle it in the comments: are late zipper-mergers following civil engineering, or cutting the line?",
+      "tags": ["shorts", "animation", "zipper merge", "road rage", "traffic", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "shrug",
+          "expression": "wide_shock",
+          "sfx": "scratch",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "EMPTY MERGE LANE",
+            "right": "20 ANGRY VANS",
+            "winner": "right"
+          },
+          "line": "Driving legally to the orange cones in a closing highway lane while twenty furious minivans straddle the dotted line like medieval knights defending a drawbridge."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "angry",
+          "sfx": "buzz",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "LINE HONOR RAGE",
+            "value": "100%",
+            "label": "HOLD 3MM BUMPER GAP!"
+          },
+          "line": "Early merger wait in single-file line for two miles! Late merger cheat tribe! Grug close bumper gap to three millimeters!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "pop",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "BACKUP LENGTH",
+            "bars": [
+              ["ZIPPER MERGE", 35],
+              ["EARLY LINEUP", 98]
+            ]
+          },
+          "line": "Traffic engineers literally beg people to use both lanes until the merge point—lining up a mile early backs traffic into the previous town."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "rimshot",
+          "visual": "red_flag",
+          "visual_data": {
+            "title": "LANE SHERIFF",
+            "quote": "\"NOBODY PASSES MY F-150 TODAY\""
+          },
+          "line": "Try explaining civil-engineering throughput to a guy in a lifted pickup truck making aggressive eye contact through tinted glass."
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "exhausted",
+          "sfx": "whoosh",
+          "visual": "equation",
+          "visual_data": {
+            "left": "GOOD MATH",
+            "op": "+",
+            "right": "APE SPITE",
+            "result": "STANDOFF"
+          },
+          "line": "Polite math loses to territorial ape spite every rush hour whenever someone tries..."
+        }
+      ]
+    },
+    {
+      "id": "S192",
+      "chapter_id": 22,
+      "day": 64,
+      "slot": "19:30 EST",
+      "title": "The Car Dealership 'Four-Square' Sharpie Worksheet Trap #shorts",
+      "hook_badge": "ROAD BRAIN #3",
+      "palette": "emerald_money",
+      "description": "The second a car salesman draws 4 boxes with a thick black Sharpie and asks 'what monthly payment feels comfy?', guard your wallet. #shorts #animation #carbuying #finance",
+      "pinned_comment": "What's the wildest fake dealership add-on fee a finance manager ever tried to sneak onto your paperwork?",
+      "tags": ["shorts", "animation", "car dealership", "four square", "personal finance", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "squint",
+          "sfx": "scratch",
+          "visual": "red_flag",
+          "visual_data": {
+            "title": "4-SQUARE SHEET",
+            "quote": "\"Forget total price—how's $489/mo?\""
+          },
+          "line": "Watching a car salesman draw a Sharpie four-square box on blank printer paper and smile, 'What monthly payment feels comfortable?' while hiding an eighty-four-month loan."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "manic",
+          "sfx": "kaching",
+          "visual": "receipt",
+          "visual_data": {
+            "title": "FINANCE OFFICE",
+            "items": [
+              ["84 Mo @ 14% APR", "$49K"],
+              ["Nitrogen Air", "$899"],
+              ["VIN Etch Sticker", "$699"]
+            ],
+            "total": "$52,198"
+          },
+          "line": "Abracadabra! Drop your monthly payment by thirty bucks, quietly stretch the term to seven years at fourteen percent APR, and toss in $900 nitrogen tire air!"
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "wide_shock",
+          "sfx": "ding",
+          "visual": "price_tag",
+          "visual_data": {
+            "old": "$519/MO",
+            "new": "$489/MO",
+            "caption": "ONLY 7 YEARS OF PAYMENTS!"
+          },
+          "line": "Sharpie number in bottom right square look smaller! Grug sign clipboard before finance manager return from mysterious back room!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "slap",
+          "visual": "pie_chart",
+          "visual_data": {
+            "title": "YOUR $52K LOAN",
+            "slices": [
+              ["ACTUAL CAR", 46],
+              ["INTEREST & FEES", 54]
+            ]
+          },
+          "line": "You just agreed to pay fifty-two thousand dollars for a used hatchback that will rust out during the next Olympics."
+        },
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "exhausted",
+          "sfx": "whoosh",
+          "visual": "funnel",
+          "visual_data": {
+            "title": "DEALER ILLUSION",
+            "steps": [
+              "HIDE TOTAL PRICE",
+              "STRETCH TO 84 MO",
+              "PROFIT"
+            ]
+          },
+          "line": "Never negotiate monthly payments instead of out-the-door price, or Saturday afternoon ends with you..."
+        }
+      ]
+    },
+    {
+      "id": "S193",
+      "chapter_id": 22,
+      "day": 65,
+      "slot": "09:00 EST",
+      "title": "Gas-Pump Roulette: Trying For $30.00 And Hitting $30.01 #shorts",
+      "hook_badge": "ROAD BRAIN #4",
+      "palette": "slate_teal",
+      "description": "You're paying with a tap-to-pay credit card, yet seeing $30.01 on the gas pump screen feels like a moral failure. #shorts #animation #relatable #comedy",
+      "pinned_comment": "If you accidentally hit $30.01 at the pump, do you accept defeat or push forward to $31.00?",
+      "tags": ["shorts", "animation", "gas pump", "ocd humor", "driving", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "panic",
+          "expression": "wide_shock",
+          "sfx": "buzz",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "PUMP #6",
+            "header": "TOTAL: $30.01",
+            "body": "Gallons: 8.719 (Symmetry Ruined)"
+          },
+          "line": "Feather-tapping a gas-pump trigger at twenty-nine dollars and ninety-eight cents like a bomb-disposal technician, only for the display to leap straight to thirty dollars and one cent."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "slap",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "SYMMETRY PANIC",
+            "value": "100%",
+            "label": "GO FOR $40.00 NOW!"
+          },
+          "line": "Thirty-point-zero-one hideous! Ruin cosmic symmetry! Now Grug must pump all way to forty-point-zero-zero to fix universe!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "rimshot",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "EXACT CHANGE",
+            "right": "TAP CREDIT CARD",
+            "winner": "right"
+          },
+          "line": "You are paying with a contactless Visa card, Milo. Nobody has carried exact pennies since 2009."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "NOZZLE PHYSICS",
+            "points": [
+              ["$29.98", "Tiny Squeeze"],
+              ["$30.01", "Overshoot!"],
+              ["$40.02", "Pain Doubles"]
+            ]
+          },
+          "line": "High-flow fuel valves snap shut in two-cent increments just fast enough to bait OCD drivers into buying an extra gallon."
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "exhausted",
+          "sfx": "whoosh",
+          "visual": "equation",
+          "visual_data": {
+            "left": "$29.98",
+            "op": "+",
+            "right": "1 MICRO-TAP",
+            "result": "$30.01 SHAME"
+          },
+          "line": "You overshoot forty dollars to forty-oh-two in frozen disbelief right after..."
+        }
+      ]
+    },
+    {
+      "id": "S194",
+      "chapter_id": 22,
+      "day": 65,
+      "slot": "14:00 EST",
+      "title": "Weird Car Rattling Noise Vanishing When The Mechanic Sits Down #shorts",
+      "hook_badge": "ROAD BRAIN #5",
+      "palette": "violet_brain",
+      "description": "Nothing humbles a grown adult like sitting in a passenger seat going 'it usually goes CHK-CHK-WHEEZE-CLANK on uphill turns, I swear!' #shorts #animation #cars #comedy",
+      "pinned_comment": "What's the dumbest car sound effect you've ever had to imitate out loud with your mouth to a mechanic?",
+      "tags": ["shorts", "animation", "mechanic humor", "car problems", "relatable", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "mind_blown",
+          "expression": "wide_shock",
+          "sfx": "scratch",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "ENGINE DEATH NOISE",
+            "bars": [
+              ["ALONE AT NIGHT", 99],
+              ["WITH MECHANIC", 0]
+            ]
+          },
+          "line": "Driving to the auto shop because your engine sounded like two skeletons fighting inside a clothes dryer all week, only for it to purr silently for the mechanic."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "pop",
+          "visual": "red_flag",
+          "visual_data": {
+            "title": "MOUTH SOUND FX",
+            "quote": "\"It go CHK-CHK-WHEEZE-CLANK!!\""
+          },
+          "line": "Now Grug sit in passenger seat making embarrassing mouth noises: 'It go chk-chk-WHEEZE-clank on uphill left turns, swear!'"
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "receipt",
+          "visual_data": {
+            "title": "AUTO DIAGNOSTIC",
+            "items": [
+              ["5-Min Test Drive", "$145"],
+              ["Problems Found", "$0"],
+              ["Pity Stare", "FREE"]
+            ],
+            "total": "$145"
+          },
+          "line": "Sounds smooth as silk to me, boss—that'll be a hundred and forty-five dollars for our diagnostic joyride around the block."
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "rimshot",
+          "visual": "radar",
+          "visual_data": {
+            "title": "ALTERNATOR AI",
+            "blip": "COVERALLS SEEN"
+          },
+          "line": "Your alternator develops stage fright in front of coveralls and saves its breakdown for rainstorms on toll bridges."
+        },
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "exhausted",
+          "sfx": "whoosh",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "REPAIR LOT EXIT",
+            "points": [
+              ["0.0 MI", "Pay $145"],
+              ["0.5 MI", "CLANK RETURNS"],
+              ["0.6 MI", "Check Engine"]
+            ]
+          },
+          "line": "The clanking restarts half a mile down the street, trapping you in an endless loop of..."
+        }
+      ]
+    },
+    {
+      "id": "S195",
+      "chapter_id": 22,
+      "day": 65,
+      "slot": "19:30 EST",
+      "title": "Parallel Parking In Front Of 12 Silent Patio Brunch Spectators #shorts",
+      "hook_badge": "ROAD BRAIN #6",
+      "palette": "crimson_alert",
+      "description": "Step 1: turn the car radio down to zero so your eyes work better. Step 2: hit the curb and drive to a new zip code in shame. #shorts #animation #driving #awkward",
+      "pinned_comment": "Be honest: how many tries do you allow yourself before abandoning a parallel parking spot and driving away forever?",
+      "tags": ["shorts", "animation", "parallel parking", "social anxiety", "driving humor", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "panic",
+          "expression": "wide_shock",
+          "sfx": "scratch",
+          "visual": "radar",
+          "visual_data": {
+            "title": "PATIO AUDIENCE",
+            "blip": "24 EYES ON YOU"
+          },
+          "line": "Attempting to parallel park into a downtown spot four inches longer than your bumper while twelve strangers eating avocado toast on a sidewalk patio watch silently."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "buzz",
+          "visual": "equation",
+          "visual_data": {
+            "left": "MUTE RADIO",
+            "op": "+",
+            "right": "SQUINT",
+            "result": "+40% PARKING VISION"
+          },
+          "line": "First step: turn down car radio to zero so Grug can see curb better! Sweaty palms slip on steering wheel!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "thud",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "SPIRAL OF SHAME",
+            "points": [
+              ["TRY 1", "Hit Curb"],
+              ["TRY 3", "3 Vans Honk"],
+              ["TRY 4", "Flee City"]
+            ]
+          },
+          "line": "Rear tire hits concrete at a forty-degree angle, three delivery vans line up behind you, and table four stops chewing their mimosas."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "rimshot",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "EGO SURVIVAL",
+            "value": "2%",
+            "label": "ABORT! ABORT!"
+          },
+          "line": "Nothing boosts patio brunch entertainment like watching a grown adult abort a parking job in shame and drive to another zip code."
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "exhausted",
+          "sfx": "whoosh",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "$30 GARAGE",
+            "right": "PUBLIC SHAME",
+            "winner": "left"
+          },
+          "line": "You circle the block praying for an empty garage instead of..."
+        }
+      ]
+    },
+    {
+      "id": "S196",
+      "chapter_id": 22,
+      "day": 66,
+      "slot": "09:00 EST",
+      "title": "GPS Routing You Through 17 Unprotected Lefts To Save 22 Seconds #shorts",
+      "hook_badge": "ROAD BRAIN #7",
+      "palette": "cobalt_tech",
+      "description": "Google Maps will gladly hurl your sedan diagonally across 6 lanes of blind rush-hour traffic just so your ETA turns green. #shorts #animation #gps #driving",
+      "pinned_comment": "Have you ever rejected a sketchy GPS '2-minute faster' shortcut only to immediately regret it—or vice versa?",
+      "tags": ["shorts", "animation", "google maps", "waze", "commuter humor", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "panic",
+          "expression": "wide_shock",
+          "sfx": "buzz",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "NAVIGATION AI",
+            "header": "22 SEC FASTER!",
+            "body": "Cross 6 blind lanes with no traffic light!"
+          },
+          "line": "Trusting a navigation app that yanks you off a peaceful highway into seventeen unprotected left turns across four-lane suburban boulevards just to shave twenty-two seconds off arrival."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "manic",
+          "sfx": "ding",
+          "visual": "funnel",
+          "visual_data": {
+            "title": "WAZE SHORTCUT",
+            "steps": [
+              "LEAVE HIGHWAY",
+              "ALLEYWAY ZIGZAG",
+              "BOSS-FIGHT LEFT"
+            ]
+          },
+          "line": "Faster route found! Now thread your sedan diagonally across six lanes of fifty-mile-an-hour rush-hour traffic behind a blind taco-truck corner!"
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "wide_shock",
+          "sfx": "scratch",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "ETA OBSESSION",
+            "value": "99%",
+            "label": "BEAT 2:14 PM CLOCK!"
+          },
+          "line": "Glowing map lady promise green ETA number! Grug risk total vehicular obliteration to arrive at dentist at 2:13 instead of 2:14!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "slap",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "SHORTCUT RESULT",
+            "bars": [
+              ["TIME SAVED", 0],
+              ["HEART RATE", 99]
+            ]
+          },
+          "line": "You spend four minutes stuck waiting for a gap at the stop sign and arrive three minutes later with shaking knees."
+        },
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "exhausted",
+          "sfx": "whoosh",
+          "visual": "equation",
+          "visual_data": {
+            "left": "17 LEFTS",
+            "op": "+",
+            "right": "PANIC",
+            "result": "3 MINS LATE"
+          },
+          "line": "Yet tomorrow morning your cortisol spikes all over again the instant you start..."
+        }
+      ]
+    },
+    {
+      "id": "S197",
+      "chapter_id": 22,
+      "day": 66,
+      "slot": "14:00 EST",
+      "title": "Automatic Car-Wash 'Triple Lava Ceramic Shield' Button Scam #shorts",
+      "hook_badge": "ROAD BRAIN #8",
+      "palette": "amber_gold",
+      "description": "Pay $26 for berry-scented pink rave foam under purple LED strobes, and the back license plate STILL comes out muddy. #shorts #animation #carwash #scams",
+      "pinned_comment": "Does anyone actually know what 'Triple Titanium Carnauba Lava Shield' does besides smell like blue raspberry?",
+      "tags": ["shorts", "animation", "car wash", "marketing scams", "cars", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "squint",
+          "sfx": "pop",
+          "visual": "ipad_tip",
+          "visual_data": {
+            "title": "SELECT WASH",
+            "opt1": "$8 BASIC",
+            "opt2": "$19 ULTRA",
+            "opt3": "$26 LAVA!"
+          },
+          "line": "Pulling up to an automatic car-wash kiosk where the basic eight-dollar rinse button is microscopic next to a flashing twenty-six-dollar 'Triple Titanium Lava Ceramic Shield.'"
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "receipt",
+          "visual_data": {
+            "title": "DISCO TUNNEL",
+            "items": [
+              ["Soap Water", "$2"],
+              ["Pink Berry Dye", "$1"],
+              ["Purple LED Rave", "$23"]
+            ],
+            "total": "$26"
+          },
+          "line": "Why wash bird poop off with boring soap when we can blast your windshield with neon-pink berry-scented disco foam under purple LED strobes?"
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "ding",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "RAVE TUNNEL JOY",
+            "value": "97%",
+            "label": "SMELLS LIKE BUBBLEGUM!"
+          },
+          "line": "Rainbow bubbles taste like bubblegum through air vents! Car inside rave tunnel! Definitely worth twenty-six shiny dollars!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "slap",
+          "visual": "pie_chart",
+          "visual_data": {
+            "title": "LAVA SHIELD",
+            "slices": [
+              ["FOOD COLORING", 96],
+              ["PROTECTION", 4]
+            ]
+          },
+          "line": "Actual graphene ceramic coating takes six hours by hand—spraying diluted wax water for four seconds protects your paint until Tuesday afternoon."
+        },
+        {
+          "speaker": "milo",
+          "pose": "shrug",
+          "expression": "exhausted",
+          "sfx": "whoosh",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "$26 LAVA FOAM",
+            "right": "REAR BUMPER DIRT",
+            "winner": "right"
+          },
+          "line": "And the rear license plate stays completely muddy ten minutes after..."
+        }
+      ]
+    },
+    {
+      "id": "S198",
+      "chapter_id": 22,
+      "day": 66,
+      "slot": "19:30 EST",
+      "title": "Drivers Honking 0.004 Seconds After The Light Turns Green #shorts",
+      "hook_badge": "ROAD BRAIN #9",
+      "palette": "crimson_alert",
+      "description": "Faster than photons can travel from the green bulb to your eyeballs—all so they can wait right beside you at the next red light. #shorts #animation #traffic #comedy",
+      "pinned_comment": "When someone honks 0.004 seconds after green, do you speed up or immediately enter Petty Tortoise Mode?",
+      "tags": ["shorts", "animation", "traffic light", "honking", "road rage", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "mind_blown",
+          "expression": "angry",
+          "sfx": "buzz",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "REACTION SPEEDS",
+            "bars": [
+              ["SPEED OF LIGHT", 95],
+              ["GUY BEHIND YOU", 100]
+            ]
+          },
+          "line": "Getting blasted by a freight-train car horn zero-point-zero-zero-four seconds after the traffic light turns green—faster than photons can physically travel from the bulb to your retinas."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "angry",
+          "sfx": "slap",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "PETTY TORTOISE",
+            "value": "100%",
+            "label": "DRIVE 11 MPH ON PURPOSE!"
+          },
+          "line": "Foot already mid-air between brake and gas! Loud honk trigger spite mode! Now Grug accelerate like ninety-year-old tortoise on purpose!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "pop",
+          "visual": "radar",
+          "visual_data": {
+            "title": "CROSS-LIGHT WATCH",
+            "blip": "F1 LAUNCH READY"
+          },
+          "line": "Psychologists measured the New York millisecond: drivers behind you aren't watching your bumper, they're timing the cross-street yellow light like Formula One pit crews."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "rimshot",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "HONKER GRAND PRIX",
+            "points": [
+              ["0.00S", "HONK!!"],
+              ["0.04S", "Floor It"],
+              ["4.20S", "Next Red Light"]
+            ]
+          },
+          "line": "All that ear-splitting urgency just so he can slam his brakes sixty yards ahead at the exact next red light."
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "smirk",
+          "sfx": "whoosh",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "ANGRY HONKER",
+            "right": "NEXT RED LIGHT",
+            "winner": "right"
+          },
+          "line": "You pull up right beside him at the next intersection thirty seconds after..."
+        }
+      ]
+    }
+  ]
+}

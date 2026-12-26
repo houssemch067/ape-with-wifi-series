@@ -1,0 +1,887 @@
+{
+  "chapter_id": 30,
+  "chapter_title": "Peak Modern Human Absurdity (Season 3 Finale)",
+  "full_episode": {
+    "ep_id": "EP30",
+    "youtube_title": "9 Proofs Modern Humans Have Completely Lost The Plot (Season 3 Finale)",
+    "thumbnail_headline": "PEAK HUMANITY?!",
+    "thumbnail_sub": "APES WITH 5G FINALE",
+    "thumbnail_pose": "mind_blown",
+    "intro_beats": [
+      {
+        "speaker": "milo",
+        "pose": "pointer",
+        "expression": "smirk",
+        "sfx": "pop",
+        "visual": "title_card",
+        "visual_data": {
+          "headline": "SEASON 3 FINALE",
+          "sub": "300,000 years of evolution led to THIS"
+        },
+        "line": "Welcome to the Season Three Finale of Ape With WiFi, where we step back like bewildered alien anthropologists and look at what humanity actually built."
+      },
+      {
+        "speaker": "chadwick",
+        "pose": "smug_glasses",
+        "expression": "smirk",
+        "sfx": "kaching",
+        "visual": "receipt",
+        "visual_data": {
+          "title": "MODERN CIVILIZATION",
+          "items": [
+            ["Ripped Pants", "$190"],
+            ["Junk Garage", "$160/m"],
+            ["Dog Sashimi", "$84"]
+          ],
+          "total": "PRICELESS"
+        },
+        "line": "Milo, we conquered nature! We drive heated leather tanks to walk indoors on electric belts while our Labradoodles eat wild-caught Alaskan salmon!"
+      },
+      {
+        "speaker": "grug",
+        "pose": "caveman_buttons",
+        "expression": "wide_shock",
+        "sfx": "buzz",
+        "visual": "brain_meter",
+        "visual_data": {
+          "title": "HARDWARE UPDATE",
+          "value": "0.0%",
+          "label": "SAME SKULL SINCE ICE AGE"
+        },
+        "line": "Grug have pocket supercomputer holding all human knowledge and use it to watch silent man point upward at raccoons!"
+      },
+      {
+        "speaker": "chloe",
+        "pose": "skeptic_arms",
+        "expression": "smirk",
+        "sfx": "ding",
+        "visual": "radar",
+        "visual_data": {
+          "title": "ABSURDITY LEVEL",
+          "blip": "MAXIMUM PEAK"
+        },
+        "line": "Nine final exhibits before the mothership revokes our WiFi password. Roll the finale."
+      }
+    ],
+    "outro_beats": [
+      {
+        "speaker": "milo",
+        "pose": "coffee_stare",
+        "expression": "smirk",
+        "sfx": "ding",
+        "visual": "timeline",
+        "visual_data": {
+          "title": "HUMAN JOURNEY",
+          "points": [
+            ["300k BC", "Sharp Rock"],
+            ["1969", "Moon Landing"],
+            ["Today", "Mouse Jiggler"]
+          ]
+        },
+        "line": "Three seasons and two hundred seventy Shorts later, the verdict is unanimous: we never stopped being weird little cave primates—we just gave ourselves fiber-optic internet."
+      },
+      {
+        "speaker": "grug",
+        "pose": "caveman_buttons",
+        "expression": "smirk",
+        "sfx": "pop",
+        "visual": "equation",
+        "visual_data": {
+          "left": "DUMB APE",
+          "op": "+",
+          "right": "GOOD TRIBE",
+          "result": "STILL OKAY"
+        },
+        "line": "World very loud and confusing, but Grug happy we sit around glowing digital campfire laughing together!"
+      },
+      {
+        "speaker": "chloe",
+        "pose": "skeptic_arms",
+        "expression": "smirk",
+        "sfx": "rimshot",
+        "visual": "brain_meter",
+        "visual_data": {
+          "title": "TRIBE STATUS",
+          "value": "100%",
+          "label": "BARELY SAPIENT & PROUD"
+        },
+        "line": "Go drink a glass of water, close thirty browser tabs, and stop paying rent for broken lamps."
+      },
+      {
+        "speaker": "milo",
+        "pose": "pointer",
+        "expression": "smirk",
+        "sfx": "kaching",
+        "visual": "vs_card",
+        "visual_data": {
+          "left": "DOOMSCROLLING",
+          "right": "SUBSCRIBE FREE",
+          "winner": "right"
+        },
+        "line": "Thank you for surviving Season Three with Ape With WiFi—hit subscribe, share this with your favorite fellow primate, and we'll see you in the next chapter."
+      }
+    ],
+    "description": "Imagine explaining modern human life to an alien: we drive 2-ton SUVs to walk in place on rubber belts, circle the parking lot for a closer spot, pay $160/month to store $45 of broken lamps, and feed our dogs wild salmon while we eat dry ramen over the sink.\n\nIn the Season 3 Finale (Chapter 30) of Ape With WiFi, Milo, Grug, Chadwick, and Chloe celebrate 9 peak moments of modern human absurdity—from triple-stacked reaction videos and 40-hour Notion dashboards to public-speaking terror and what 300,000 years of evolution really taught us.\n\nSubscribe to @ApeWithWiFi for animated comedy, psychology & behavioral satire!\nTagline: 300,000-year-old cave brain. 5G problems.\n\n#animation #comedy #modernabsurdity #psychology #seasonfinale #apewithwifi",
+    "tags": [
+      "ape with wifi",
+      "modern human absurdity",
+      "funny animation",
+      "behavioral psychology",
+      "gym humor",
+      "reaction videos satire",
+      "productivity parody",
+      "dogs vs owners",
+      "sam onella style",
+      "animated finale"
+    ]
+  },
+  "shorts": [
+    {
+      "id": "S262",
+      "chapter_id": 30,
+      "day": 88,
+      "slot": "09:00 EST",
+      "title": "Driving A 2-Ton Car To The Gym To Walk On A Rubber Belt #shorts",
+      "hook_badge": "ALIEN REPORT #1",
+      "palette": "slate_teal",
+      "description": "Bonus points if you circle the gym parking lot for 9 minutes so you don't have to walk 40 extra feet to the treadmill. #shorts #animation #comedy #gym",
+      "pinned_comment": "Have you ever taken the escalator up into a gym on leg day without realizing the irony?",
+      "tags": ["shorts", "animation", "gym humor", "modern life", "absurdity", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "squint",
+          "sfx": "pop",
+          "visual": "equation",
+          "visual_data": {
+            "left": "DRIVE 2-TON SUV",
+            "op": "->",
+            "right": "WALK IN PLACE",
+            "result": "PEAK EVOLUTION"
+          },
+          "line": "Burning fossil fuels in a two-ton climate-controlled SUV to drive one mile to a warehouse where you pay sixty dollars a month to walk stationary on an electric conveyor belt."
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "rimshot",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "GYM ARRIVAL",
+            "points": [
+              ["6:00", "Circle Lot 8m"],
+              ["6:09", "Take Escalator"],
+              ["6:11", "StairMaster"]
+            ]
+          },
+          "line": "And before walking indoors, you circle the parking lot for eight minutes so you don't accidentally walk sixty feet outside."
+        },
+        {
+          "speaker": "grug",
+          "pose": "mind_blown",
+          "expression": "wide_shock",
+          "sfx": "buzz",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "10,000 BC CHASE",
+            "right": "FAKE STAIRS",
+            "winner": "right"
+          },
+          "line": "Ancestors walk twelve miles daily chasing antelope! Modern Grug sit in desk chair all day, then pay membership fee to simulate lifting heavy rocks!"
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "SMARTWATCH",
+            "header": "STEPS NOT LOGGED",
+            "body": "Did exercise even happen?!"
+          },
+          "line": "Plus if my titanium smartwatch battery dies mid-walk, those calories legally don't count and I go straight home."
+        },
+        {
+          "speaker": "milo",
+          "pose": "shrug",
+          "expression": "smirk",
+          "sfx": "whoosh",
+          "visual": "radar",
+          "visual_data": {
+            "title": "ALIEN CONFUSION",
+            "blip": "OFF THE CHARTS"
+          },
+          "line": "Try explaining human civilization to visiting aliens without mentioning..."
+        }
+      ]
+    },
+    {
+      "id": "S263",
+      "chapter_id": 30,
+      "day": 88,
+      "slot": "14:00 EST",
+      "title": "Paying $180 Extra For Pre-Ripped Jeans With 40% Less Fabric #shorts",
+      "hook_badge": "ALIEN REPORT #2",
+      "palette": "amber_gold",
+      "description": "Factory lasers carefully shredded your kneecaps out so you can pay triple to cosplay someone who lost a fight with a lawnmower. #shorts #animation #comedy #fashion",
+      "pinned_comment": "Have you ever tried putting your foot into ripped jeans too fast and blown the knee hole wide open to your ankle?",
+      "tags": ["shorts", "animation", "ripped jeans", "fashion satire", "money", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "mind_blown",
+          "expression": "squint",
+          "sfx": "kaching",
+          "visual": "price_tag",
+          "visual_data": {
+            "old": "INTACT $50",
+            "new": "SHREDDED $195",
+            "caption": "40% LESS COTTON = LUXURY!"
+          },
+          "line": "Handing a clothing boutique two hundred dollars for designer jeans that look like they survived a badger attack—literally paying triple for forty percent less cotton."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "ding",
+          "visual": "equation",
+          "visual_data": {
+            "left": "NEW DENIM",
+            "op": "+",
+            "right": "INDUSTRIAL LASER",
+            "result": "\"ARTISANAL GRIT\""
+          },
+          "line": "Bro, this isn't damage—it's 'artisanal vintage distressing' engineered by precision sandpaper robots!"
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "angry",
+          "sfx": "slap",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "TOE SNAG RISK",
+            "value": "100%",
+            "label": "BIG TOE CAUGHT IN KNEE"
+          },
+          "line": "Whole point of pants is protecting legs from cold wind! Now Grug big toe poke wrong string and rip trouser from knee to shin!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "rimshot",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "DENIM ECONOMICS",
+            "bars": [
+              ["FABRIC LEFT", 48],
+              ["RETAIL PRICE", 99]
+            ]
+          },
+          "line": "And your grandma still stares at your bare kneecaps every Thanksgiving asking if you need twenty dollars for thread."
+        },
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "smirk",
+          "sfx": "pop",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "WARM KNEES",
+            "right": "BADGER CHIC",
+            "winner": "right"
+          },
+          "line": "Peak consumer economics was officially achieved the day humans started..."
+        }
+      ]
+    },
+    {
+      "id": "S264",
+      "chapter_id": 30,
+      "day": 88,
+      "slot": "19:30 EST",
+      "title": "Watching A Guy Point Up At Another Guy Watching A Video #shorts",
+      "hook_badge": "ALIEN REPORT #3",
+      "palette": "cobalt_tech",
+      "description": "40% original video, 30% silent dude nodding in the corner, 30% Subway Surfers gameplay at the bottom. Art is dead. #shorts #animation #comedy #internet",
+      "pinned_comment": "What's the absolute lowest-effort 'reaction' guy you've ever seen rack up 4 million views by just nodding?",
+      "tags": ["shorts", "animation", "reaction videos", "brainrot", "social media satire", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "angry",
+          "sfx": "buzz",
+          "visual": "pie_chart",
+          "visual_data": {
+            "title": "2026 SCREEN SPLIT",
+            "slices": [
+              ["STOLEN CLIP", 35],
+              ["SILENT NODDER", 35],
+              ["SOAP CUTTING", 30]
+            ]
+          },
+          "line": "Staring mesmerized at a split-screen video of a silent guy in a hoodie pointing his index finger upward at another guy nodding at a stolen pancake recipe."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "equation",
+          "visual_data": {
+            "left": "0 WORDS SPOKEN",
+            "op": "+",
+            "right": "3 EYEBROW RAISES",
+            "result": "8M VIEWS"
+          },
+          "line": "Hey, content creation is exhausting! Around second twelve I raised my left eyebrow and whispered 'Wait for it' while eating cereal!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "squint",
+          "sfx": "pop",
+          "visual": "funnel",
+          "visual_data": {
+            "title": "CONTENT INCEPTION",
+            "steps": [
+              "ORIGINAL JOKE",
+              "GUY POINTING UP",
+              "SUBWAY SURFERS"
+            ]
+          },
+          "line": "Plus there's Minecraft parkour blasting underneath because one screen apparently isn't enough stimulation to survive twenty seconds."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "wide_shock",
+          "sfx": "scratch",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "PREFRONTAL CORTEX",
+            "value": "1%",
+            "label": "LIQUEFIED INTO SOUP"
+          },
+          "line": "Grug hate floating pointing man—yet Grug watch whole clip because pointing man look so shocked at end!"
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "deadpan",
+          "sfx": "thud",
+          "visual": "radar",
+          "visual_data": {
+            "title": "RENAISSANCE 2.0",
+            "blip": "CANCELLED"
+          },
+          "line": "Johannes Gutenberg invented the printing press just so we'd end up..."
+        }
+      ]
+    },
+    {
+      "id": "S265",
+      "chapter_id": 30,
+      "day": 89,
+      "slot": "09:00 EST",
+      "title": "Doomscrolling Disasters 7,000 Miles Away At 1AM Under A Blanket #shorts",
+      "hook_badge": "ALIEN REPORT #4",
+      "palette": "crimson_alert",
+      "description": "Your paleolithic nervous system was built to handle gossip from 45 villagers, not live-streamed catastrophes from six continents before sleep. #shorts #animation #psychology #doomscrolling",
+      "pinned_comment": "How many disasters does your thumb scroll past in bed before you realize your jaw has been clenched for 25 minutes?",
+      "tags": ["shorts", "animation", "doomscrolling", "anxiety", "psychology", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "panic",
+          "expression": "wide_shock",
+          "sfx": "buzz",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "DAILY BAD NEWS",
+            "bars": [
+              ["1300s PEASANT", 4],
+              ["YOU BEFORE BED", 100]
+            ]
+          },
+          "line": "Lying completely safe under a weighted blanket while mainlining high-definition disasters from seven thousand miles away until your adrenal glands think you're fighting a bear."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "slap",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "VILLAGE CAPACITY",
+            "value": "480%",
+            "label": "BUILT FOR 50 HUMANS MAX"
+          },
+          "line": "Amygdala cannot tell difference between tiger outside bedroom door and volcano erupting on other side of planet! Smash PANIC button!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "pop",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "18-SECOND FEED",
+            "points": [
+              ["0s", "Global Crisis"],
+              ["6s", " Puppy In Hat"],
+              ["12s", "Economic Ruin"]
+            ]
+          },
+          "line": "You absorb an asteroid alert, a golden retriever wearing boots, and a housing-crash thread inside twelve seconds—that emotional whiplash fries humans."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "equation",
+          "visual_data": {
+            "left": "YOUR CORTISOL",
+            "op": "=",
+            "right": "AD IMPRESSIONS",
+            "result": "ALGORITHM WINS"
+          },
+          "line": "Hey, calm people put their phones down and sleep; terrified people keep refreshing our ad inventory until two A.M.!"
+        },
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "exhausted",
+          "sfx": "whoosh",
+          "visual": "radar",
+          "visual_data": {
+            "title": "JAW CLENCH",
+            "blip": "MAXIMUM PSI"
+          },
+          "line": "No wonder modern brains feel permanently fried after three hours of..."
+        }
+      ]
+    },
+    {
+      "id": "S266",
+      "chapter_id": 30,
+      "day": 89,
+      "slot": "14:00 EST",
+      "title": "Paying $160/Month To Store $45 Worth Of Broken Lamps #shorts",
+      "hook_badge": "ALIEN REPORT #5",
+      "palette": "emerald_money",
+      "description": "We buy too much stuff for our apartment, then rent a tiny concrete apartment exclusively for our unwanted stuff. #shorts #animation #comedy #money",
+      "pinned_comment": "What useless object have you kept in a box through three moves 'just in case' you suddenly need it?",
+      "tags": ["shorts", "animation", "storage unit", "decluttering", "money traps", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "wide_shock",
+          "sfx": "kaching",
+          "visual": "receipt",
+          "visual_data": {
+            "title": "3-YEAR STORAGE",
+            "items": [
+              ["Unit Rent", "$5,760"],
+              ["Stuff Value", "$45"],
+              ["Net Genius", "-$5,715"]
+            ],
+            "total": "$5,760"
+          },
+          "line": "Paying a self-storage facility one hundred sixty dollars every single month for three years to protect a wobbly IKEA floor lamp, six mystery cables, and a broken waffle iron."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "ding",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "US BUILDINGS",
+            "bars": [
+              ["MCDONALD'S", 28],
+              ["STARBUCKS", 34],
+              ["SELF-STORAGE", 96]
+            ]
+          },
+          "line": "Fun fact: America literally has more self-storage facilities than McDonald's, Starbucks, and Subway locations combined—it's real estate for procrastination!"
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "buzz",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "HOARDER LOGIC",
+            "value": "99%",
+            "label": "MIGHT NEED SCART CABLE!"
+          },
+          "line": "Cannot throw away dusty 2009 printer box! What if Grug move in 2031 and need slightly dented cardboard?!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "rimshot",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "TOSS JUNK FREE",
+            "right": "PAY $5K RENT",
+            "winner": "left"
+          },
+          "line": "You didn't store heirlooms—you put your trash on a monthly subscription plan so you wouldn't have to make decisions."
+        },
+        {
+          "speaker": "milo",
+          "pose": "shrug",
+          "expression": "exhausted",
+          "sfx": "thud",
+          "visual": "radar",
+          "visual_data": {
+            "title": "SUNK COST",
+            "blip": "PADLOCKED SHUT"
+          },
+          "line": "Nothing summarizes human loss-aversion better than voluntarily..."
+        }
+      ]
+    },
+    {
+      "id": "S267",
+      "chapter_id": 30,
+      "day": 89,
+      "slot": "19:30 EST",
+      "title": "Modern Dogs Eating Wild Salmon While Their Owners Eat Dry Ramen #shorts",
+      "hook_badge": "ALIEN REPORT #6",
+      "palette": "amber_gold",
+      "description": "15,000 years ago wolves guarded our caves for bone scraps; today Barnaby gets probiotic duck medallions while you eat cold cereal. #shorts #animation #comedy #dogs",
+      "pinned_comment": "Does your pet currently have better healthcare, groceries, and sleep posture than you do?",
+      "tags": ["shorts", "animation", "dog owners", "pet humor", "modern life", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "deadpan",
+          "sfx": "pop",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "DOG: SALMON BOWL",
+            "right": "YOU: SINK RAMEN",
+            "winner": "left"
+          },
+          "line": "Prepping a human-grade, grain-free Alaskan salmon bowl with steamed blueberries for your goldenendoodle right before eating sixty-cent instant noodles hunched over the kitchen sink."
+        },
+        {
+          "speaker": "grug",
+          "pose": "mind_blown",
+          "expression": "wide_shock",
+          "sfx": "buzz",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "WOLF DEAL",
+            "points": [
+              ["12k BC", "Guard Cave"],
+              ["1950", "Porch Dog"],
+              ["Today", "Memory Foam"]
+            ]
+          },
+          "line": "Ice Age wolf sign greatest evolutionary contract in history! Start out chasing mammoths, end up wearing cashmere raincoat in stroller!"
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "receipt",
+          "visual_data": {
+            "title": "BARNABY'S SPA",
+            "items": [
+              ["Quinoa Kibble", "$92"],
+              ["Paw Balm", "$28"],
+              ["Doggy Yoga", "$65"]
+            ],
+            "total": "$185"
+          },
+          "line": "Look, Barnaby has a sensitive gut microbiome—and don't judge him when he immediately sprints outside to eat half a dead cicada off the driveway."
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "smirk",
+          "sfx": "rimshot",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "DOCTOR SPEED",
+            "bars": [
+              ["YOUR RIB PAIN", 5],
+              ["DOG SNEEZED 1X", 100]
+            ]
+          },
+          "line": "You'll ignore your own chest pain for six months, yet if your dog sighs weird, you're chartering a helicopter to the vet."
+        },
+        {
+          "speaker": "milo",
+          "pose": "shrug",
+          "expression": "smirk",
+          "sfx": "ding",
+          "visual": "radar",
+          "visual_data": {
+            "title": "WHO RUNS HOUSE",
+            "blip": "100% THE DOG"
+          },
+          "line": "Honestly, wolves completely domesticated us, which explains why you're..."
+        }
+      ]
+    },
+    {
+      "id": "S268",
+      "chapter_id": 30,
+      "day": 90,
+      "slot": "09:00 EST",
+      "title": "Spending 40 Hours Building A Notion Dashboard To Save 9 Minutes #shorts",
+      "hook_badge": "ALIEN REPORT #7",
+      "palette": "violet_brain",
+      "description": "Why actually fold your laundry in 8 minutes when you can spend three weekends coding a relational database for chore tracking? #shorts #animation #comedy #productivity",
+      "pinned_comment": "How many abandoned to-do apps and custom Notion templates are currently sitting in your graveyard?",
+      "tags": ["shorts", "animation", "notion", "productivity trap", "procrastination", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "smirk",
+          "sfx": "pop",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "TIME SPENT",
+            "bars": [
+              ["COLOR-CODING", 96],
+              ["DOING TASKS", 4]
+            ]
+          },
+          "line": "Spending forty uninterrupted hours building an aesthetic, color-coded Notion life-operating dashboard with custom pixel icons just to avoid doing nine minutes of actual dishes."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "manic",
+          "sfx": "ding",
+          "visual": "equation",
+          "visual_data": {
+            "left": "6 LINKED TABLES",
+            "op": "+",
+            "right": "LO-FI WIDGET",
+            "result": "0 TASKS DONE"
+          },
+          "line": "Wait, I linked my hydration tracker to my quarterly Pomodoro matrix! Once I pick the right hex-code sage green, my life starts Monday!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "slap",
+          "visual": "red_flag",
+          "visual_data": {
+            "title": "FAKE WORK ALERT",
+            "quote": "\"Productive procrastination in 4K\""
+          },
+          "line": "That isn't organization—it's procrastination wearing a turtleneck so you can get the dopamine of accomplishing things while accomplishing zero things."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "exhausted",
+          "sfx": "thud",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "40-TAB SYSTEM",
+            "right": "STICKY NOTE",
+            "winner": "right"
+          },
+          "line": "By Thursday dashboard look too complicated to open! Grug abandon whole spaceship and scribble 'buy milk' on back of thumb!"
+        },
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "smirk",
+          "sfx": "rimshot",
+          "visual": "radar",
+          "visual_data": {
+            "title": "DISHES STATUS",
+            "blip": "STILL IN SINK"
+          },
+          "line": "Modern self-improvement is ninety percent cosplay built around..."
+        }
+      ]
+    },
+    {
+      "id": "S269",
+      "chapter_id": 30,
+      "day": 90,
+      "slot": "14:00 EST",
+      "title": "Why Humans Fear Public Speaking More Than Literal Death #shorts",
+      "hook_badge": "ALIEN REPORT #8",
+      "palette": "crimson_alert",
+      "description": "Jerry Seinfeld was right: at a funeral, the average human would medically prefer to be inside the casket than holding the microphone. #shorts #animation #psychology #comedy",
+      "pinned_comment": "Does your voice do that weird involuntary goat-vibrato the second 8 people look at you in a meeting?",
+      "tags": ["shorts", "animation", "public speaking", "social anxiety", "evolutionary psychology", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "panic",
+          "expression": "wide_shock",
+          "sfx": "scratch",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "TOP HUMAN FEARS",
+            "bars": [
+              ["LITERAL DEATH", 68],
+              ["5-MIN SPEECH", 95]
+            ]
+          },
+          "line": "Ranking public speaking above literal death in national phobia surveys—meaning at a funeral, most people would rather be inside the coffin than reading the eulogy."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "buzz",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "EXILE ALARM",
+            "value": "100%",
+            "label": "40 EYEBALLS = PREDATORS!"
+          },
+          "line": "Forty pairs of silent eyeballs staring straight at Grug! In Pleistocene savanna, if whole tribe glare at you in silence, they bout to banish you to wolves!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "squint",
+          "sfx": "pop",
+          "visual": "equation",
+          "visual_data": {
+            "left": "3 SLIDES",
+            "op": "->",
+            "right": "ADRENALINE DUMP",
+            "result": "GOAT VIBRATO"
+          },
+          "line": "So your helpful nervous system helps you deliver a Q3 budget update by shutting off your saliva and shaking your knees like a wet Chihuahua."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "rimshot",
+          "visual": "pie_chart",
+          "visual_data": {
+            "title": "AUDIENCE BRAIN",
+            "slices": [
+              ["CHECKING PHONE", 65],
+              ["LUNCH PLANS", 33],
+              ["JUDGING YOU", 2]
+            ]
+          },
+          "line": "The hilarious tragedy is nobody in the room is even judging you—they're all panicking about when it's their turn to talk."
+        },
+        {
+          "speaker": "milo",
+          "pose": "shrug",
+          "expression": "smirk",
+          "sfx": "whoosh",
+          "visual": "radar",
+          "visual_data": {
+            "title": "PALM SWEAT",
+            "blip": "FLOOD WARNING"
+          },
+          "line": "Three hundred thousand years of tribal wiring explains why humans keep..."
+        }
+      ]
+    },
+    {
+      "id": "S270",
+      "chapter_id": 30,
+      "day": 90,
+      "slot": "19:30 EST",
+      "title": "300,000 Years Later: We're Still Just Apes With WiFi (Finale) #shorts",
+      "hook_badge": "SEASON 3 FINALE #9",
+      "palette": "slate_teal",
+      "description": "Same Paleolithic hardware, 5G fiber-optic chaos—and somehow we're still making it work. Happy Season 3 Finale! #shorts #animation #comedy #apewithwifi",
+      "pinned_comment": "Season 3 complete (270 Shorts)! Which caveman brain glitch across the series called you out the hardest?",
+      "tags": ["shorts", "animation", "ape with wifi", "season finale", "psychology", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "smirk",
+          "sfx": "ding",
+          "visual": "title_card",
+          "visual_data": {
+            "headline": "300,000 YEARS",
+            "sub": "Stone-Age hardware running 5G software"
+          },
+          "line": "Realizing after three hundred thousand years of human progress that you aren't broken—you're just an anxious savanna primate trying to survive push notifications and spreadsheet taxes."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "pop",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "GRUG EFFORT",
+            "value": "100%",
+            "label": "DOING BEST WITH 2 BUTTONS!"
+          },
+          "line": "Grug built to pick berries, pet friendly dog, and sit around fire with five friends—not remember eighty-four passwords with special symbol!"
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "$10B ALGORITHMS",
+            "right": "SELF-AWARE APE",
+            "winner": "right"
+          },
+          "line": "Every casino, checkout iPad, and outrage feed on Earth employs PhDs specifically to hijack your stone-age wiring—and spotting the trick breaks half the spell."
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "smirk",
+          "sfx": "rimshot",
+          "visual": "equation",
+          "visual_data": {
+            "left": "TOUCH GRASS",
+            "op": "+",
+            "right": "LAUGH AT SELF",
+            "result": "SANITY SAVED"
+          },
+          "line": "So cut yourself some slack when you say 'you too' to a waiter or open the fridge three times hoping new cheese spawned."
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "smirk",
+          "sfx": "whoosh",
+          "visual": "radar",
+          "visual_data": {
+            "title": "SEASON 3 WRAP",
+            "blip": "STILL SAPIENT-ISH"
+          },
+          "line": "Because sanity in the modern world genuinely starts the moment of..."
+        }
+      ]
+    }
+  ]
+}

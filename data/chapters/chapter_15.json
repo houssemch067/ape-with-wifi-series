@@ -1,0 +1,872 @@
+{
+  "chapter_id": 15,
+  "chapter_title": "AI, Crypto & Silicon Valley Hype Circus",
+  "full_episode": {
+    "ep_id": "EP15",
+    "youtube_title": "9 Silicon Valley 'Innovations' Making Life Worse (Animated)",
+    "thumbnail_headline": "AI TOOTHBRUSH?!",
+    "thumbnail_sub": "9 TECH HYPE LIES EXPOSED",
+    "thumbnail_pose": "mind_blown",
+    "intro_beats": [
+      {
+        "speaker": "milo",
+        "pose": "pointer",
+        "expression": "deadpan",
+        "sfx": "pop",
+        "visual": "title_card",
+        "visual_data": {
+          "headline": "TECH HYPE CIRCUS",
+          "sub": "Billion-dollar solutions to zero-dollar problems"
+        },
+        "line": "Welcome to Ape With WiFi, where today we celebrate Silicon Valley: a magical kingdom where geniuses raise four hundred million dollars to put Wi-Fi inside a toaster that bricks itself if AWS sneezes."
+      },
+      {
+        "speaker": "chadwick",
+        "pose": "smug_glasses",
+        "expression": "smirk",
+        "sfx": "kaching",
+        "visual": "price_tag",
+        "visual_data": {
+          "old": "$12 TOASTER",
+          "new": "$199 + SUB",
+          "caption": "NOW WITH QUANTUM CRUMB AI"
+        },
+        "line": "Bro, we're not selling toast—we're disrupting morning carbohydrate workflows via cloud-native neural browning!"
+      },
+      {
+        "speaker": "grug",
+        "pose": "caveman_buttons",
+        "expression": "angry",
+        "sfx": "buzz",
+        "visual": "brain_meter",
+        "visual_data": {
+          "title": "CAVE RAGE",
+          "value": "98%",
+          "label": "LIGHTBULB NEEDS PASSWORD"
+        },
+        "line": "Grug just want dark cave for sleep! Why ceiling torch demand sixteen-character symbol password and firmware patch?!"
+      },
+      {
+        "speaker": "chloe",
+        "pose": "skeptic_arms",
+        "expression": "deadpan",
+        "sfx": "ding",
+        "visual": "radar",
+        "visual_data": {
+          "title": "VAPORWARE RADAR",
+          "blip": "9 HYPE CRIMES"
+        },
+        "line": "Grab your charger cable, because your phone's at three percent and the restaurant menu is a broken QR link. Let's roll."
+      }
+    ],
+    "outro_beats": [
+      {
+        "speaker": "milo",
+        "pose": "coffee_stare",
+        "expression": "exhausted",
+        "sfx": "thud",
+        "visual": "receipt",
+        "visual_data": {
+          "title": "FUTURE TAX",
+          "items": [
+            ["AI Bristles", "$89"],
+            ["Dead Ape JPG", "$4,200"],
+            ["Pod Bus Fare", "$34"]
+          ],
+          "total": "$4,323"
+        },
+        "line": "So there it is: nine breakthroughs proving modern tech isn't building flying cars—it's just putting paywalls and chatbots between you and basic furniture."
+      },
+      {
+        "speaker": "grug",
+        "pose": "panic",
+        "expression": "wide_shock",
+        "sfx": "slap",
+        "visual": "vs_card",
+        "visual_data": {
+          "left": "SMART HOME",
+          "right": "TWO SHARP ROCKS",
+          "winner": "right"
+        },
+        "line": "Two rocks never leak eighty million passwords or whisper in dark at two in morning! Grug cancelling Wi-Fi!"
+      },
+      {
+        "speaker": "milo",
+        "pose": "shrug",
+        "expression": "smirk",
+        "sfx": "ding",
+        "visual": "brain_meter",
+        "visual_data": {
+          "title": "HUMAN VERIFIED",
+          "value": "100%",
+          "label": "NO CAPTCHA REQUIRED"
+        },
+        "line": "Before you smash your router with a boulder, click subscribe. You don't even have to identify three blurry fire hydrants to prove you're human."
+      }
+    ],
+    "description": "Why does a $19 electric toothbrush need Bluetooth GPS access? Why do customer-service chatbots fight harder than Secret Service agents to keep you away from a real human? And how many times can Silicon Valley re-invent the city bus using RGB LEDs?\n\nIn Chapter 15 of Ape With WiFi, Milo, Grug, Chadwick, and Chloe roast 9 peak tech-bro absurdities—from Thanksgiving crypto crashes and gaslighting traffic-light CAPTCHAs to 2AM smart-speaker jump scares and hoodie-wearing CEO apology tours.\n\nSubscribe to @ApeWithWiFi for animated episodes & daily Shorts!\nTagline: 300,000-year-old cave brain. 5G problems.\n\n#animation #techsatire #comedy #ai #siliconvalley #apewithwifi",
+    "tags": [
+      "ape with wifi",
+      "silicon valley satire",
+      "ai hype comedy",
+      "crypto bro parody",
+      "smart home fails",
+      "animated commentary",
+      "captcha funny",
+      "chatbot rage",
+      "tech comedy",
+      "sam onella style"
+    ]
+  },
+  "shorts": [
+    {
+      "id": "S127",
+      "chapter_id": 15,
+      "day": 43,
+      "slot": "09:00 EST",
+      "title": "Why Does A $19 Toothbrush Need 'AI' And My GPS Location?! #shorts",
+      "hook_badge": "TECH CIRCUS #1",
+      "palette": "cobalt_tech",
+      "description": "Nothing needs machine learning less than nylon bristles scrubbing plaque off a half-asleep ape. Full episode on @ApeWithWiFi! #shorts #animation #ai #techcomedy",
+      "pinned_comment": "What is the most pointless 'AI-powered' normal object you've seen in a store lately?",
+      "tags": ["shorts", "animation", "ai hype", "smart toothbrush", "tech satire", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "mind_blown",
+          "expression": "wide_shock",
+          "sfx": "scratch",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "BRUSH-GPT PRO",
+            "header": "ALLOW GPS?",
+            "body": "Sign in to unlock Left Molar Mode."
+          },
+          "line": "Buying a nineteen-dollar electric toothbrush that suddenly demands your email, live GPS location, and Bluetooth pairing just to vibrate against your molars for two minutes."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "price_tag",
+          "visual_data": {
+            "old": "MOTOR + STICK",
+            "new": "AI DENTAL OS",
+            "caption": "+400% STOCK VALUATION"
+          },
+          "line": "It's not a vibrating plastic stick, Milo! Our proprietary plaque-LLM maps your gumline telemetry straight to the cloud for four-ninety-nine a month!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "squint",
+          "sfx": "pop",
+          "visual": "pie_chart",
+          "visual_data": {
+            "title": "INSIDE 'AI' BRUSH",
+            "slices": [
+              ["2009 IF-STATEMENT", 97],
+              ["DATA HARVESTING", 3]
+            ]
+          },
+          "line": "Under the hood it's literally one 'if timer equals two minutes, beep' loop from a 2006 microwave, wrapped in venture capital buzzwords."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "buzz",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "MORNING BRAIN",
+            "value": "4%",
+            "label": "MINT FOAM DRIPPING"
+          },
+          "line": "Grug standing naked at sink with mint foam on chin waiting for toothbrush terms-of-service screen to load!"
+        },
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "exhausted",
+          "sfx": "whoosh",
+          "visual": "funnel",
+          "visual_data": {
+            "title": "EVERY GADGET NOW",
+            "steps": [
+              "SLAP 'AI' ON BOX",
+              "FORCE APP LOGIN",
+              "SELL GUM DATA"
+            ]
+          },
+          "line": "Which is how one shiny hologram sticker on a pharmacy box tricks you into..."
+        }
+      ]
+    },
+    {
+      "id": "S128",
+      "chapter_id": 15,
+      "day": 43,
+      "slot": "14:00 EST",
+      "title": "Customer Service Chatbots Are Built To Break Your Spirit #shorts",
+      "hook_badge": "TECH CIRCUS #2",
+      "palette": "crimson_alert",
+      "description": "Typing 'REPRESENTATIVE' in all-caps 14 times while a smiley JPEG gaslights you about an FAQ page you already read. #shorts #animation #comedy #customerservice",
+      "pinned_comment": "What secret magic phrase do you type or scream to bypass customer-service bots?",
+      "tags": ["shorts", "animation", "chatbot", "customer service", "tech rage", "funny"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "panic",
+          "expression": "angry",
+          "sfx": "buzz",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "CHIPPY BOT :)",
+            "header": "I CAN HELP!",
+            "body": "Did you mean: Reset Password?"
+          },
+          "line": "Screaming 'SPEAK TO A HUMAN' into a customer-service chat window fourteen times while a cheerful cartoon paperclip traps you in an infinite FAQ purgatory."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "ding",
+          "visual": "funnel",
+          "visual_data": {
+            "title": "SUPPORT MOAT",
+            "steps": [
+              "USELESS FAQ LINK",
+              "FAKE 'SORRY!' LOOP",
+              "USER GIVES UP"
+            ]
+          },
+          "line": "Meet Chippy, our AI concierge! He deflects ninety-two percent of refund tickets simply by pretending not to understand English until you accept defeat!"
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "angry",
+          "sfx": "slap",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "BLOOD BOIL",
+            "value": "100%",
+            "label": "SMASHING ZERO KEY"
+          },
+          "line": "Airline double-charged Grug four hundred dollars, and robot ask if Grug tried clearing browser cookies! Grug eat router!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "rimshot",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "HIRING 3 HUMANS",
+            "right": "PSYCHOLOGICAL WARFARE BOT",
+            "winner": "right"
+          },
+          "line": "And the second it finally says 'transferring you to an agent,' it hangs up and asks you to rate Chippy five stars."
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "exhausted",
+          "sfx": "whoosh",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "45 MINS WASTED",
+            "points": [
+              ["0m", "Polite Hello"],
+              ["18m", "All-Caps Rage"],
+              ["45m", "Chat Closed"]
+            ]
+          },
+          "line": "So forty-five minutes later, your soul leaves your body and you're right back to..."
+        }
+      ]
+    },
+    {
+      "id": "S129",
+      "chapter_id": 15,
+      "day": 43,
+      "slot": "19:30 EST",
+      "title": "Crypto Bros Explaining An 84% Crash Over Thanksgiving Turkey #shorts",
+      "hook_badge": "TECH CIRCUS #3",
+      "palette": "amber_gold",
+      "description": "When your cousin loses his Honda Accord down payment on 'CumRocketInu' and calls it a healthy liquidity shakeout. #shorts #animation #crypto #comedy",
+      "pinned_comment": "Did anyone at your family dinner table ever try pitching a coin or NFT between courses?",
+      "tags": ["shorts", "animation", "crypto bro", "bitcoin crash", "family dinner", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "deadpan",
+          "sfx": "scratch",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "COUSIN'S PORTFOLIO",
+            "bars": [
+              ["NOV LAST YR", 100],
+              ["TODAY", 16]
+            ]
+          },
+          "line": "Watching your twenty-two-year-old cousin explain over Thanksgiving mashed potatoes how losing eighty-four percent of his life savings on 'HamsterMoonCoin' is actually bullish."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "manic",
+          "sfx": "kaching",
+          "visual": "equation",
+          "visual_data": {
+            "left": "-$14,000",
+            "op": "=",
+            "right": "TASTY DIP",
+            "result": "STILL EARLY BRO"
+          },
+          "line": "Aunt Linda, fiat currency is an illusion! The developer only rug-pulled the Discord server to shake out weak hands before phase two!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "squint",
+          "sfx": "pop",
+          "visual": "red_flag",
+          "visual_data": {
+            "title": "CEO BIO",
+            "quote": "\"Anonymous 16-year-old named ShadowWizard\""
+          },
+          "line": "You traded four thousand actual U.S. dollars for a pixelatedreceipt of a sunglasses chimp hosted on a deleted Dropbox link."
+        },
+        {
+          "speaker": "grug",
+          "pose": "shrug",
+          "expression": "wide_shock",
+          "sfx": "thud",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "MAGIC BEAN TOKEN",
+            "right": "SHINY ROCK",
+            "winner": "right"
+          },
+          "line": "At least when caveman get scammed for shiny rock, caveman still hold physical rock to throw at scammer!"
+        },
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "smirk",
+          "sfx": "whoosh",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "HOLIDAY CYCLE",
+            "points": [
+              ["Year 1", "Brags Lambo"],
+              ["Year 2", "Asks For Bus"],
+              ["Year 3", "New Coin!"]
+            ]
+          },
+          "line": "Yet somehow every single November, nobody can pass the gravy without..."
+        }
+      ]
+    },
+    {
+      "id": "S130",
+      "chapter_id": 15,
+      "day": 44,
+      "slot": "09:00 EST",
+      "title": "CAPTCHAs Gaslighting You Over 2 Pixels Of A Traffic Light #shorts",
+      "hook_badge": "TECH CIRCUS #4",
+      "palette": "violet_brain",
+      "description": "Nothing triggers an existential crisis faster than a robot telling you that you failed a test on being human. #shorts #animation #captcha #psychology",
+      "pinned_comment": "Do you click the tiny square with 2 pixels of the traffic light pole, or leave it blank?!",
+      "tags": ["shorts", "animation", "captcha", "relatable comedy", "overthinking", "tech"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "panic",
+          "expression": "wide_shock",
+          "sfx": "scratch",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "EXISTENTIAL DREAD",
+            "value": "99%",
+            "label": "2 PIXELS OF POLE?!"
+          },
+          "line": "Sweating like a bomb-disposal technician because a website asked you to click every square with a traffic light, and two blurry pixels of the metal bracket bleed into square B4."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "buzz",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "POLE = LIGHT",
+            "right": "BULB ONLY",
+            "winner": "left"
+          },
+          "line": "Is galvanized mounting pole part of spiritual essence of traffic light?! Grug click corner square! WRONG! Now bicycles fading in so slow!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "ding",
+          "visual": "equation",
+          "visual_data": {
+            "left": "ROBOT",
+            "op": "JUDGING",
+            "right": "HUMAN",
+            "result": "FREE AI LABOR"
+          },
+          "line": "You're literally begging a script for permission to pay your water bill while training a billionaire's self-driving car dataset for free."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "rimshot",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "RECAPTCHA",
+            "header": "TRY AGAIN",
+            "body": "Select all crosswalks from 1997."
+          },
+          "line": "Ooh, you hesitated for zero-point-four seconds on that moped handlebar! Clearly you're a Russian bot farm—enjoy nine grainy fire hydrants."
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "exhausted",
+          "sfx": "whoosh",
+          "visual": "radar",
+          "visual_data": {
+            "title": "AM I A TOASTER?",
+            "blip": "DOUBT RISING"
+          },
+          "line": "By attempt number four, you start questioning your own pulse while..."
+        }
+      ]
+    },
+    {
+      "id": "S131",
+      "chapter_id": 15,
+      "day": 44,
+      "slot": "14:00 EST",
+      "title": "When Your Smart Lightbulb Refuses To Turn Off Without Wi-Fi #shorts",
+      "hook_badge": "TECH CIRCUS #5",
+      "palette": "slate_teal",
+      "description": "In 1880 Thomas Edison mastered the wall switch. In 2026 your bedroom lamp needs a 400MB cloud patch at midnight. #shorts #animation #smarthome #comedy",
+      "pinned_comment": "What 'smart' appliance in your house is actually dumber than the 1995 version?",
+      "tags": ["shorts", "animation", "smart home", "wifi bulb", "tech fails", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "exhausted",
+          "sfx": "buzz",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "GLOW-BULB APP",
+            "header": "UPDATING 4%...",
+            "body": "Do not turn off bedroom lamp for 22m."
+          },
+          "line": "Lying in bed at midnight blinded by your own ceiling because your 'smart' lightbulb refuses to turn off until it downloads a forty-megabyte security patch from Shenzhen."
+        },
+        {
+          "speaker": "grug",
+          "pose": "panic",
+          "expression": "angry",
+          "sfx": "slap",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "PAIRING RITUAL",
+            "points": [
+              ["Step 1", "Flick 5x Fast"],
+              ["Step 2", "Strobe Disco"],
+              ["Step 3", "2.4GHz Error"]
+            ]
+          },
+          "line": "Manual say flick wall switch on-off-on five times to factory-reset bulb! Now bedroom flashing angry red rave strobe at midnight!"
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "$1 PLASTIC SWITCH",
+            "right": "CLOUD LAMP SAAS",
+            "winner": "left"
+          },
+          "line": "Sure, plastic wall switches worked flawlessly for a century, but could a wall switch force you to verify a two-factor code in your underwear?"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "pop",
+          "visual": "red_flag",
+          "visual_data": {
+            "title": "SERVER OUTAGE",
+            "quote": "\"Startup went bankrupt. Bulb bricked.\""
+          },
+          "line": "Congratulations, you turned turning off a lamp into an IT support ticket, so your only move is unscrewing hot glass with an oven mitt."
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "deadpan",
+          "sfx": "whoosh",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "SLEEP LOST",
+            "value": "47 MIN",
+            "label": "RETINAS FRIED"
+          },
+          "line": "Nothing makes you miss medieval candles quite like..."
+        }
+      ]
+    },
+    {
+      "id": "S132",
+      "chapter_id": 15,
+      "day": 44,
+      "slot": "19:30 EST",
+      "title": "QR-Code Restaurant Menus When Your Phone Is At 3% Battery #shorts",
+      "hook_badge": "TECH CIRCUS #6",
+      "palette": "crimson_alert",
+      "description": "Downloading a 48-megabyte unzoomable PDF over 1 bar of LTE just to find out burgers cost $24 without fries. #shorts #animation #restaurants #comedy",
+      "pinned_comment": "Are you Team Laminated Paper Menu forever, or do you actually like QR stickers?",
+      "tags": ["shorts", "animation", "qr code menu", "restaurant pet peeves", "comedy", "relatable"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "angry",
+          "sfx": "scratch",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "BATTERY 3%",
+            "header": "47MB MENU.PDF",
+            "body": "1 bar LTE. Fries sold separately."
+          },
+          "line": "Sitting down starving at a restaurant with three percent phone battery only for the waiter to point at a greasy, peeling QR sticker glued to the table."
+        },
+        {
+          "speaker": "grug",
+          "pose": "panic",
+          "expression": "wide_shock",
+          "sfx": "buzz",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "DINNER RACE",
+            "points": [
+              ["3%", "Scan Sticker"],
+              ["2%", "Cookie Popup"],
+              ["0%", "Black Screen"]
+            ]
+          },
+          "line": "Cell reception inside brick bistro zero bars! Grug pinching microscopic six-point tapas PDF before rectangle dies and Grug starves!"
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "receipt",
+          "visual_data": {
+            "title": "BISTRO QR PAY",
+            "items": [
+              ["Truffle Burger", "$26"],
+              ["Fries Extra", "$9"],
+              ["QR App Fee", "$2"]
+            ],
+            "total": "$37"
+          },
+          "line": "Paper menus are so 2019! Our dynamic web portal lets us surge-price guacamole at seven PM AND collect your email for taco spam!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "squint",
+          "sfx": "rimshot",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "DATE NIGHT CONVO",
+            "bars": [
+              ["ROMANCE", 8],
+              ["SCROLLING PDFS", 92]
+            ]
+          },
+          "line": "Nothing screams romantic ambiance like four adults hunching silently over glowing screens like they're filing quarterly taxes at Chili's."
+        },
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "exhausted",
+          "sfx": "whoosh",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "PAPER CARD",
+            "right": "DEAD PHONE",
+            "winner": "left"
+          },
+          "line": "And somehow every Friday night starts all over again with..."
+        }
+      ]
+    },
+    {
+      "id": "S133",
+      "chapter_id": 15,
+      "day": 45,
+      "slot": "09:00 EST",
+      "title": "Tech CEOs Wearing A Hoodie To Apologize For Leaking 80M Passwords #shorts",
+      "hook_badge": "TECH CIRCUS #7",
+      "palette": "emerald_money",
+      "description": "'We take your privacy seriously' — translated: we stored your Social Security number in an unencrypted Excel sheet named passwords_final.xls. #shorts #animation #tech #comedy",
+      "pinned_comment": "How many free '12-month credit monitoring' apology emails have you collected so far?",
+      "tags": ["shorts", "animation", "data breach", "tech ceo", "cybersecurity", "satire"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "deadpan",
+          "sfx": "pop",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "OOPS EMAIL",
+            "header": "WE CARE DEEPLY",
+            "body": "Your SSN is now on Telegram."
+          },
+          "line": "Waking up to an email saying 'We take your privacy very seriously,' which is corporate Latin for 'We stored eighty million Social Security numbers in a public Google Sheet.'"
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "ding",
+          "visual": "price_tag",
+          "visual_data": {
+            "old": "YOUR IDENTITY",
+            "new": "$1.42 CHECK",
+            "caption": "CLASS-ACTION PAYDAY!"
+          },
+          "line": "Look, I wore my humblest nine-hundred-dollar cashmere hoodie to Congress! Plus, here's a coupon for six months of free credit monitoring that auto-renews!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "angry",
+          "sfx": "slap",
+          "visual": "pie_chart",
+          "visual_data": {
+            "title": "SECURITY BUDGET",
+            "slices": [
+              ["LOBBY ESPRESSO", 94],
+              ["ENCRYPTION", 6]
+            ]
+          },
+          "line": "Funny how they forced you to add an uppercase symbol and a hieroglyph to your password, then saved the whole file on an intern's unlocked MacBook."
+        },
+        {
+          "speaker": "grug",
+          "pose": "panic",
+          "expression": "wide_shock",
+          "sfx": "buzz",
+          "visual": "radar",
+          "visual_data": {
+            "title": "DARK WEB STATUS",
+            "blip": "3 BOATS IN MINSK"
+          },
+          "line": "Now three strangers in Minsk opening jet-ski loans in Grug's name while billionaire get forty-million-dollar golden parachute!"
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "exhausted",
+          "sfx": "whoosh",
+          "visual": "funnel",
+          "visual_data": {
+            "title": "BREACH CYCLE",
+            "steps": [
+              "DEMAND REAL ID",
+              "LEAK EVERYTHING",
+              "NO CONSEQUENCES"
+            ]
+          },
+          "line": "And three months later, a completely different app celebrates Tuesday morning by..."
+        }
+      ]
+    },
+    {
+      "id": "S134",
+      "chapter_id": 15,
+      "day": 45,
+      "slot": "14:00 EST",
+      "title": "Smart Speakers Randomly Whispering At 2AM In A Pitch-Black Room #shorts",
+      "hook_badge": "TECH CIRCUS #8",
+      "palette": "violet_brain",
+      "description": "Dead silence at 2:14 AM and suddenly a glowing blue plastic puck announces 'SORRY, I DIDN'T CATCH THAT' at volume 9. #shorts #animation #alexa #horrorcomedy",
+      "pinned_comment": "Has a smart speaker ever gone off in an empty room and genuinely scared the life out of you?",
+      "tags": ["shorts", "animation", "smart speaker", "2am", "creepy tech", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "panic",
+          "expression": "wide_shock",
+          "sfx": "scratch",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "2:14 AM PUCK",
+            "header": "VOLUME 10/10",
+            "body": "SORRY, I DIDN'T CATCH THAT."
+          },
+          "line": "Dead asleep at two-fourteen AM in a pitch-black bedroom when your smart speaker's blue ring flares up and shouts, 'SORRY, I DIDN'T CATCH THAT' to an empty hallway."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "slap",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "HEART RATE",
+            "value": "195 BPM",
+            "label": "GHOST IN HOCKEY PUCK"
+          },
+          "line": "WHO TALKING TO GLOWING HOCKEY PUCK?! Grug grab bedside lamp like spear! Either demon in closet or wiretap glitching!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "pop",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "5-MIN EGG TIMER",
+            "right": "2AM PARANOIA",
+            "winner": "right"
+          },
+          "line": "Wild how it hears a ghost cough through drywall at two AM, yet when you yell 'STOP ALARM' from six inches away, it orders twelve gallons of ranch."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "pie_chart",
+          "visual_data": {
+            "title": "MIC UPTIME",
+            "slices": [
+              ["AD TARGETING", 95],
+              ["SETTING TIMERS", 5]
+            ]
+          },
+          "line": "Relax, it definitely only listens after the wake word! Unrelated, here's seventeen targeted ads for sleep-apnea pillows and exorcists."
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "exhausted",
+          "sfx": "whoosh",
+          "visual": "radar",
+          "visual_data": {
+            "title": "SLEEP SCHEDULE",
+            "blip": "TERMINATED"
+          },
+          "line": "You unplug it, plug it back in for kitchen pasta timers, and end up..."
+        }
+      ]
+    },
+    {
+      "id": "S135",
+      "chapter_id": 15,
+      "day": 45,
+      "slot": "19:30 EST",
+      "title": "Silicon Valley Re-Inents The City Bus Every 18 Months #shorts",
+      "hook_badge": "TECH CIRCUS #9",
+      "palette": "cobalt_tech",
+      "description": "'What if Autonomous AI Pods rode nose-to-tail along a fixed steel track on a schedule?' Bro... that is a train. #shorts #animation #siliconvalley #transit",
+      "pinned_comment": "What everyday 100-year-old invention has Silicon Valley tried to rebrand with 'Pods' or 'Loops'?",
+      "tags": ["shorts", "animation", "silicon valley", "trains", "tech bros", "satire"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "deadpan",
+          "sfx": "pop",
+          "visual": "title_card",
+          "visual_data": {
+            "headline": "BEHOLD: POD-LOOP",
+            "sub": "It's literally a 1904 subway with LEDs"
+          },
+          "line": "Watching tech billionaires unveil a revolutionary CGI 'autonomous multi-passenger Hyper-Pod network' every eighteen months only to accidentally re-invent the city bus from scratch."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "manic",
+          "sfx": "kaching",
+          "visual": "funnel",
+          "visual_data": {
+            "title": "DISRUPTION PITCH",
+            "steps": [
+              "SINGLE GAMING PODS",
+              "LINK PODS ON RAILS",
+              "CONGRATS: A TRAIN"
+            ]
+          },
+          "line": "Hear me out: we link twelve cyber-pods together on dedicated steel guideways with scheduled station stops so nobody gets stuck in traffic!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "squint",
+          "sfx": "rimshot",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "SUBWAY (1,200 PPL)",
+            "right": "RGB SEWER TUNNEL (4 PPL)",
+            "winner": "left"
+          },
+          "line": "Chadwick, that's a train. Except when you actually build yours, it's three sedans crawling thirty miles an hour through a gamer-lit storm drain."
+        },
+        {
+          "speaker": "grug",
+          "pose": "shrug",
+          "expression": "wide_shock",
+          "sfx": "thud",
+          "visual": "equation",
+          "visual_data": {
+            "left": "PUBLIC BUS",
+            "op": "+",
+            "right": "NEON STRIPS",
+            "result": "$2B STARTUP"
+          },
+          "line": "Tech chief terrified of sitting near regular villager on bus, so spend two billion clams inventing worse bus with subscription app!"
+        },
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "smirk",
+          "sfx": "whoosh",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "EVERY 18 MONTHS",
+            "points": [
+              ["M1", "3D Render"],
+              ["M9", "Tax Grants"],
+              ["M18", "New Render!"]
+            ]
+          },
+          "line": "Then the tunnel floods, the grant money vanishes, and we're right back to..."
+        }
+      ]
+    }
+  ]
+}

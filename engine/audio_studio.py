@@ -34,9 +34,19 @@ _LOADED_VOICES = {}
 def get_voice(speaker: str) -> PiperVoice:
     speaker = speaker if speaker in VOICE_PROFILES else "milo"
     if speaker not in _LOADED_VOICES:
-        model_path = os.path.join(VOICES_DIR, VOICE_PROFILES[speaker]["model"])
-        _LOADED_VOICES[speaker] = PiperVoice.load(model_path, use_cuda=False)
-        # Keep ONNX intra-op threads=1 when running 4 parallel worker processes
+        import onnxruntime as ort
+        _orig_so = ort.SessionOptions
+        def _single_thread_so():
+            so = _orig_so()
+            so.intra_op_num_threads = 1
+            so.inter_op_num_threads = 1
+            return so
+        ort.SessionOptions = _single_thread_so
+        try:
+            model_path = os.path.join(VOICES_DIR, VOICE_PROFILES[speaker]["model"])
+            _LOADED_VOICES[speaker] = PiperVoice.load(model_path, use_cuda=False)
+        finally:
+            ort.SessionOptions = _orig_so
     return _LOADED_VOICES[speaker]
 
 

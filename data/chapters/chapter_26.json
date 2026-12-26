@@ -1,0 +1,784 @@
+{
+  "chapter_id": 26,
+  "chapter_title": "Gaming, Gambling & Dopamine Loot-Box Traps",
+  "full_episode": {
+    "ep_id": "EP26",
+    "youtube_title": "9 Video Game & Dopamine Traps Hijacking Your Wallet (Animated)",
+    "thumbnail_headline": "RIGGED DOPAMINE?!",
+    "thumbnail_sub": "9 GAMING TRAPS EXPOSED",
+    "thumbnail_pose": "mind_blown",
+    "intro_beats": [
+      {
+        "speaker": "milo",
+        "pose": "coffee_stare",
+        "expression": "deadpan",
+        "sfx": "pop",
+        "visual": "title_card",
+        "visual_data": {
+          "headline": "DOPAMINE CASINOS",
+          "sub": "How video games hired Vegas psychologists"
+        },
+        "line": "Remember when buying a video game meant paying forty bucks once and actually owning the whole cartridge instead of financing virtual hats?"
+      },
+      {
+        "speaker": "grug",
+        "pose": "caveman_buttons",
+        "expression": "manic",
+        "sfx": "buzz",
+        "visual": "brain_meter",
+        "visual_data": {
+          "title": "LOOT CHEST GLOW",
+          "value": "99%",
+          "label": "SHINY PURPLE PIXELS!"
+        },
+        "line": "Golden chest make sparkly trumpet noise! Me trade rent money for glowing sword skin right now!"
+      },
+      {
+        "speaker": "chadwick",
+        "pose": "smug_glasses",
+        "expression": "smirk",
+        "sfx": "kaching",
+        "visual": "funnel",
+        "visual_data": {
+          "title": "MODERN GAMING",
+          "steps": ["FREE DOWNLOAD", "GEM PACKS", "EMPTY BANK"]
+        },
+        "line": "It is not gambling, bro, it is surprise mechanics. Buckle up for nine gaming traps turning your caveman brain into an ATM."
+      }
+    ],
+    "outro_beats": [
+      {
+        "speaker": "chloe",
+        "pose": "skeptic_arms",
+        "expression": "deadpan",
+        "sfx": "ding",
+        "visual": "bar_chart",
+        "visual_data": {
+          "title": "ACTUAL FUN LEVEL",
+          "bars": [["DAILY CHORES", 12], ["PLAYING FREE", 94]]
+        },
+        "line": "Once a game starts punishing you for taking a Tuesday off, you do not have a hobby—you have an unpaid internship with lasers."
+      },
+      {
+        "speaker": "milo",
+        "pose": "pointer",
+        "expression": "smirk",
+        "sfx": "pop",
+        "visual": "vs_card",
+        "visual_data": {
+          "left": "$70 LOOT BOX",
+          "right": "FREE SUBSCRIBE",
+          "winner": "right"
+        },
+        "line": "Save your gems and hit subscribe instead. Zero microtransactions, zero stick drift, and we never lock the punchline behind a battle pass."
+      }
+    ],
+    "description": "Why do modern video games, arcade claw machines, and mobile apps feel less like hobbies and more like Las Vegas slot machines? In Episode 26 of Ape With WiFi, Milo, Grug, Chadwick, and Chloe break down 9 gaming and dopamine traps—from fake gem currencies and battle-pass FOMO to rigged claw voltage counters and 2 AM ranked losing streaks. Subscribe for daily animated behavioral psychology comedy!",
+    "tags": [
+      "animation",
+      "gaming",
+      "psychology",
+      "comedy",
+      "microtransactions",
+      "dopamine",
+      "ape with wifi",
+      "video games",
+      "funny animation"
+    ]
+  },
+  "shorts": [
+    {
+      "id": "S226",
+      "chapter_id": 26,
+      "day": 76,
+      "slot": "09:00 EST",
+      "title": "Why Video Games Force You To Buy Fake 'Star Gems' #shorts",
+      "hook_badge": "GAMING TRAP #1",
+      "palette": "violet_brain",
+      "description": "Ever notice a skin costs 1,350 Gems, but they only sell packs of 1,100 or 2,200? That leftover balance is a deliberate casino math trap. #shorts #animation #gaming #psychology",
+      "pinned_comment": "What's the dumbest in-game item you ever spent real money on? Confess below!",
+      "tags": ["shorts", "animation", "gaming", "psychology", "money"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "squint",
+          "sfx": "pop",
+          "visual": "equation",
+          "visual_data": {
+            "left": "REAL $20",
+            "op": "->",
+            "right": "1,730 GEMS",
+            "result": "MATH BLINDNESS"
+          },
+          "line": "You never pay nineteen dollars directly for a digital cape because games force you through bizarre fake currencies designed to break your mental calculator."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "price_tag",
+          "visual_data": {
+            "old": "1,100 GEMS",
+            "new": "2,400 GEMS",
+            "caption": "SKIN COSTS 1,350 GEMS"
+          },
+          "line": "See bro, the dragon hat costs thirteen-fifty Moon Crystals, and we conveniently only sell packs of eleven hundred or twenty-four hundred!"
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "buzz",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "LEFTOVER GEMS",
+            "value": "94%",
+            "label": "MUST SPEND LEFTOVERS!"
+          },
+          "line": "Me have thousand crystals sitting wasted! Me buy one more small pack so crystals not lonely!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "ding",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "SPENDING AWARENESS",
+            "bars": [["REAL CASH", 88], ["FAKE GEMS", 19]]
+          },
+          "line": "Behavioral economists call it decoupling pain of payment, plus asymmetric bundle sizing guarantees unspent dust that baits your next purchase."
+        },
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "exhausted",
+          "sfx": "thud",
+          "visual": "receipt",
+          "visual_data": {
+            "title": "BANK STATEMENT",
+            "items": [["Gem Pack A", "$10"], ["Gem Pack B", "$20"], ["Leftover", "90 Gems"]],
+            "total": "$30"
+          },
+          "line": "That is why your checking account bleeds thirty bucks at a time while..."
+        }
+      ]
+    },
+    {
+      "id": "S227",
+      "chapter_id": 26,
+      "day": 76,
+      "slot": "14:00 EST",
+      "title": "How Battle Passes Turned Video Games Into Unpaid Shift Work #shorts",
+      "hook_badge": "GAMING TRAP #2",
+      "palette": "crimson_alert",
+      "description": "Paying $10 for the privilege of doing daily digital chores before a timer expires is peak modern psychology. #shorts #gaming #animation #funny",
+      "pinned_comment": "Have you ever logged into a game you didn't even feel like playing just to keep a daily streak alive?",
+      "tags": ["shorts", "animation", "gaming", "psychology", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "exhausted",
+          "sfx": "scratch",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "YOUR EVENING",
+            "points": [["5PM", "Finish Job"], ["6PM", "Game Chores"], ["11PM", "Exhausted"]]
+          },
+          "line": "Clocking out of your stressful eight-hour job just to clock into three hours of mandatory daily quests means your game quietly became your second boss."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "funnel",
+          "visual_data": {
+            "title": "BATTLE PASS",
+            "steps": ["PAY $10", "GRIND 90 DAYS", "OR LOSE IT ALL"]
+          },
+          "line": "You paid ten bucks for tier one hundred, champ! Miss four evenings and that neon helmet evaporates forever!"
+        },
+        {
+          "speaker": "grug",
+          "pose": "panic",
+          "expression": "wide_shock",
+          "sfx": "buzz",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "SEASON TIMER",
+            "header": "EXPIRES IN 2H!",
+            "body": "Crouch-jump 40 times in a bush now!"
+          },
+          "line": "Me hate bush quest! Me not having fun! Must finish bush quest or ten dollars die!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "pointer",
+          "expression": "deadpan",
+          "sfx": "ding",
+          "visual": "pie_chart",
+          "visual_data": {
+            "title": "BATTLE PASS FUEL",
+            "slices": [["LOSS AVERSION", 82], ["ACTUAL FUN", 18]]
+          },
+          "line": "It weaponizes sunk-cost fallacy and loss aversion—making you work to rescue rewards you already paid cash for."
+        },
+        {
+          "speaker": "milo",
+          "pose": "shrug",
+          "expression": "deadpan",
+          "sfx": "pop",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "REAL JOB",
+            "right": "DAILY QUESTS",
+            "winner": "left"
+          },
+          "line": "At least a real boss pays you instead of charging ten dollars before..."
+        }
+      ]
+    },
+    {
+      "id": "S228",
+      "chapter_id": 26,
+      "day": 76,
+      "slot": "19:30 EST",
+      "title": "Why 'I Can't End On A Loss' Keeps You Up Until 2:45 AM #shorts",
+      "hook_badge": "GAMING TRAP #3",
+      "palette": "cobalt_tech",
+      "description": "One win at 11 PM turns into a 7-game losing streak by 2:45 AM thanks to casino tilt psychology. #shorts #gaming #animation #psychology",
+      "pinned_comment": "What's the latest you've ever stayed awake saying 'just one win before bed'?",
+      "tags": ["shorts", "gaming", "animation", "psychology", "relatable"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "panic",
+          "expression": "manic",
+          "sfx": "buzz",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "RANKED SPIRAL",
+            "points": [["11PM", "1 More Game"], ["1AM", "Down 5 Wins"], ["3AM", "Goblin Mode"]]
+          },
+          "line": "Whispering 'I cannot end the night on a loss' at eleven-thirty PM is a legally binding contract to destroy tomorrow morning."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "angry",
+          "sfx": "slap",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "TILT RAGE",
+            "value": "98%",
+            "label": "TEAMMATES FAULT!"
+          },
+          "line": "Last match stolen by lag! Queue again immediately while eyes dry and hands shaking!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "ding",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "REACTION SPEED",
+            "bars": [["RESTED 9PM", 92], ["ANGRY 2:30AM", 24]]
+          },
+          "line": "Sleep deprivation tanks prefrontal reaction time while cortisol triggers poker tilt, meaning every angry rematch lowers your odds even further."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "pop",
+          "visual": "radar",
+          "visual_data": {
+            "title": "MATCHMAKING AI",
+            "blip": "CHURN RISK 0%"
+          },
+          "line": "And our engagement matchmaking feeds you one pity victory right before you quit so you stay hooked!"
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "exhausted",
+          "sfx": "thud",
+          "visual": "equation",
+          "visual_data": {
+            "left": "TIRED EGO",
+            "op": "+",
+            "right": "REMATCH",
+            "result": "3 HOURS SLEEP"
+          },
+          "line": "Which guarantees tomorrow night you sit right back down at your desk..."
+        }
+      ]
+    },
+    {
+      "id": "S229",
+      "chapter_id": 26,
+      "day": 77,
+      "slot": "09:00 EST",
+      "title": "Why Mobile Game Ads Play Deliberately Bad Moves To Trigger You #shorts",
+      "hook_badge": "GAMING TRAP #4",
+      "palette": "amber_gold",
+      "description": "Those mobile ads where the player fails a toddler-level puzzle aren't incompetence—they're precision rage-bait. #shorts #animation #marketing #funny",
+      "pinned_comment": "Be honest: have you ever downloaded one of those fake pin-pulling ads just to prove you're smarter than the ad?",
+      "tags": ["shorts", "animation", "marketing", "gaming", "funny"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "mind_blown",
+          "expression": "angry",
+          "sfx": "scratch",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "MOBILE AD",
+            "header": "99% FAIL THIS!",
+            "body": "Player dumps lava directly on king"
+          },
+          "line": "Watching a mobile game ad where the player pulls the lava pin onto a cartoon king instead of the treasure triggers pure caveman fury."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "angry",
+          "sfx": "buzz",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "SUPERIORITY ITCH",
+            "value": "100%",
+            "label": "ME SMARTER THAN AD!"
+          },
+          "line": "Blue number ten smaller than red number fifty! Let Grug download app and show dummy how math work!"
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "FAKE PUZZLE AD",
+            "right": "BORING FARM CLONE",
+            "winner": "right"
+          },
+          "line": "Gotcha! Once you install it, the puzzle disappears after level two and becomes a pay-to-wait timer city!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "pointer",
+          "expression": "deadpan",
+          "sfx": "ding",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "AD CLICK RATE",
+            "bars": [["PRO GAMEPLAY", 14], ["DUMB MISTAKE", 91]]
+          },
+          "line": "It exploits the Zeigarnik frustration loop—watching a botched easy puzzle creates mental tension your brain begs to correct."
+        },
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "deadpan",
+          "sfx": "rimshot",
+          "visual": "red_flag",
+          "visual_data": {
+            "title": "EGO BAIT",
+            "quote": "\"Only IQ 140 can pass level 1!\""
+          },
+          "line": "So the dumber you think the ad is, the harder you fall when..."
+        }
+      ]
+    },
+    {
+      "id": "S230",
+      "chapter_id": 26,
+      "day": 77,
+      "slot": "14:00 EST",
+      "title": "The Dirty Secret Inside Arcade Claw Machine Manuals #shorts",
+      "hook_badge": "GAMING TRAP #5",
+      "palette": "crimson_alert",
+      "description": "Your claw aim wasn't off—the owner literally programmed the voltage payout counter inside the cabinet menu. #shorts #animation #scams #psychology",
+      "pinned_comment": "How much money have arcade claw machines stolen from your childhood?",
+      "tags": ["shorts", "animation", "scams", "arcade", "funny"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "wide_shock",
+          "sfx": "scratch",
+          "visual": "radar",
+          "visual_data": {
+            "title": "CLAW GRIP FORCE",
+            "blip": "VOLTAGE: 12%"
+          },
+          "line": "Blaming your aim when an arcade claw drops a plush Pikachu three inches from the chute ignores the circuit board hiding behind the coin door."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "receipt",
+          "visual_data": {
+            "title": "OWNER MENU",
+            "items": [["Plush Cost", "$3"], ["Target Profit", "$24"], ["Full Grip", "1 in 18"]],
+            "total": "RIGGED"
+          },
+          "line": "Page nine of the operator manual lets me set weak-voltage noodle fingers until eighteen suckers feed in twenty-four bucks!"
+        },
+        {
+          "speaker": "grug",
+          "pose": "panic",
+          "expression": "manic",
+          "sfx": "buzz",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "NEAR-MISS HYPE",
+            "value": "96%",
+            "label": "IT ALMOST FELL IN!"
+          },
+          "line": "Bear lifted whole way up before dropping! That mean next dollar definitely win!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "ding",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "DOPAMINE SPIKE",
+            "bars": [["CLEAN MISS", 20], ["FAKE NEAR-MISS", 93]]
+          },
+          "line": "Machines briefly pulse pickup voltage then drop to carry voltage mid-air, manufacturing a slot-machine near-miss effect that doubles repeat plays."
+        },
+        {
+          "speaker": "milo",
+          "pose": "shrug",
+          "expression": "smirk",
+          "sfx": "thud",
+          "visual": "price_tag",
+          "visual_data": {
+            "old": "$4 BEAR",
+            "new": "$32 IN TOKENS",
+            "caption": "SKILL ISSUE? NOPE."
+          },
+          "line": "You could just buy four bears online, yet your ego keeps swearing against..."
+        }
+      ]
+    },
+    {
+      "id": "S231",
+      "chapter_id": 26,
+      "day": 77,
+      "slot": "19:30 EST",
+      "title": "Why Pre-Ordering Digital Video Games Makes Zero Mathematical Sense #shorts",
+      "hook_badge": "GAMING TRAP #6",
+      "palette": "emerald_money",
+      "description": "Pre-ordering made sense when GameStop had 14 plastic discs. Today you're paying $90 early to beta-test an unlimited download file. #shorts #gaming #animation",
+      "pinned_comment": "Which broken game release permanently cured you of pre-ordering?",
+      "tags": ["shorts", "gaming", "animation", "money", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "skeptic_arms",
+          "expression": "squint",
+          "sfx": "pop",
+          "visual": "equation",
+          "visual_data": {
+            "left": "INFINITE FILES",
+            "op": "+",
+            "right": "PRE-ORDER",
+            "result": "WHY THOUGH?"
+          },
+          "line": "Handing a billion-dollar studio ninety bucks six months early to reserve a digital download file is like camping overnight so Netflix does not run out of pixels."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "whoosh",
+          "visual": "title_card",
+          "visual_data": {
+            "headline": "CINEMATIC TRAILER!",
+            "sub": "(Zero actual gameplay shown)"
+          },
+          "line": "Slow-motion trailer have epic choir music and shiny pre-order golden horse! Take Grug money now!"
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "receipt",
+          "visual_data": {
+            "title": "DELUXE EDITION",
+            "items": [["Broken Launch", "$70"], ["3-Day Beta Bug", "$20"], ["Day-1 Patch", "110 GB"]],
+            "total": "$90"
+          },
+          "line": "Pay twenty dollars extra for early access, bro—which just means unpaid bug-testing while characters fall through the floor!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "pointer",
+          "expression": "deadpan",
+          "sfx": "ding",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "PATIENT GAMER",
+            "points": [["Day 1", "$90 Broken"], ["Month 4", "Patched"], ["Month 6", "$29 Sale"]]
+          },
+          "line": "Artificial pre-order bonuses manufacture fake scarcity on infinite goods, locking in revenue before independent reviews even drop."
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "deadpan",
+          "sfx": "rimshot",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "DAY-1 VICTIM",
+            "right": "6-MONTH SALE",
+            "winner": "right"
+          },
+          "line": "Yet one hype trailer later, millions of us forget every broken launch and start..."
+        }
+      ]
+    },
+    {
+      "id": "S232",
+      "chapter_id": 26,
+      "day": 78,
+      "slot": "09:00 EST",
+      "title": "How One $2.50 Digital Horse Armor Ruined Gaming Forever #shorts",
+      "hook_badge": "GAMING TRAP #7",
+      "palette": "slate_teal",
+      "description": "In 2006 gamers rioted over $2.50 Oblivion horse armor. Today people calmly pay $45 for a glowing blue knife pixel. #shorts #gaming #history #animation",
+      "pinned_comment": "Do you remember when skins were unlocked by beating hard levels instead of entering a credit card?",
+      "tags": ["shorts", "gaming", "history", "animation", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "wide_shock",
+          "sfx": "pop",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "SLIPPERY SLOPE",
+            "points": [["2006", "$2.50 Riot"], ["2016", "Loot Boxes"], ["Today", "$65 Knife"]]
+          },
+          "line": "Back in two thousand six, the entire internet rioted because a studio dared to charge two dollars and fifty cents for shiny golden horse armor."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "HORSE ARMOR SALES",
+            "bars": [["ANGRY POSTS", 95], ["STILL BOUGHT IT", 99]]
+          },
+          "line": "Everyone booed on forums, bro, and then quietly bought millions of copies anyway—teaching every executive on Earth a magical lesson!"
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "buzz",
+          "visual": "price_tag",
+          "visual_data": {
+            "old": "UNLOCK BY SKILL",
+            "new": "$39.99 BUNDLE",
+            "caption": "DEFAULT SKIN = POOR!"
+          },
+          "line": "Lobby kids laugh at Grug default gray jacket! Grug buy forty-dollar neon banana suit for respect!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "ding",
+          "visual": "pie_chart",
+          "visual_data": {
+            "title": "INDUSTRY REVENUE",
+            "slices": [["MICRO-ITEMS", 78], ["FULL GAMES", 22]]
+          },
+          "line": "Shifting the Overton window via gradual price anchoring normalized digital cosmetics that cost zero marginal cents to duplicate."
+        },
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "exhausted",
+          "sfx": "thud",
+          "visual": "red_flag",
+          "visual_data": {
+            "title": "IT'S JUST COSMETIC",
+            "quote": "Famous last words of 2006"
+          },
+          "line": "All because nobody realized where that innocent little pony outfit would end up..."
+        }
+      ]
+    },
+    {
+      "id": "S233",
+      "chapter_id": 26,
+      "day": 78,
+      "slot": "14:00 EST",
+      "title": "Skipping Every Tutorial Popup Then Blaming The Game #shorts",
+      "hook_badge": "GAMING TRAP #8",
+      "palette": "amber_gold",
+      "description": "Mash 'A' through 4 paragraphs of instructions in 0.3 seconds, wander into a wall for 25 minutes, call the game trash. Universal human ritual. #shorts #gaming #funny",
+      "pinned_comment": "Are you a patient tutorial reader or a mash-skip-and-figure-it-out chaos player?",
+      "tags": ["shorts", "gaming", "funny", "animation", "relatable"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "shrug",
+          "expression": "smirk",
+          "sfx": "whoosh",
+          "visual": "funnel",
+          "visual_data": {
+            "title": "GAMER BRAIN",
+            "steps": ["SKIP TUTORIAL", "GET STUCK", "BLAME DEVS"]
+          },
+          "line": "Nothing humbles human intelligence faster than mashing skip on a three-sentence tutorial popup and immediately getting trapped in the starting hallway for twenty minutes."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "angry",
+          "sfx": "slap",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "TUTORIAL BOX",
+            "header": "HOLD R2 + JUMP",
+            "body": "[Skipped in 0.08 seconds]"
+          },
+          "line": "Words block sword swinging! Grug close stupid reading box! Wait—why giant wooden door broken?!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "pointer",
+          "expression": "deadpan",
+          "sfx": "ding",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "ACTION BIAS",
+            "bars": [["READING 5 SEC", 8], ["FAILING 30 MIN", 96]]
+          },
+          "line": "Psychologists call it action bias mixed with overconfidence—your brain prefers thirty minutes of frantic button-mashing over four seconds of static reading."
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "deadpan",
+          "sfx": "pop",
+          "visual": "equation",
+          "visual_data": {
+            "left": "STUCK",
+            "op": "->",
+            "right": "YOUTUBE GUIDE",
+            "result": "PRESS R2, DUMMY"
+          },
+          "line": "So you sheepishly open a twelve-minute walkthrough video just to watch a teenager press the exact button you skipped."
+        },
+        {
+          "speaker": "grug",
+          "pose": "skeptic_arms",
+          "expression": "angry",
+          "sfx": "rimshot",
+          "visual": "red_flag",
+          "visual_data": {
+            "title": "GRUG REVIEW",
+            "quote": "\"Bad game design! Zero clues!\""
+          },
+          "line": "Terrible design! Game never told Grug anything—which proves..."
+        }
+      ]
+    },
+    {
+      "id": "S234",
+      "chapter_id": 26,
+      "day": 78,
+      "slot": "19:30 EST",
+      "title": "Why $75 Game Controllers Magically Drift Right After Warranty Ends #shorts",
+      "hook_badge": "GAMING TRAP #9",
+      "palette": "cobalt_tech",
+      "description": "Your 1998 console controller survived concrete drops, while modern $75 controllers walk your character off cliffs on their own. Here's the $0.40 part why. #shorts #gaming #tech #animation",
+      "pinned_comment": "How many controllers have you lost to the dreaded left-stick drift?",
+      "tags": ["shorts", "gaming", "tech", "animation", "scams"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "panic",
+          "expression": "wide_shock",
+          "sfx": "scratch",
+          "visual": "radar",
+          "visual_data": {
+            "title": "LEFT THUMBSTICK",
+            "blip": "WALKING OFF CLIFF"
+          },
+          "line": "Putting your seventy-five-dollar controller flat on the table and watching your character slowly Moonwalk off a cliff by himself feels like a poltergeist."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "angry",
+          "sfx": "slap",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "CAVEMAN REPAIR",
+            "value": "100%",
+            "label": "BLOW HARD INTO STICK!"
+          },
+          "line": "Grug blow air into plastic crack and press harder! Stick fixed for twelve seconds, then walk left again!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "pointer",
+          "expression": "deadpan",
+          "sfx": "ding",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "$0.40 CARBON WIPER",
+            "right": "MAGNETIC HALL SENSOR",
+            "winner": "right"
+          },
+          "line": "Most major controllers use cheap carbon-film potentiometers rated for just a few hundred hours of friction instead of wear-free magnetic Hall-effect sensors."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "receipt",
+          "visual_data": {
+            "title": "ACCESSORY PROFIT",
+            "items": [["Console Profit", "$5"], ["Controller #1", "$75"], ["Controller #3", "$75"]],
+            "total": "INFINITE $$$"
+          },
+          "line": "Why sell one indestructible controller when we can sell you a neon purple replacement every eleven months?!"
+        },
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "exhausted",
+          "sfx": "thud",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "WARRANTY CLOCK",
+            "points": [["Day 1", "Crisp"], ["Day 365", "Warranty Ends"], ["Day 367", "Drift"]]
+          },
+          "line": "Which explains why two days after your warranty expires, you end up..."
+        }
+      ]
+    }
+  ]
+}

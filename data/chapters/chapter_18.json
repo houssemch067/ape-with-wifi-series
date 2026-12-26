@@ -1,0 +1,889 @@
+{
+  "chapter_id": 18,
+  "chapter_title": "Status Symbols & Fake Luxury Lies",
+  "full_episode": {
+    "ep_id": "EP18",
+    "youtube_title": "9 Fake Luxury Status Symbols Tricking Broke People (Animated)",
+    "thumbnail_headline": "$700 FOR $28 VODKA?!",
+    "thumbnail_sub": "9 FAKE LUXURY LIES EXPOSED",
+    "thumbnail_pose": "smug_glasses",
+    "intro_beats": [
+      {
+        "speaker": "milo",
+        "pose": "pointer",
+        "expression": "deadpan",
+        "sfx": "pop",
+        "visual": "title_card",
+        "visual_data": {
+          "headline": "FAKE LUXURY 101",
+          "sub": "Going broke to impress strangers at traffic lights"
+        },
+        "line": "Welcome to Ape With WiFi, where today we study human peacocking: our species' noble tradition of financing nine-hundred-dollar cotton T-shirts so strangers at the airport think we own a yacht."
+      },
+      {
+        "speaker": "chadwick",
+        "pose": "smug_glasses",
+        "expression": "smirk",
+        "sfx": "kaching",
+        "visual": "price_tag",
+        "visual_data": {
+          "old": "$14 COTTON TEE",
+          "new": "$690 BILLBOARD",
+          "caption": "LOGO VISIBLE FROM ORBIT"
+        },
+        "line": "Milo, quiet down! If my belt buckle isn't a four-inch gold monogram, how will people at Cheesecake Factory know I'm behind on my car lease?!"
+      },
+      {
+        "speaker": "grug",
+        "pose": "caveman_buttons",
+        "expression": "manic",
+        "sfx": "buzz",
+        "visual": "brain_meter",
+        "visual_data": {
+          "title": "PEACOCK BRAIN",
+          "value": "99%",
+          "label": "SPARKLERS = TRIBE CHIEF!"
+        },
+        "line": "Waitress carry twenty-eight-dollar potato water with two birthday sparklers and trumpet song! Grug swipe credit card immediately!"
+      },
+      {
+        "speaker": "chloe",
+        "pose": "skeptic_arms",
+        "expression": "deadpan",
+        "sfx": "ding",
+        "visual": "radar",
+        "visual_data": {
+          "title": "FLEX RADAR",
+          "blip": "9 STATUS SCAMS"
+        },
+        "line": "From twenty-one-dollar celebrity sea-moss smoothies to fake plastic exhaust pipes, let's expose every status trap."
+      }
+    ],
+    "outro_beats": [
+      {
+        "speaker": "milo",
+        "pose": "coffee_stare",
+        "expression": "exhausted",
+        "sfx": "thud",
+        "visual": "receipt",
+        "visual_data": {
+          "title": "CLOUT INVOICE",
+          "items": [
+            ["Sea-Moss Shake", "$21"],
+            ["2 Sparklers", "$672"],
+            ["3 Watch Bribes", "$19,000"]
+          ],
+          "total": "$19,693"
+        },
+        "line": "So remember: actual billionaires dress like divorced math teachers, while half the luxury industry exists purely to tax our insecurity."
+      },
+      {
+        "speaker": "grug",
+        "pose": "shrug",
+        "expression": "smirk",
+        "sfx": "pop",
+        "visual": "vs_card",
+        "visual_data": {
+          "left": "$4M CONCRETE BOX",
+          "right": "COZY BLANKET COUCH",
+          "winner": "right"
+        },
+        "line": "Grug suddenly feel very rich sitting on soft lumpy sofa eating three-dollar banana smoothie!"
+      },
+      {
+        "speaker": "milo",
+        "pose": "pointer",
+        "expression": "smirk",
+        "sfx": "ding",
+        "visual": "vs_card",
+        "visual_data": {
+          "left": "WATCH WAITLIST",
+          "right": "SUBSCRIBE FREE",
+          "winner": "right"
+        },
+        "line": "And unlike a Swiss watch boutique, we won't make you buy three ugly bronze dress watches before letting you click subscribe."
+      }
+    ],
+    "description": "Why do broke flexers wear six-inch designer logos while actual billionaires wear plain gray hoodies? Why do modern SUVs glue fake chrome exhaust holes onto solid plastic bumpers? And why do luxury watch dealers demand a charcuterie board and $18,000 in 'purchase history' just to put your name on a clipboard?\n\nIn Chapter 18 of Ape With WiFi, Milo, Grug, Chadwick, and Chloe dismantle 9 absurd status symbols & fake luxury traps—from $21 celebrity sea-moss smoothies and $700 sparkler vodka to lifted suburban pavement-princess trucks and $4M concrete dentist-office mansions.\n\nSubscribe to @ApeWithWiFi for new animated episodes & daily Shorts!\nTagline: 300,000-year-old cave brain. 5G problems.\n\n#animation #luxurylies #statussymbols #comedy #personalfinance #apewithwifi",
+    "tags": [
+      "ape with wifi",
+      "fake luxury exposed",
+      "stealth wealth vs loud luxury",
+      "erewhon smoothie parody",
+      "bottle service scam",
+      "luxury watch waitlist",
+      "lifted trucks funny",
+      "behavioral economics",
+      "animated commentary",
+      "sam onella style"
+    ]
+  },
+  "shorts": [
+    {
+      "id": "S154",
+      "chapter_id": 18,
+      "day": 52,
+      "slot": "09:00 EST",
+      "title": "Why Giant Designer Logos Are Made For Broke People #shorts",
+      "hook_badge": "LUXURY LIE #1",
+      "palette": "amber_gold",
+      "description": "Paying $750 to become an unpaid walking highway billboard for a French conglomerate while the actual CEO wears an unbranded gray sweater. #shorts #animation #luxury #money",
+      "pinned_comment": "Have you noticed that the louder the logo on the chest, the higher the chance it was bought on 4 biweekly payments?",
+      "tags": ["shorts", "animation", "designer logos", "stealth wealth", "personal finance", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "deadpan",
+          "sfx": "pop",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "LOGO FONT SIZE",
+            "bars": [
+              ["NET WORTH $50M", 4],
+              ["CHECKING: $112", 98]
+            ]
+          },
+          "line": "Paying six hundred eighty dollars for a screen-printed cotton hoodie plastered in eight-inch luxury monograms so you can work as an unpaid walking highway billboard."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "price_tag",
+          "visual_data": {
+            "old": "FACTORY COST: $11",
+            "new": "$680 + KLARNA",
+            "caption": "ENTRY-LEVEL CLOUT TAX"
+          },
+          "line": "Bro, it's called aspirational drip! How else will people in Boarding Group Nine know I split my sweatshirt into four biweekly installments?!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "squint",
+          "sfx": "ding",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "LOUD MONOGRAMS",
+            "right": "ACTUAL BILLIONAIRES",
+            "winner": "right"
+          },
+          "line": "Meanwhile, luxury houses sell zero-logo cashmere to actual billionaires and print giant billboards specifically for customers desperate to look rich."
+        },
+        {
+          "speaker": "grug",
+          "pose": "shrug",
+          "expression": "wide_shock",
+          "sfx": "rimshot",
+          "visual": "equation",
+          "visual_data": {
+            "left": "YOU PAY THEM",
+            "op": "+",
+            "right": "WEAR THEIR AD",
+            "result": "REVERSE SPONSORSHIP"
+          },
+          "line": "Wait—usually company pay athlete millions to wear giant logo on chest, yet Grug pay company rent money to advertise for free?!"
+        },
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "smirk",
+          "sfx": "whoosh",
+          "visual": "funnel",
+          "visual_data": {
+            "title": "THE FLEX TRAP",
+            "steps": [
+              "CRAVE RICH STATUS",
+              "BUY LOUDEST LOGO",
+              "STAY ACTUALLY BROKE"
+            ]
+          },
+          "line": "It's the cleanest reverse-sponsorship hustle on Earth, and people line up daily..."
+        }
+      ]
+    },
+    {
+      "id": "S155",
+      "chapter_id": 18,
+      "day": 52,
+      "slot": "14:00 EST",
+      "title": "$21 Celebrity Wellness Smoothies Are Peak Brainrot #shorts",
+      "hook_badge": "LUXURY LIE #2",
+      "palette": "emerald_money",
+      "description": "Blending $1.80 of frozen strawberries with a decorative swirl of 'activated cosmic sea-moss' so influencers can photograph a plastic cup in traffic. #shorts #animation #smoothie #satire",
+      "pinned_comment": "What's the most outrageous price you've ever seen on a basic coffee, juice, or smoothie menu?",
+      "tags": ["shorts", "animation", "wellness", "erewhon parody", "overpriced", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "mind_blown",
+          "expression": "wide_shock",
+          "sfx": "scratch",
+          "visual": "receipt",
+          "visual_data": {
+            "title": "ORGANIC GROCER",
+            "items": [
+              ["3 Strawberries", "$9"],
+              ["Cloud Collagen", "$12"],
+              ["20% iPad Tip", "$4.20"]
+            ],
+            "total": "$25.20"
+          },
+          "line": "Spending twenty-one dollars plus tip on a celebrity-endorsed wellness smoothie because someone smeared blue algae paste on the inside of the cup like edible drywall mud."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "manic",
+          "sfx": "kaching",
+          "visual": "pie_chart",
+          "visual_data": {
+            "title": "CUP INGREDIENTS",
+            "slices": [
+              ["ALMOND MILK + BANANA", 93],
+              ["BUZZWORD DUST", 7]
+            ]
+          },
+          "line": "This isn't fruit juice, Milo! It's hyper-oxygenated Himalayan sea-moss colostrum harvested under a Pisces moon for cellular aura alignment!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "pop",
+          "visual": "equation",
+          "visual_data": {
+            "left": "$2 BANANA SHAKE",
+            "op": "+",
+            "right": "CELEB NAME",
+            "result": "$21 INSTAGRAM PROP"
+          },
+          "line": "Nobody buys it for nutrition; it's a twenty-one-dollar disposable handbag you hold in steering-wheel selfies before it melts."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "angry",
+          "sfx": "buzz",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "GUT REACTION",
+            "value": "99%",
+            "label": "POND SCUM RUMBLE"
+          },
+          "line": "Grug pay twenty-five clams for purple swamp shake and spend next forty minutes fighting for life in gas station restroom!"
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "exhausted",
+          "sfx": "whoosh",
+          "visual": "radar",
+          "visual_data": {
+            "title": "LA GROCERY LINE",
+            "blip": "40 INFLUENCERS DEEP"
+          },
+          "line": "Yet tomorrow at noon the sidewalk line wraps around the block with adults..."
+        }
+      ]
+    },
+    {
+      "id": "S156",
+      "chapter_id": 18,
+      "day": 52,
+      "slot": "19:30 EST",
+      "title": "Why Do Modern Cars Have Fake Plastic Exhaust Pipes?! #shorts",
+      "hook_badge": "LUXURY LIE #3",
+      "palette": "slate_teal",
+      "description": "Gluing two aggressive chrome trapezoids onto the rear bumper while the actual tiny rusty pea-shooter pipe points timidly at the asphalt underneath. #shorts #animation #cars #comedy",
+      "pinned_comment": "Once you spot fake blocked-off plastic exhaust rings in wintry traffic (zero steam coming out of them!), can you ever unsee it?",
+      "tags": ["shorts", "animation", "cars", "fake exhaust", "automotive", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "angry",
+          "sfx": "scratch",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "CHROME BUMPER HOLES",
+            "right": "TINY HIDDEN PEA-PIPE",
+            "winner": "right"
+          },
+          "line": "Sitting behind a sixty-thousand-dollar 'sport' crossover in winter traffic and noticing zero exhaust coming out of its giant chrome tailpipes because they're solid black plastic."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "ding",
+          "visual": "pie_chart",
+          "visual_data": {
+            "title": "'SPORT' PACKAGE",
+            "slices": [
+              ["FAKE PLASTIC VENTS", 92],
+              ["ACTUAL HORSEPOWER", 8]
+            ]
+          },
+          "line": "Hey, those clip-on chrome trapezoids scream racetrack aggression! Plus we pump fake V8 engine growls straight through your cabin stereo speakers!"
+        },
+        {
+          "speaker": "grug",
+          "pose": "panic",
+          "expression": "wide_shock",
+          "sfx": "thud",
+          "visual": "radar",
+          "visual_data": {
+            "title": "UNDER BUMPER",
+            "blip": "SAD BENT STRAW FOUND"
+          },
+          "line": "Grug crouch under shiny luxury wagon and spot real exhaust—tiny rusty elbow pipe pointing down at ground like sad garden hose!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "squint",
+          "sfx": "rimshot",
+          "visual": "equation",
+          "visual_data": {
+            "left": "FAKE POCKETS",
+            "op": "=",
+            "right": "FAKE TAILPIPES",
+            "result": "COSPLAY ENGINEERING"
+          },
+          "line": "Automakers really looked at fake sewn-shut pockets on women's jeans and thought, 'Let's do that to a two-ton machine.'"
+        },
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "deadpan",
+          "sfx": "whoosh",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "CANNOT UNSEE",
+            "value": "100%",
+            "label": "RUINED FOREVER"
+          },
+          "line": "And once you notice it once, every morning commute dooms you to..."
+        }
+      ]
+    },
+    {
+      "id": "S157",
+      "chapter_id": 18,
+      "day": 53,
+      "slot": "09:00 EST",
+      "title": "Freezing Outside A Half-Empty Nightclub Behind A Fake Velvet Rope #shorts",
+      "hook_badge": "LUXURY LIE #4",
+      "palette": "violet_brain",
+      "description": "The oldest caveman FOMO trick in the book: freeze 35 people on the sidewalk so passing cars think the empty room inside is legendary. #shorts #animation #nightlife #psychology",
+      "pinned_comment": "What was the exact moment you realized you were officially too old and tired for loud nightclubs?",
+      "tags": ["shorts", "animation", "nightclub", "bouncer", "fomo psychology", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "shrug",
+          "expression": "exhausted",
+          "sfx": "buzz",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "CLUB OCCUPANCY",
+            "bars": [
+              ["SIDEWALK LINE", 95],
+              ["INSIDE DANCEFLOOR", 14]
+            ]
+          },
+          "line": "Shivering on a freezing sidewalk for forty-five minutes behind a velvet rope while a bouncer with an unplugged earpiece pretends a half-empty nightclub is at capacity."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "funnel",
+          "visual_data": {
+            "title": "SCARCITY ENGINE",
+            "steps": [
+              "STALL 40 PPL OUTSIDE",
+              "PASSING UBERS THINK IT'S LIT",
+              "CHARGE $40 COVER"
+            ]
+          },
+          "line": "Rule one of nightlife, bro: nobody pays forty bucks to enter a room immediately! Freeze 'em outside so passing traffic smells exclusivity!"
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "pop",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "HERD FOMO",
+            "value": "96%",
+            "label": "MUST ENTER LOUD CAVE"
+          },
+          "line": "Big angry man with clipboard block cave entrance, so cave MUST contain magical treasure! Grug pay forty dollars!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "rimshot",
+          "visual": "receipt",
+          "visual_data": {
+            "title": "THE TREASURE INSIDE",
+            "items": [
+              ["Sticky Floor", "INCLUDED"],
+              ["115dB Pitbull", "NONSTOP"],
+              ["Warm Well Gin", "$22"]
+            ],
+            "total": "TINNITUS"
+          },
+          "line": "Then you finally get inside and it's eleven guys staring at their phones on sticky linoleum while the bathroom has no paper towels."
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "deadpan",
+          "sfx": "whoosh",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "SATURDAY NIGHT",
+            "points": [
+              ["11PM", "Hype"],
+              ["12AM", "Feet Numb"],
+              ["Next Sat", "Amnesia"]
+            ]
+          },
+          "line": "You leave at twelve-thirty craving taco-truck pajamas, yet next month friends talk you into..."
+        }
+      ]
+    },
+    {
+      "id": "S158",
+      "chapter_id": 18,
+      "day": 53,
+      "slot": "14:00 EST",
+      "title": "Fast-Fashion Micro-Trends Expiring Before Your Package Arrives #shorts",
+      "hook_badge": "LUXURY LIE #5",
+      "palette": "crimson_alert",
+      "description": "Ordering 'Coastal Tomato-Girl Mob-Wife Core' polyester on Tuesday only for TikTok to declare it cringe while your parcel is still over the Pacific. #shorts #animation #fastfashion #comedy",
+      "pinned_comment": "What is the most ridiculous '-core' or '-aesthetic' micro-trend name you've seen invented lately?",
+      "tags": ["shorts", "animation", "fast fashion", "microtrends", "tiktok trends", "satire"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "panic",
+          "expression": "wide_shock",
+          "sfx": "scratch",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "TREND LIFESPAN",
+            "points": [
+              ["Mon", "Viral Core"],
+              ["Thu", "Declared Cringe"],
+              ["Next Tue", "Parcel Lands"]
+            ]
+          },
+          "line": "Impulse-ordering a twelve-dollar 'pistachio mob-wife aesthetic' cardigan at midnight only for the internet to declare the entire micro-trend embarrassing six days before your package clears customs."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "manic",
+          "sfx": "kaching",
+          "visual": "funnel",
+          "visual_data": {
+            "title": "4-SEASON UPGRADE",
+            "steps": [
+              "52 MICRO-SEASONS / YR",
+              "99% FLAMMABLE PLASTIC",
+              "DISINTEGRATES IN WASH"
+            ]
+          },
+          "line": "Four fashion seasons wasn't profitable enough, so we drop nine thousand polyester garments every afternoon held together by static electricity and vibes!"
+        },
+        {
+          "speaker": "grug",
+          "pose": "panic",
+          "expression": "angry",
+          "sfx": "buzz",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "STATIC SHOCK",
+            "value": "4,000 V",
+            "label": "SWEATER SPARKS IN DARK"
+          },
+          "line": "Grug pull seven-dollar shirt over head and generate enough static lightning to jump-start chariot—then one wash shrink shirt to hamster size!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "squint",
+          "sfx": "pop",
+          "visual": "equation",
+          "visual_data": {
+            "left": "1 WEAR",
+            "op": "+",
+            "right": "400 YRS IN LANDFILL",
+            "result": "FOSSILIZED CRINGE"
+          },
+          "line": "Future archaeologists are gonna dig up four billion neon crochet vests that stayed trendy for forty-eight hours."
+        },
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "exhausted",
+          "sfx": "whoosh",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "FLASH SALE!",
+            "header": "85% OFF COUPON",
+            "body": "Spin the wheel for Free Shipping!"
+          },
+          "line": "Until a spinning coupon wheel hijacks your dopamine at midnight into..."
+        }
+      ]
+    },
+    {
+      "id": "S159",
+      "chapter_id": 18,
+      "day": 53,
+      "slot": "19:30 EST",
+      "title": "$92,000 Lifted Trucks That Only Haul Groceries From Costco #shorts",
+      "hook_badge": "LUXURY LIE #6",
+      "palette": "cobalt_tech",
+      "description": "14,000-pound towing capacity, snorkel intake, and chrome mud wheels—exclusively deployed to crawl over suburban Panera Bread speed bumps at 2 mph. #shorts #animation #trucks #comedy",
+      "pinned_comment": "Be honest: do those 50,000-lumen LED truck headlights sit at the EXACT height of your sedan's rearview mirror?",
+      "tags": ["shorts", "animation", "lifted trucks", "pavement princess", "cars", "satire"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "deadpan",
+          "sfx": "pop",
+          "visual": "pie_chart",
+          "visual_data": {
+            "title": "TRUCK BED CARGO",
+            "slices": [
+              ["PURE SUBURBAN AIR", 98],
+              ["1 BAG OF MULCH (2023)", 2]
+            ]
+          },
+          "line": "Financing a ninety-two-thousand-dollar lifted pickup truck at eleven percent APR just to creep diagonally over a Target parking-lot speed bump at two miles an hour."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "receipt",
+          "visual_data": {
+            "title": "RANCH KING 3500",
+            "items": [
+              ["84-Mo Payment", "$1,480"],
+              ["Chrome Rims", "$4,200"],
+              ["Dirt Touched", "0.0g"]
+            ],
+            "total": "11 MPG"
+          },
+          "line": "Look, I'm an assistant regional accountant, so naturally I need fourteen thousand pounds of diesel towing torque for my Sunday sparkling-water run!"
+        },
+        {
+          "speaker": "grug",
+          "pose": "panic",
+          "expression": "angry",
+          "sfx": "buzz",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "RETINA BURN",
+            "value": "90,000 LM",
+            "label": "X-RAYED AT RED LIGHT"
+          },
+          "line": "Hood taller than six-foot caveman AND dual LED sun-cannons aimed straight into Grug's Honda Civic mirrors like portable nuclear sunrise!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "squint",
+          "sfx": "rimshot",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "1996 RUSTY RANGER",
+            "right": "$92K PAVEMENT PRINCESS",
+            "winner": "left"
+          },
+          "line": "Actual contractors drive dented 2004 vans while that immaculate six-foot bed panics if an autumn leaf scratches the waxed liner."
+        },
+        {
+          "speaker": "milo",
+          "pose": "shrug",
+          "expression": "smirk",
+          "sfx": "whoosh",
+          "visual": "radar",
+          "visual_data": {
+            "title": "PARKING SPOTS USED",
+            "blip": "4 AT ONCE"
+          },
+          "line": "Nothing screams rugged frontier cowboy quite like..."
+        }
+      ]
+    },
+    {
+      "id": "S160",
+      "chapter_id": 18,
+      "day": 54,
+      "slot": "09:00 EST",
+      "title": "Paying $700 For A $28 Bottle Of Vodka Plus Two Sparklers #shorts",
+      "hook_badge": "LUXURY LIE #7",
+      "palette": "crimson_alert",
+      "description": "The greatest profit margin in human capitalism: $28 Costco vodka, $1.40 of warm cranberry juice, and two 15-cent fourth-of-July sparklers = $700 + mandatory 22% gratuity. #shorts #animation #bottleservice #money",
+      "pinned_comment": "What is the worst 'splitting the bill evenly' disaster you've ever witnessed on a night out?",
+      "tags": ["shorts", "animation", "bottle service", "nightlife", "money traps", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "mind_blown",
+          "expression": "wide_shock",
+          "sfx": "kaching",
+          "visual": "receipt",
+          "visual_data": {
+            "title": "VIP TABLE 4",
+            "items": [
+              ["$28 Vodka", "$700"],
+              ["Warm Cranberry", "INCL."],
+              ["Auto-Gratuity", "$168"]
+            ],
+            "total": "$868"
+          },
+          "line": "Paying seven hundred dollars plus automatic twenty-four percent gratuity so a nightclub can bring you one twenty-eight-dollar bottle of Costco vodka taped to two birthday sparklers."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "ding",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "CAVEMAN EGO",
+            "value": "100%",
+            "label": "SHINY FIRE STICK!"
+          },
+          "line": "DJ blow airhorn and flashing sign spell 'BIG SPENDER'! Whole dark cave look at Grug's table for six glorious seconds!"
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "pop",
+          "visual": "price_tag",
+          "visual_data": {
+            "old": "2 SPARKLERS: $0.30",
+            "new": "+$672 MARKUP",
+            "caption": "2,400% PROFIT MARGIN"
+          },
+          "line": "And look at the complimentary mixers—half a plastic carafe of lukewarm Ocean Spray and six melting ice cubes, basically making you money!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "rimshot",
+          "visual": "equation",
+          "visual_data": {
+            "left": "YOU POUR DRINKS",
+            "op": "+",
+            "right": "$168 TIP",
+            "result": "VIP SELF-CHECKOUT"
+          },
+          "line": "You literally paid a month's car payment to rent three feet of vinyl bench and mix your own vodka cranberries in the dark."
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "exhausted",
+          "sfx": "whoosh",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "VENMO 9:04 AM",
+            "header": "CHAD REQUESTED",
+            "body": "$217.00 for 'last night table bro'"
+          },
+          "line": "Then Sunday morning hits with a headache, a terrifying Venmo alert, and regret over..."
+        }
+      ]
+    },
+    {
+      "id": "S161",
+      "chapter_id": 18,
+      "day": 54,
+      "slot": "14:00 EST",
+      "title": "Luxury Watch Stores Making You Beg To Spend $12,000 #shorts",
+      "hook_badge": "LUXURY LIE #8",
+      "palette": "amber_gold",
+      "description": "Imagine walking into Best Buy to buy a TV and the salesman tells you to buy four unwanted toasters and bring him macarons for two years first. #shorts #animation #watches #luxury",
+      "pinned_comment": "Would you ever buy 3 unwanted items just to earn 'permission' to buy the thing you actually wanted?",
+      "tags": ["shorts", "animation", "luxury watches", "rolex waitlist", "sales psychology", "satire"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "shrug",
+          "expression": "wide_shock",
+          "sfx": "scratch",
+          "visual": "funnel",
+          "visual_data": {
+            "title": "BOUTIQUE HAZING",
+            "steps": [
+              "BEG TO SPEND $12,000",
+              "BUY 3 UNSOLD WATCHES",
+              "FAKE 3-YEAR WAITLIST"
+            ]
+          },
+          "line": "Walking into a Swiss watch boutique ready to spend twelve thousand dollars, only for a salesman in white gloves to say you haven't earned permission to buy one."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "receipt",
+          "visual_data": {
+            "title": "RELATIONSHIP HISTORY",
+            "items": [
+              ["2-Tone Lady Watch", "$8,400"],
+              ["Unsold Bronze", "$6,900"],
+              ["Waitlist Rank", "#412"]
+            ],
+            "total": "MAYBE 2029"
+          },
+          "line": "First we must build a relationship, monsieur! Purchase these three unpopular diamond dress watches nobody wants, and I'll pencil your name onto an imaginary iPad!"
+        },
+        {
+          "speaker": "grug",
+          "pose": "mind_blown",
+          "expression": "angry",
+          "sfx": "slap",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "$16 CASIO (+0.2s/MO)",
+            "right": "$14K MECHANICAL (-4s/DAY)",
+            "winner": "left"
+          },
+          "line": "Wait—Grug have to bribe shopkeeper with bakery macarons to buy clock that tell worse time than sixteen-dollar plastic Casio?!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "pop",
+          "visual": "red_flag",
+          "visual_data": {
+            "title": "SAFE IN BACK ROOM",
+            "quote": "\"42 watches sitting right behind the wall\""
+          },
+          "line": "They literally manufacture over a million watches a year; artificial rejection just hijacks rich guys' egos into chasing approval."
+        },
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "smirk",
+          "sfx": "whoosh",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "DIGNITY LEFT",
+            "value": "0%",
+            "label": "BRINGING SALESMAN COFFEE"
+          },
+          "line": "Nothing humbles human dignity faster than dressing in a suit and..."
+        }
+      ]
+    },
+    {
+      "id": "S162",
+      "chapter_id": 18,
+      "day": 54,
+      "slot": "19:30 EST",
+      "title": "Paying $4 Million To Live In An Empty Concrete Dentist Lobby #shorts",
+      "hook_badge": "LUXURY LIE #9",
+      "palette": "slate_teal",
+      "description": "When poor people own nothing in a gray room, it's called struggling; when celebrities own one $40,000 limestone rock in a gray echo chamber, it's 'Architectural Zen.' #shorts #animation #minimalism #comedy",
+      "pinned_comment": "Could you actually sleep in an echoing all-white museum house with zero curtains and a concrete sofa?",
+      "tags": ["shorts", "animation", "minimalism", "celebrity homes", "architecture satire", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "deadpan",
+          "sfx": "pop",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "$4M CELEB MANSION",
+            "right": "EMPTY MRI WAITING ROOM",
+            "winner": "right"
+          },
+          "line": "Dropping four million dollars on an ultra-minimalist celebrity mansion just to live inside a windowless poured-concrete echo chamber that looks like an orthodontist lobby during a foreclosure."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "receipt",
+          "visual_data": {
+            "title": "LIVING ROOM TOUR",
+            "items": [
+              ["1 Dead Branch", "$14,000"],
+              [" Gravel Sofa", "$38,000"],
+              ["Curtains / Rugs", "FORBIDDEN"]
+            ],
+            "total": "PURE ZEN"
+          },
+          "line": "It's brutalist serenity, Milo! Zero books, zero family photos—just one forty-thousand-dollar Belgian limestone bench shaped like a bruised kidney!"
+        },
+        {
+          "speaker": "grug",
+          "pose": "shrug",
+          "expression": "wide_shock",
+          "sfx": "thud",
+          "visual": "equation",
+          "visual_data": {
+            "left": "COLD GRAY WALLS",
+            "op": "+",
+            "right": "HARD ROCK CHAIR",
+            "result": "LITERAL NEOLITHIC CAVE"
+          },
+          "line": "Humanity spend three hundred thousand years escaping cold damp stone cave, only for billionaire to rebuild exact same cold stone cave without mammoth rug!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "squint",
+          "sfx": "rimshot",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "COUCH COMFORT",
+            "bars": [
+              ["$400 THRIFT SOFA", 96],
+              ["$38K CONCRETE SLAB", 3]
+            ]
+          },
+          "line": "Funny how owning two chairs in an unpainted room is called 'broke college guy' until you pay an interior designer six figures to delete your cushions."
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "smirk",
+          "sfx": "whoosh",
+          "visual": "radar",
+          "visual_data": {
+            "title": "ECHO LEVEL",
+            "blip": "CATHEDRAL REVERB"
+          },
+          "line": "Peak modern wealth is working eighty hours a week before..."
+        }
+      ]
+    }
+  ]
+}

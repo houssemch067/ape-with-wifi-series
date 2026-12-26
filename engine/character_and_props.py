@@ -649,6 +649,9 @@ def draw_character(
     ctx.restore()
 
 
+_GAG_BOIL_CACHE = {}
+
+
 def draw_visual_gag(
     ctx: cairo.Context,
     bx: float,
@@ -663,8 +666,39 @@ def draw_visual_gag(
 ):
     """
     Renders one of the 14 hand-drawn animated chalkboard/card gag diagrams!
-    Animates in smoothly with elastic overshoot during the first 6 frames (0.5s at 12fps) of every beat.
+    Uses a 3-drawing boil cache once the intro bounce settles (beat_local_frame >= 6).
     """
+    if beat_local_frame >= 6 and visual_type not in ("ipad_tip", "red_flag", "radar"):
+        boil_slot = frame_idx % 3
+        ckey = (int(bw), int(bh), visual_type, repr(vdata), palette_name, boil_slot)
+        gsurf = _GAG_BOIL_CACHE.get(ckey)
+        if gsurf is None:
+            if len(_GAG_BOIL_CACHE) > 18:
+                _GAG_BOIL_CACHE.clear()
+            margin = 20
+            gsurf = cairo.ImageSurface(cairo.FORMAT_ARGB32, int(bw) + margin * 2, int(bh) + margin * 2)
+            gctx = cairo.Context(gsurf)
+            _draw_visual_gag_impl(gctx, margin, margin, bw, bh, visual_type, vdata, palette_name, boil_slot, 6)
+            _GAG_BOIL_CACHE[ckey] = gsurf
+        ctx.set_source_surface(gsurf, bx - 20, by - 20)
+        ctx.paint()
+        return
+
+    _draw_visual_gag_impl(ctx, bx, by, bw, bh, visual_type, vdata, palette_name, frame_idx, beat_local_frame)
+
+
+def _draw_visual_gag_impl(
+    ctx: cairo.Context,
+    bx: float,
+    by: float,
+    bw: float,
+    bh: float,
+    visual_type: str,
+    vdata: dict,
+    palette_name: str,
+    frame_idx: int,
+    beat_local_frame: int,
+):
     boil = frame_idx
     pal = PALETTES.get(palette_name, PALETTES["slate_teal"])
     ac = pal["accent"]
@@ -960,6 +994,9 @@ def draw_visual_gag(
     ctx.restore()
 
 
+_CAPTION_SURFACE_CACHE = {}
+
+
 def draw_kinetic_captions(ctx: cairo.Context, w: int, h: int, words: list, cur_time: float, accent_rgb, accent2_rgb):
     """
     Renders high-retention word-by-word highlighted 3-4 word caption chunks
@@ -967,7 +1004,6 @@ def draw_kinetic_captions(ctx: cairo.Context, w: int, h: int, words: list, cur_t
     """
     if not words:
         return
-    # Group beat's words into chunks of 4 words
     chunk_size = 4
     chunks = [words[i : i + chunk_size] for i in range(0, len(words), chunk_size)]
     active_chunk = chunks[-1]
@@ -979,45 +1015,61 @@ def draw_kinetic_captions(ctx: cairo.Context, w: int, h: int, words: list, cur_t
     is_vertical = h > w
     cap_y = h - 300 if is_vertical else h - 108
     base_size = 54 if is_vertical else 42
+    strip_h = 140
+    strip_top = int(cap_y - strip_h * 0.5)
 
-    ctx.select_font_face("Liberation Sans", cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD)
-    ctx.set_font_size(base_size)
-    space_w = 26 if is_vertical else 22
+    active_flags = tuple(wd["start"] - 0.03 <= cur_time <= wd["end"] + 0.05 for wd in active_chunk)
+    word_texts = tuple(wd["word"].upper() for wd in active_chunk)
+    ckey = (w, is_vertical, word_texts, active_flags, accent2_rgb)
 
-    measured = []
-    total_w = 0.0
-    for wd in active_chunk:
-        txt = wd["word"].upper()
-        is_now = wd["start"] - 0.03 <= cur_time <= wd["end"] + 0.05
-        ww = ctx.text_extents(txt).width * (1.14 if is_now else 1.0)
-        measured.append((txt, ww, is_now))
-        total_w += ww
-    total_w += space_w * max(0, len(measured) - 1)
+    csurf = _CAPTION_SURFACE_CACHE.get(ckey)
+    if csurf is None:
+        if len(_CAPTION_SURFACE_CACHE) > 24:
+            _CAPTION_SURFACE_CACHE.clear()
+        csurf = cairo.ImageSurface(cairo.FORMAT_ARGB32, w, strip_h)
+        cctx = cairo.Context(csurf)
+        local_cy = strip_h * 0.5
 
-    max_cap_w = w - 110
-    scale_f = min(1.0, max_cap_w / max(1.0, total_w))
+        cctx.select_font_face("Liberation Sans", cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD)
+        cctx.set_font_size(base_size)
+        space_w = 26 if is_vertical else 22
 
-    pill_w = total_w * scale_f + 72
-    pill_h = (base_size * scale_f) + 42
-    rounded_rect(ctx, (w - pill_w) * 0.5, cap_y - pill_h * 0.5, pill_w, pill_h, 24)
-    ctx.set_source_rgba(0.03, 0.04, 0.06, 0.82)
-    ctx.fill()
+        measured = []
+        total_w = 0.0
+        for txt, is_now in zip(word_texts, active_flags):
+            ww = cctx.text_extents(txt).width * (1.14 if is_now else 1.0)
+            measured.append((txt, ww, is_now))
+            total_w += ww
+        total_w += space_w * max(0, len(measured) - 1)
 
-    cursor_x = (w - total_w * scale_f) * 0.5
-    for txt, ww, is_now in measured:
-        fsize = base_size * scale_f * (1.13 if is_now else 1.0)
-        col = accent2_rgb if is_now else (1.0, 1.0, 1.0)
-        word_cx = cursor_x + (ww * scale_f) * 0.5
-        draw_outlined_text(
-            ctx,
-            txt,
-            word_cx,
-            cap_y - (5 if is_now else 0),
-            fsize,
-            fill_rgb=col,
-            stroke_w=8.5 * scale_f,
-        )
-        cursor_x += (ww + space_w) * scale_f
+        max_cap_w = w - 110
+        scale_f = min(1.0, max_cap_w / max(1.0, total_w))
+
+        pill_w = total_w * scale_f + 72
+        pill_h = (base_size * scale_f) + 42
+        rounded_rect(cctx, (w - pill_w) * 0.5, local_cy - pill_h * 0.5, pill_w, pill_h, 24)
+        cctx.set_source_rgba(0.03, 0.04, 0.06, 0.82)
+        cctx.fill()
+
+        cursor_x = (w - total_w * scale_f) * 0.5
+        for txt, ww, is_now in measured:
+            fsize = base_size * scale_f * (1.13 if is_now else 1.0)
+            col = accent2_rgb if is_now else (1.0, 1.0, 1.0)
+            word_cx = cursor_x + (ww * scale_f) * 0.5
+            draw_outlined_text(
+                cctx,
+                txt,
+                word_cx,
+                local_cy - (5 if is_now else 0),
+                fsize,
+                fill_rgb=col,
+                stroke_w=8.5 * scale_f,
+            )
+            cursor_x += (ww + space_w) * scale_f
+        _CAPTION_SURFACE_CACHE[ckey] = csurf
+
+    ctx.set_source_surface(csurf, 0, strip_top)
+    ctx.paint()
 
 
 def render_scene_frame(

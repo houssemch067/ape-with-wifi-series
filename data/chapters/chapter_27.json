@@ -1,0 +1,871 @@
+{
+  "chapter_id": 27,
+  "chapter_title": "Medical, Dental & Insurance Kafkaesque Nightmares",
+  "full_episode": {
+    "ep_id": "EP27",
+    "youtube_title": "9 Medical & Insurance Nightmares We Pretend Are Normal (Animated)",
+    "thumbnail_headline": "$38 FOR TYLENOL?!",
+    "thumbnail_sub": "LUXURY BONE INSURANCE",
+    "thumbnail_pose": "panic",
+    "intro_beats": [
+      {
+        "speaker": "milo",
+        "pose": "coffee_stare",
+        "expression": "deadpan",
+        "sfx": "pop",
+        "visual": "title_card",
+        "visual_data": {
+          "headline": "HEALTHCARE KAFKA 101",
+          "sub": "Your skeleton is a paid expansion pack"
+        },
+        "line": "Welcome to Ape With WiFi, where today we explore a healthcare system designed by Franz Kafka and priced like a Las Vegas minibar."
+      },
+      {
+        "speaker": "chadwick",
+        "pose": "smug_glasses",
+        "expression": "smirk",
+        "sfx": "kaching",
+        "visual": "receipt",
+        "visual_data": {
+          "title": "ER WELCOME PACK",
+          "items": [
+            ["1 Advil", "$44"],
+            ["Crying Fee", "$89"],
+            ["Chair Rental", "$310"]
+          ],
+          "total": "$443"
+        },
+        "line": "Relax, Milo, your body is fully covered—except your eyeballs, your teeth, and whichever specific doctor walked past your curtain on a Tuesday."
+      },
+      {
+        "speaker": "grug",
+        "pose": "caveman_buttons",
+        "expression": "manic",
+        "sfx": "buzz",
+        "visual": "brain_meter",
+        "visual_data": {
+          "title": "MEDICAL STRATEGY",
+          "value": "97%",
+          "label": "RUB DIRT ON IT"
+        },
+        "line": "In Paleolithic cave, weird chest pain free! Now weird chest pain cost Honda Accord!"
+      },
+      {
+        "speaker": "chloe",
+        "pose": "skeptic_arms",
+        "expression": "deadpan",
+        "sfx": "ding",
+        "visual": "radar",
+        "visual_data": {
+          "title": "DEDUCTIBLE RADAR",
+          "blip": "WALLET FLATLINED"
+        },
+        "line": "Put on your paper hospital gown that ties in the nonexistent fourth dimension. Let's suffer."
+      }
+    ],
+    "outro_beats": [
+      {
+        "speaker": "milo",
+        "pose": "pointer",
+        "expression": "exhausted",
+        "sfx": "thud",
+        "visual": "pie_chart",
+        "visual_data": {
+          "title": "SURVIVAL PLAN",
+          "slices": [
+            ["DRINK WATER", 72],
+            ["DENIAL", 25],
+            ["INSURANCE", 3]
+          ]
+        },
+        "line": "So remember: stretch your spine, floss before the hygienist interrogates your soul, and pray your mysterious rib twinge never learns your billing address."
+      },
+      {
+        "speaker": "grug",
+        "pose": "panic",
+        "expression": "wide_shock",
+        "sfx": "slap",
+        "visual": "phone_alert",
+        "visual_data": {
+          "app": "BILLING PORTAL",
+          "header": "SURPRISE BILL",
+          "body": "You breathed out-of-network oxygen."
+        },
+        "line": "Grug eating raw garlic clove and hiding under blanket until deductible resets in January!"
+      },
+      {
+        "speaker": "milo",
+        "pose": "shrug",
+        "expression": "smirk",
+        "sfx": "ding",
+        "visual": "vs_card",
+        "visual_data": {
+          "left": "$60 COPAY",
+          "right": "SUBSCRIBE FREE",
+          "winner": "right"
+        },
+        "line": "Hit subscribe right now—we remain one hundred percent in-network, zero prior authorization required, and we will never vacuum your tongue while asking about your divorce."
+      }
+    ],
+    "description": "Why do dental hygienists ask deep philosophical questions while four metal hooks are parked inside your mouth? How did one hospital Tylenol reach $38? And who decided eyeballs and teeth are optional luxury DLC bones?\n\nIn Chapter 27 of Ape With WiFi, Milo, Grug, Chadwick, and Chloe dissect 9 absurd medical, dental, and insurance nightmares—from freezing half-naked on crinkly exam paper for 54 minutes and six-foot pharmacy receipts to existential eye-exam panic and seismograph doctor handwriting.\n\nSubscribe to @ApeWithWiFi for daily animated Shorts & full episodes!\nTagline: 300,000-year-old cave brain. 5G problems.\n\n#animation #comedy #healthcare #psychology #satire #apewithwifi",
+    "tags": [
+      "ape with wifi",
+      "medical bill comedy",
+      "dental hygienist jokes",
+      "health insurance satire",
+      "animated commentary",
+      "eye doctor test",
+      "doctor handwriting",
+      "funny animation",
+      "sam onella style",
+      "modern absurdity"
+    ]
+  },
+  "shorts": [
+    {
+      "id": "S235",
+      "chapter_id": 27,
+      "day": 79,
+      "slot": "09:00 EST",
+      "title": "Why Dental Hygienists Interrogate You With 4 Hooks In Your Mouth #shorts",
+      "hook_badge": "DENTAL WATERBOARD #1",
+      "palette": "slate_teal",
+      "description": "Nothing tests human communication like explaining your 5-year career plan in pure vowels while a tiny shop-vac drains your cheek. #shorts #animation #comedy #dentist",
+      "pinned_comment": "What's the most weirdly personal question a dental hygienist ever asked while their hands were inside your skull?",
+      "tags": ["shorts", "animation", "comedy", "dentist", "dental hygienist", "relatable"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "panic",
+          "expression": "wide_shock",
+          "sfx": "scratch",
+          "visual": "equation",
+          "visual_data": {
+            "left": "4 METAL HOOKS",
+            "op": "+",
+            "right": "SUCTION TUBE",
+            "result": "DEEP SMALL TALK"
+          },
+          "line": "A dental hygienist parking a vibrating steel pick and a miniature wet-vac inside your jaw is the exact second she asks, 'So, how's your relationship with your father?'"
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "buzz",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "CONSONANT ACCESS",
+            "value": "0%",
+            "label": "VOWEL GRUNT MODE"
+          },
+          "line": "Tongue pinned down like captured raccoon! Grug forced to explain tax bracket using only 'uh-huh' and panicked eyebrow Morse code!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "squint",
+          "sfx": "pop",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "TRANSLATION SKILL",
+            "bars": [
+              ["CIA DECODER", 35],
+              ["HYGIENIST", 100]
+            ]
+          },
+          "line": "The terrifying part is you gargle 'aaah-ghh-oooh,' and she nods like, 'Totally, Denver real estate is brutal right now.'"
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "rimshot",
+          "visual": "red_flag",
+          "visual_data": {
+            "title": "TRAP QUESTION",
+            "quote": "\"Have we been flossing daily?\""
+          },
+          "line": "Then she stabs your gums like Caesar and blames you because you started panic-flossing in the parking lot eleven minutes ago."
+        },
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "exhausted",
+          "sfx": "whoosh",
+          "visual": "radar",
+          "visual_data": {
+            "title": "DIGNITY LEVEL",
+            "blip": "SUCTIONED OUT"
+          },
+          "line": "Which means nothing humbles an adult mammal faster than enduring..."
+        }
+      ]
+    },
+    {
+      "id": "S236",
+      "chapter_id": 27,
+      "day": 79,
+      "slot": "14:00 EST",
+      "title": "Hospital Bills Charging $38 For One Tylenol And A Crying Fee #shorts",
+      "hook_badge": "MEDICAL ROBBERY #2",
+      "palette": "crimson_alert",
+      "description": "Ask for an itemized hospital bill once and discover oxygen, gravity, and holding your own baby all have separate SKU numbers. #shorts #animation #comedy #healthcare",
+      "pinned_comment": "What is the single most unhinged line item you've ever spotted on a hospital bill?",
+      "tags": ["shorts", "animation", "hospital bill", "healthcare comedy", "money", "satire"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "mind_blown",
+          "expression": "angry",
+          "sfx": "slap",
+          "visual": "receipt",
+          "visual_data": {
+            "title": "ITEMIZED ER BILL",
+            "items": [
+              ["1 Tylenol Pill", "$38"],
+              ["Skin-To-Skin", "$49"],
+              ["Brief Emotion", "$62"]
+            ],
+            "total": "$4,890"
+          },
+          "line": "Opening an itemized American hospital bill feels like reading a ransom note written by a cartel accountant who charges thirty-eight dollars for a single generic Tylenol."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "price_tag",
+          "visual_data": {
+            "old": "$0.04 PILL",
+            "new": "$38.00",
+            "caption": "TINY PAPER CUP INCLUDED"
+          },
+          "line": "Excuse me, that wasn't just acetaminophen—that was 'oral analgesic delivery,' plus forty-nine bucks for 'skin-to-skin contact' to hold the baby you literally just manufactured."
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "pop",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "RAW BILL",
+            "right": "ITEMIZED PDF",
+            "winner": "right"
+          },
+          "line": "Funny how the second you ask them to spell out what 'miscellaneous mucus logistics' means, nine hundred dollars magically evaporates."
+        },
+        {
+          "speaker": "grug",
+          "pose": "panic",
+          "expression": "wide_shock",
+          "sfx": "buzz",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "AMBULANCE CO",
+            "header": "$2,400 UBER",
+            "body": "Wee-woo siren surcharge applied."
+          },
+          "line": "If Grug break leg in traffic, do NOT call wee-woo wagon! Roll Grug into hatchback!"
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "deadpan",
+          "sfx": "thud",
+          "visual": "funnel",
+          "visual_data": {
+            "title": "ER PIPELINE",
+            "steps": [
+              "SPRAIN ANKLE",
+              "GET ICE PACK",
+              "SELL KIDNEY"
+            ]
+          },
+          "line": "Because your pulse always stops for three full seconds right after..."
+        }
+      ]
+    },
+    {
+      "id": "S237",
+      "chapter_id": 27,
+      "day": 79,
+      "slot": "19:30 EST",
+      "title": "Why Health Insurance Treats Eyes & Teeth Like Luxury DLC Bones #shorts",
+      "hook_badge": "LUXURY BONES #3",
+      "palette": "emerald_money",
+      "description": "Your health policy covers 206 bones, unless those bones are located in your face and used for eating food. #shorts #animation #comedy #insurance",
+      "pinned_comment": "If teeth and eyeballs aren't covered under 'health,' what planet did insurance executives evolve on?",
+      "tags": ["shorts", "animation", "health insurance", "luxury bones", "comedy", "satire"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "squint",
+          "sfx": "pop",
+          "visual": "pie_chart",
+          "visual_data": {
+            "title": "HUMAN BODY PLAN",
+            "slices": [
+              ["BASE TORSO", 82],
+              ["EYE DLC", 9],
+              ["TOOTH PASS", 9]
+            ]
+          },
+          "line": "Health insurance companies looking straight at the human skull and deciding that eyeballs and teeth aren't part of your health—they're optional luxury DLC bones."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "ipad_tip",
+          "visual_data": {
+            "title": "UPGRADE SKULL?",
+            "opt1": "CHEW FOOD",
+            "opt2": "SEE TREES",
+            "opt3": "BOTH +$95"
+          },
+          "line": "Look, your base subscription covers your spleen! If you want high-definition vision or chewing solid food without weeping, grab our Platinum Mouth Battle-Pass."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "angry",
+          "sfx": "slap",
+          "visual": "equation",
+          "visual_data": {
+            "left": "TOOTH INFECTION",
+            "op": "->",
+            "right": "BLOODSTREAM",
+            "result": "STILL NOT HEALTH?"
+          },
+          "line": "Mouth rocks attached directly to jawbone! Eyeballs plugged straight into brain! Why skull parts sold separately like Mattel action figure?!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "rimshot",
+          "visual": "price_tag",
+          "visual_data": {
+            "old": "$1,900 CROWN",
+            "new": "$1,850",
+            "caption": "DENTAL PLAN PAID $50!"
+          },
+          "line": "Even when you buy dental coverage, it isn't insurance—it's a glorified coupon that taps out halfway through one root canal."
+        },
+        {
+          "speaker": "milo",
+          "pose": "shrug",
+          "expression": "exhausted",
+          "sfx": "whoosh",
+          "visual": "radar",
+          "visual_data": {
+            "title": "LOGIC SCANNER",
+            "blip": "404 NOT FOUND"
+          },
+          "line": "Nothing makes less biological sense on Earth than witnessing..."
+        }
+      ]
+    },
+    {
+      "id": "S238",
+      "chapter_id": 27,
+      "day": 80,
+      "slot": "09:00 EST",
+      "title": "Arriving 15 Minutes Early Just To Freeze On Exam Paper For An Hour #shorts",
+      "hook_badge": "WAITING PURGATORY #4",
+      "palette": "amber_gold",
+      "description": "Show up 4 minutes late and they cancel your appointment; show up 15 minutes early and you live on butcher paper until winter. #shorts #animation #comedy #doctor",
+      "pinned_comment": "What do you actually look at for 48 minutes inside an exam room after memorizing the ear-canal poster?",
+      "tags": ["shorts", "animation", "doctor office", "waiting room", "relatable", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "deadpan",
+          "sfx": "scratch",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "9:00 AM CHECKUP",
+            "points": [
+              ["8:45", "Arrive Early"],
+              ["9:38", "Butcher Paper"],
+              ["10:14", "3-Min Visit"]
+            ]
+          },
+          "line": "Doctor's offices demanding you arrive fifteen minutes early just to abandon you half-naked on freezing crinkly deli paper for fifty-four uninterrupted minutes."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "ding",
+          "visual": "red_flag",
+          "visual_data": {
+            "title": "CLINIC LAW",
+            "quote": "\"4 minutes late = $75 no-show fee\""
+          },
+          "line": "Whoa, if you're three minutes late, you disrupted our sacred schedule! If we're an hour late, enjoy reading a laminated chart of human colon polyps."
+        },
+        {
+          "speaker": "grug",
+          "pose": "panic",
+          "expression": "manic",
+          "sfx": "buzz",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "PAPER CRINKLE",
+            "value": "114 dB",
+            "label": "THIGHS GLUED TO TABLE"
+          },
+          "line": "Room set to meat-locker temperature! Every time Grug shift left cheek, wax paper sound like thunderstorm in empty cathedral!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "squint",
+          "sfx": "pop",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "APPOINTMENT TIME",
+            "bars": [
+              ["SHIVERING", 94],
+              ["ACTUAL DOC", 6]
+            ]
+          },
+          "line": "And you don't dare check your phone because you know the doctor teleports through the door the exact millisecond you scratch yourself."
+        },
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "exhausted",
+          "sfx": "thud",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "YOUR SCHEDULE",
+            "right": "DELI PAPER",
+            "winner": "right"
+          },
+          "line": "Time physics completely collapse the moment you get trapped by..."
+        }
+      ]
+    },
+    {
+      "id": "S239",
+      "chapter_id": 27,
+      "day": 80,
+      "slot": "14:00 EST",
+      "title": "Buying One Tiny Cream And Getting A 6-Foot Pharmacy Receipt #shorts",
+      "hook_badge": "FOREST DESTROYER #5",
+      "palette": "cobalt_tech",
+      "description": "You went in for lip balm and walked out dragging a Dead Sea Scroll of expiring granola coupons. #shorts #animation #comedy #pharmacy",
+      "pinned_comment": "Has anyone in recorded human history actually used the 14 coupons on the bottom of a pharmacy receipt?",
+      "tags": ["shorts", "animation", "cvs receipt", "pharmacy", "comedy", "funny"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "mind_blown",
+          "expression": "wide_shock",
+          "sfx": "whoosh",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "LENGTH IN FEET",
+            "bars": [
+              ["YOUR HEIGHT", 58],
+              ["1 CHAPSTICK", 99]
+            ]
+          },
+          "line": "Buying one microscopic tube of hydrocortisone cream at the pharmacy and watching the register vomit out a thermal paper scroll longer than a adult Burmese python."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "wide_shock",
+          "sfx": "buzz",
+          "visual": "equation",
+          "visual_data": {
+            "left": "0.5 OZ TUBE",
+            "op": "=",
+            "right": "1 OAK TREE",
+            "result": "7-FOOT SCARF"
+          },
+          "line": "Printer still screaming! Cashier folding receipt like parachute! Grug now own two-dollar coupon for adult diapers expiring forty minutes ago!"
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "receipt",
+          "visual_data": {
+            "title": "SCROLL OF SAVINGS",
+            "items": [
+              ["Tiny Ointment", "$8"],
+              ["19 Coupons", "$0"],
+              ["Survey Begging", "4ft"]
+            ],
+            "total": "$8.64"
+          },
+          "line": "Hey, if you spend thirty-five dollars on off-brand pistachios before midnight Thursday, you unlock three percent ExtraBucks toward next month's allergy nasal spray."
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "rimshot",
+          "visual": "pie_chart",
+          "visual_data": {
+            "title": "RECEIPT FATE",
+            "slices": [
+              ["CAR FLOOR", 88],
+              ["TRASH CAN", 11],
+              ["REDEEMED", 1]
+            ]
+          },
+          "line": "Plus a stapled medical booklet warning you in size-three font that your lip balm might cause rare Victorian hallucinations."
+        },
+        {
+          "speaker": "milo",
+          "pose": "shrug",
+          "expression": "smirk",
+          "sfx": "pop",
+          "visual": "radar",
+          "visual_data": {
+            "title": "DEFORESTATION",
+            "blip": " AISLE FOUR"
+          },
+          "line": "Honestly, half the Amazon rainforest gets sacrificed every Tuesday just from..."
+        }
+      ]
+    },
+    {
+      "id": "S240",
+      "chapter_id": 27,
+      "day": 80,
+      "slot": "19:30 EST",
+      "title": "Eye Doctor 'Better 1 Or 2?' Panic When Both Look Identical #shorts",
+      "hook_badge": "OPTICAL PANIC #6",
+      "palette": "violet_brain",
+      "description": "One wrong guess on 'Number 1... or Number 2?' and you're stuck walking into doorframes at a 4-degree slant for two years. #shorts #animation #comedy #glasses",
+      "pinned_comment": "Do you panic-say 'uhhh, about the same?' or just gamble your eyesight on Number 2?",
+      "tags": ["shorts", "animation", "eye doctor", "glasses", "overthinking", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "panic",
+          "expression": "wide_shock",
+          "sfx": "scratch",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "LENS ONE",
+            "right": "LENS TWO",
+            "winner": "left"
+          },
+          "line": "Sitting behind that giant steampunk optometrist mask when the doctor flips a lens and asks, 'Better one... or two?' and both options look like the exact same smudge."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "buzz",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "TEST ANXIETY",
+            "value": "99%",
+            "label": "FEAR OF FAILING EYES"
+          },
+          "line": "Grug already asked 'can I see one again?' four times! Doctor sighing! Grug panic-blurt 'two!' and instantly ruin depth perception until 2028!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "squint",
+          "sfx": "pop",
+          "visual": "funnel",
+          "visual_data": {
+            "title": "BAD GUESS SPIRAL",
+            "steps": [
+              "FAKE CONFIDENCE",
+              "PAY $400 FRAMES",
+              "MIGRAINE CITY"
+            ]
+          },
+          "line": "Why does an eye exam feel like defusing a bomb where admitting they look identical makes you feel like you didn't study?"
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "slap",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "GLAUCOMA PUFF",
+            "header": "SNIPER READY",
+            "body": "Stare into the red barn. Do not blink."
+          },
+          "line": "Awesome, now rest your chin here and stare at a blurry hot-air balloon while we fire a surprise compressed-air cannon straight into your cornea."
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "exhausted",
+          "sfx": "thud",
+          "visual": "radar",
+          "visual_data": {
+            "title": "SWEAT OUTPUT",
+            "blip": "FOGGING LENSES"
+          },
+          "line": "No multiple-choice exam in college ever matched the sheer terror of..."
+        }
+      ]
+    },
+    {
+      "id": "S241",
+      "chapter_id": 27,
+      "day": 81,
+      "slot": "09:00 EST",
+      "title": "TikTok Y-Strap Neck-Cracking Videos vs Horrified Neurologists #shorts",
+      "hook_badge": "SPINE ROULETTE #7",
+      "palette": "crimson_alert",
+      "description": "ASMR fans hear a satisfying bubble-wrap pop; ER neurologists hear a vertebral artery filing its two-week notice. #shorts #animation #comedy #tiktok",
+      "pinned_comment": "Be honest: do those loud chiropractic crack videos relax you or make your entire spine retract like a turtle?",
+      "tags": ["shorts", "animation", "chiropractor", "tiktok", "asmr", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "mind_blown",
+          "expression": "wide_shock",
+          "sfx": "slap",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "TIKTOK CHIRO",
+            "right": "NEUROLOGIST",
+            "winner": "right"
+          },
+          "line": "Viral TikTok chiropractic videos where a guy wraps a seatbelt strap around someone's chin and yanks their skull like he's pull-starting a flooded lawnmower."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "pop",
+          "visual": "equation",
+          "visual_data": {
+            "left": "CLIP-ON MIC",
+            "op": "+",
+            "right": "GLOWSTICK SNAP",
+            "result": "14M VIEWS"
+          },
+          "line": "Bro, we taped an ASMR shotgun mic right to his carotid artery! Hear that crunchy celery sound? His chakras and third vertebra just left his body!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "angry",
+          "sfx": "buzz",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "ER NEUROLOGY",
+            "header": "PLEASE STOP",
+            "body": "Your neck is not dry glowstick pasta."
+          },
+          "line": "Meanwhile every stitched neurologist on the app is staring into the camera in silent trauma whispering, 'Please stop tug-of-warring your brainstem.'"
+        },
+        {
+          "speaker": "grug",
+          "pose": "panic",
+          "expression": "manic",
+          "sfx": "scratch",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "SURVIVAL CHECK",
+            "value": "50%",
+            "label": "WIGGLE TOES FAST"
+          },
+          "line": "Patient lay completely motionless on table for six seconds blinking like rebooted router while comments say 'omg need this so bad'!"
+        },
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "deadpan",
+          "sfx": "whoosh",
+          "visual": "radar",
+          "visual_data": {
+            "title": "ARTERY STRESS",
+            "blip": "MAXIMUM YANK"
+          },
+          "line": "Nothing makes every doctor in the room age five years quite like..."
+        }
+      ]
+    },
+    {
+      "id": "S242",
+      "chapter_id": 27,
+      "day": 81,
+      "slot": "14:00 EST",
+      "title": "Ignoring A Weird Rib Twinge Hoping It Gets Bored And Leaves #shorts",
+      "hook_badge": "CAVEMAN TRIAGE #8",
+      "palette": "amber_gold",
+      "description": "Stage 1: Drink water. Stage 2: Google it and read you have 11 minutes to live. Stage 3: Ignore it anyway. #shorts #animation #comedy #relatable",
+      "pinned_comment": "How many weeks does a mysterious body noise have to last before you actually book an appointment?",
+      "tags": ["shorts", "animation", "webmd", "adulting", "health comedy", "psychology"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "shrug",
+          "expression": "deadpan",
+          "sfx": "pop",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "MYSTERY PAIN",
+            "points": [
+              ["Day 1", "Huh, Weird"],
+              ["Day 19", "Don't Breathe"],
+              ["Month 4", "We Roommates"]
+            ]
+          },
+          "line": "Feeling a sharp, unexplained electrical twinge under your left ribcage and calmly deciding your best medical treatment is waiting to see if it gets bored and moves out."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "buzz",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "CALL DOCTOR",
+            "right": "2AM WEBMD",
+            "winner": "right"
+          },
+          "line": "Booking clinic take four phone calls! Instead Grug search symptom at two A.M.—internet say either mild trapped burp or haunted Victorian organ failure!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "squint",
+          "sfx": "rimshot",
+          "visual": "pie_chart",
+          "visual_data": {
+            "title": "ADULT HEALTHCARE",
+            "slices": [
+              ["IGNORE IT", 65],
+              ["WEIRD STRETCH", 25],
+              ["GLASS OF WATER", 10]
+            ]
+          },
+          "line": "You treat your internal organs the exact same way you treat a car check-engine light: turn the podcast volume up until the clicking stops."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "ding",
+          "visual": "price_tag",
+          "visual_data": {
+            "old": "$250 VISIT",
+            "new": "$0.00",
+            "caption": "JUST BREATHE SHALLOW!"
+          },
+          "line": "Hey, if it only stabs when I inhale deeply or twist forty degrees left, technically I solved it for free by rotating like Lego Batman."
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "exhausted",
+          "sfx": "thud",
+          "visual": "radar",
+          "visual_data": {
+            "title": "DENIAL SHIELD",
+            "blip": "100% ACTIVE"
+          },
+          "line": "Adulthood is really ninety percent denial right from the moment of..."
+        }
+      ]
+    },
+    {
+      "id": "S243",
+      "chapter_id": 27,
+      "day": 81,
+      "slot": "19:30 EST",
+      "title": "Why Doctor Handwriting Looks Like A Richter-9 Seismograph #shorts",
+      "hook_badge": "HIEROGLYPH RX #9",
+      "palette": "slate_teal",
+      "description": "12 years of medical school to draw one horizontal squiggle that somehow means 'Amoxicillin 500mg twice daily.' #shorts #animation #comedy #pharmacy",
+      "pinned_comment": "How do pharmacists decode a 1.5-inch wavy line without accidentally handing out rocket fuel?",
+      "tags": ["shorts", "animation", "doctor handwriting", "pharmacist", "comedy", "funny"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "squint",
+          "sfx": "scratch",
+          "visual": "equation",
+          "visual_data": {
+            "left": "12 YRS MED SCHOOL",
+            "op": "=",
+            "right": "1 ZIGZAG LINE",
+            "result": "TAKE TWICE DAILY"
+          },
+          "line": "A physician finishing twelve grueling years of medical training only to scribble your life-saving prescription in handwriting that looks like a squirrel sliding across a seismograph."
+        },
+        {
+          "speaker": "grug",
+          "pose": "mind_blown",
+          "expression": "wide_shock",
+          "sfx": "buzz",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "LEGIBILITY",
+            "value": "-12%",
+            "label": "CURSED RUNES"
+          },
+          "line": "Paper just say 'Mmmmm~~~' with angry dot! Did doctor prescribe ear drops or summon ancient Sumerian storm demon?!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "pop",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "READING SKILL",
+            "bars": [
+              ["NORMAL HUMAN", 4],
+              ["PHARMACIST", 99]
+            ]
+          },
+          "line": "Then you hand that electrocardiogram doodle to a tired pharmacist, and in half a second she goes, 'Ah yes, twenty milligrams after breakfast.'"
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "ding",
+          "visual": "red_flag",
+          "visual_data": {
+            "title": "E-PRESCRIBE ERA",
+            "quote": "\"Sent electronically to wrong city\""
+          },
+          "line": "Don't worry, we switched to digital tablets now—so instead of illegible ink, we beam your inhaler straight to a closed Walgreens in Ohio."
+        },
+        {
+          "speaker": "milo",
+          "pose": "shrug",
+          "expression": "smirk",
+          "sfx": "rimshot",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "ROSETTA STONE",
+            "right": "RX PAD",
+            "winner": "right"
+          },
+          "line": "Modern medicine truly remains an unsolved cipher built entirely around..."
+        }
+      ]
+    }
+  ]
+}

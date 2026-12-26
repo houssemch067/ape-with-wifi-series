@@ -1,0 +1,882 @@
+{
+  "chapter_id": 23,
+  "chapter_title": "More Absurd True History & Human Stupidity",
+  "full_episode": {
+    "ep_id": "EP23",
+    "youtube_title": "9 Times Human History Was Too Stupid To Be Fiction (Animated)",
+    "thumbnail_headline": "REAL HISTORY?!",
+    "thumbnail_sub": "ARSENIC WALLS & BUNNY WARS",
+    "thumbnail_pose": "mind_blown",
+    "intro_beats": [
+      {
+        "speaker": "milo",
+        "pose": "pointer",
+        "expression": "deadpan",
+        "sfx": "pop",
+        "visual": "title_card",
+        "visual_data": {
+          "headline": "DUMB HISTORY VOL. 2",
+          "sub": "Ancestors with negative survival instincts"
+        },
+        "line": "Welcome back to Ape With WiFi, where we prove humanity didn't need smartphones to lose our collective minds—our ancestors were out here eating ground-up mummies and losing wars to pet rabbits."
+      },
+      {
+        "speaker": "grug",
+        "pose": "caveman_buttons",
+        "expression": "manic",
+        "sfx": "buzz",
+        "visual": "brain_meter",
+        "visual_data": {
+          "title": "ANCESTOR IQ",
+          "value": "4%",
+          "label": "RAT POISON = SPORTS DRINK"
+        },
+        "line": "Grug proud of descendants! Invent top hats, steam engines, and paint baby nursery with glowing green bug poison!"
+      },
+      {
+        "speaker": "chadwick",
+        "pose": "smug_glasses",
+        "expression": "smirk",
+        "sfx": "kaching",
+        "visual": "price_tag",
+        "visual_data": {
+          "old": "1 FRUIT",
+          "new": "$8,000 RENT",
+          "caption": "1750s PINEAPPLE FLEX"
+        },
+        "line": "Hey, don't knock the hustle! If I lived in 1760 London, I'd absolutely lease out one room-temperature pineapple to twelve dukes a weekend."
+      },
+      {
+        "speaker": "chloe",
+        "pose": "skeptic_arms",
+        "expression": "deadpan",
+        "sfx": "ding",
+        "visual": "radar",
+        "visual_data": {
+          "title": "CHAOS ARCHIVE",
+          "blip": "9 CERTIFIED DISASTERS"
+        },
+        "line": "Every single story in this file actually happened, and none of the adults involved had an excuse. Roll it."
+      }
+    ],
+    "outro_beats": [
+      {
+        "speaker": "milo",
+        "pose": "coffee_stare",
+        "expression": "exhausted",
+        "sfx": "thud",
+        "visual": "receipt",
+        "visual_data": {
+          "title": "HUMANITY REPORT",
+          "items": [
+            ["Schnapps Friendly Fire", "10,000"],
+            ["Weevils Sued", "Countless"],
+            ["Lessons Learned", "0"]
+          ],
+          "total": "MIRACLE WE'RE HERE"
+        },
+        "line": "Nine verified chapters of human history proving the only difference between us and medieval peasants is faster Wi-Fi and slightly less strychnine in our Gatorade."
+      },
+      {
+        "speaker": "grug",
+        "pose": "panic",
+        "expression": "wide_shock",
+        "sfx": "slap",
+        "visual": "equation",
+        "visual_data": {
+          "left": "3,000 BUNNIES",
+          "op": ">",
+          "right": "NAPOLEON",
+          "result": "FLUFFY VICTORY"
+        },
+        "line": "Grug locking cave door tonight! Never trusting fermented beer vat or tiny floppy-eared mammal again!"
+      },
+      {
+        "speaker": "milo",
+        "pose": "shrug",
+        "expression": "smirk",
+        "sfx": "ding",
+        "visual": "vs_card",
+        "visual_data": {
+          "left": "MUMMY DUST PILLS",
+          "right": "SUBSCRIBE FREE",
+          "winner": "right"
+        },
+        "line": "Hit subscribe so you don't repeat history—unlike Victorian wallpaper, clicking that button contains zero percent arsenic."
+      }
+    ],
+    "description": "Did an Olympic marathon gold medalist really win on rat poison and brandy? Did an Austrian army fight itself over schnapps? And how did 3,000 tame bunnies force Napoleon Bonaparte into full retreat?\n\nIn Chapter 23 of Ape With WiFi, Milo, Grug, Chadwick, and Chloe dive into 9 more absurdly true disasters of human stupidity—from arsenic-laced Victorian bedrooms, medieval courtroom lawyers defending farm pigs, and 1700s aristocrats renting a single pineapple to flex at parties, to Caligula's Senator horse, the 1985 New Coke meltdown, and London's 1814 Great Beer Flood.\n\nSubscribe to @ApeWithWiFi for animated comedy & daily Shorts!\nTagline: 300,000-year-old cave brain. 5G problems.\n\n#animation #weirdhistory #comedy #historyfacts #samonellastyle #apewithwifi",
+    "tags": [
+      "ape with wifi",
+      "weird history",
+      "absurd true history",
+      "1904 olympic marathon",
+      "battle of karansebes",
+      "napoleon bunnies",
+      "animated history comedy",
+      "london beer flood",
+      "medieval animal trials",
+      "funny animation"
+    ]
+  },
+  "shorts": [
+    {
+      "id": "S199",
+      "chapter_id": 23,
+      "day": 67,
+      "slot": "09:00 EST",
+      "title": "The 1904 Olympic Marathon Ran On Rat Poison And Brandy #shorts",
+      "hook_badge": "DUMB HISTORY #1",
+      "palette": "crimson_alert",
+      "description": "One guy hitched an 11-mile ride in a Buick and the actual winner was microdosing strychnine in 90-degree heat. #shorts #animation #history #olympics",
+      "pinned_comment": "Which 1904 runner are you: Buick shortcut guy, rat-poison champion, or rotten-apple orchard napper?",
+      "tags": ["shorts", "animation", "weird history", "1904 marathon", "comedy", "olympics"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "mind_blown",
+          "expression": "wide_shock",
+          "sfx": "scratch",
+          "visual": "receipt",
+          "visual_data": {
+            "title": "1904 HYDRATION",
+            "items": [
+              ["Water Stations", "1"],
+              ["Rat Poison Doses", "2"],
+              ["Warm Brandy", "Plenty"]
+            ],
+            "total": "GOLD MEDAL"
+          },
+          "line": "The 1904 St. Louis Olympic marathon was so unhinged that the first guy across the tape hitched an eleven-mile ride in a Buick, while the actual winner ran on rat poison and brandy."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "pop",
+          "visual": "equation",
+          "visual_data": {
+            "left": "STRYCHNINE",
+            "op": "+",
+            "right": "EGG WHITES",
+            "result": "1904 GATORADE"
+          },
+          "line": "Hey, organizers restricted water on purpose to study 'purposeful dehydration,' so injecting Thomas Hicks with strychnine sulfate in ninety-degree dust was cutting-edge coaching!"
+        },
+        {
+          "speaker": "grug",
+          "pose": "panic",
+          "expression": "manic",
+          "sfx": "buzz",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "MILE 14 CHAOS",
+            "points": [
+              ["1PM", "Rotten Apples"],
+              ["2PM", "Orchard Nap"],
+              ["3PM", "Wild Dogs!"]
+            ]
+          },
+          "line": "Cuban mailman eat rotten apples, take nap in ditch, still place fourth while feral dogs chase South African runner off course!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "thud",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "MARATHON SURVIVAL",
+            "bars": [
+              ["FINISHED", 44],
+              ["NEARLY DIED", 96]
+            ]
+          },
+          "line": "Hicks hallucinated the last two miles and had to be carried across the line by his trainers."
+        },
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "exhausted",
+          "sfx": "whoosh",
+          "visual": "radar",
+          "visual_data": {
+            "title": "OSHA VIOLATIONS",
+            "blip": "INFINITE"
+          },
+          "line": "Which is why sports historians still wake up sweating over how..."
+        }
+      ]
+    },
+    {
+      "id": "S200",
+      "chapter_id": 23,
+      "day": 67,
+      "slot": "14:00 EST",
+      "title": "Victorians Painted Bedrooms With Arsenic And Ate Mummies #shorts",
+      "hook_badge": "DUMB HISTORY #2",
+      "palette": "emerald_money",
+      "description": "Nothing says cozy 1860s interior design like lethal Scheele's Green wallpaper and a spoonful of powdered pharaoh. #shorts #animation #history #comedy",
+      "pinned_comment": "Would you rather sleep in the arsenic-wallpaper guest room or take Victorian mummy-dust cough syrup?",
+      "tags": ["shorts", "animation", "victorian history", "arsenic green", "comedy", "weird history"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "wide_shock",
+          "sfx": "slap",
+          "visual": "receipt",
+          "visual_data": {
+            "title": "1865 APOTHECARY",
+            "items": [
+              ["Arsenic Wallpaper", "4 Rolls"],
+              ["Ground Pharaoh", "2 Oz"],
+              ["Lead Face Cream", "1 Jar"]
+            ],
+            "total": "RIP BY AGE 31"
+          },
+          "line": "Wealthy Victorians coated their entire bedrooms in emerald wallpaper packed with enough pure arsenic to drop a Shire horse, then washed down powdered Egyptian mummies like Advil."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "price_tag",
+          "visual_data": {
+            "old": "BLAND BEIGE",
+            "new": "TOXIC GREEN",
+            "caption": "WALLS LITERALLY GLOW"
+          },
+          "line": "Sure, damp London air turned Scheele's Green pigment into lethal arsenic gas while you slept, babe, but look how hard that parlor pops!"
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "buzz",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "VICTORIAN MEDICINE",
+            "value": "0%",
+            "label": "SNORTING ANCIENT KINGS"
+          },
+          "line": "Stomach hurt from poison wall? Apothecary grind three-thousand-year-old crispy corpse into tea! Cure everything!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "squint",
+          "sfx": "rimshot",
+          "visual": "pie_chart",
+          "visual_data": {
+            "title": "HAUNTED MANORS",
+            "slices": [
+              ["ACTUAL GHOSTS", 2],
+              ["ARSENIC FUMES", 98]
+            ]
+          },
+          "line": "Half of Victorian ghost sightings were just rich people hallucinating from their own living-room curtains."
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "deadpan",
+          "sfx": "whoosh",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "TIKTOK DETOX",
+            "right": "1860s DECOR",
+            "winner": "left"
+          },
+          "line": "Honestly, modern wellness influencers seem downright tame once you realize..."
+        }
+      ]
+    },
+    {
+      "id": "S201",
+      "chapter_id": 23,
+      "day": 67,
+      "slot": "19:30 EST",
+      "title": "When An Army Fought Itself Over Barrels Of Schnapps #shorts",
+      "hook_badge": "DUMB HISTORY #3",
+      "palette": "amber_gold",
+      "description": "The 1788 Battle of Karansebes proved you don't need an enemy army when you have pitch-black fog, language barriers, and free schnapps. #shorts #history #animation #comedy",
+      "pinned_comment": "Imagine explaining to the Emperor how you lost your artillery and zero enemies were even in the zip code.",
+      "tags": ["shorts", "animation", "battle of karansebes", "military history", "funny", "history"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "panic",
+          "expression": "wide_shock",
+          "sfx": "thud",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "AUSTRIA",
+            "right": "ALSO AUSTRIA",
+            "winner": "right"
+          },
+          "line": "In 1788, a hundred-thousand-man Austrian army managed to wreck itself in a midnight battle against zero enemies because two regiments brawled over barrels of schnapps."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "slap",
+          "visual": "funnel",
+          "visual_data": {
+            "title": "KARANSEBES SPIRAL",
+            "steps": [
+              "CAVALRY HOARDS BOOZE",
+              "INFANTRY WANTS SIPS",
+              "FULL ARTILLERY WAR"
+            ]
+          },
+          "line": "Hussar scouts buy schnapps, refuse to share with foot soldiers, somebody fire warning musket in dark, everybody scream 'Turks!'"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "scratch",
+          "visual": "equation",
+          "visual_data": {
+            "left": "\"HALT! HALT!\"",
+            "op": "=",
+            "right": "\"ALLAH!\"",
+            "result": "CANNON BARRAGE"
+          },
+          "line": "Better yet, German officers shouted 'Halt!' at panicked non-German troops, who misheard it as an Ottoman battle cry and opened cannon fire."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "rimshot",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "EMPEROR JOSEPH II",
+            "header": "DITCH UPDATE",
+            "body": "Knocked off horse into creek by own men"
+          },
+          "line": "Even the Holy Roman Emperor got bucked straight off his horse into a muddy creek by his own stampeding platoon."
+        },
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "exhausted",
+          "sfx": "whoosh",
+          "visual": "radar",
+          "visual_data": {
+            "title": "ENEMY COUNT",
+            "blip": "STILL ZERO"
+          },
+          "line": "Even the Ottoman army arrived two days later utterly baffled that..."
+        }
+      ]
+    },
+    {
+      "id": "S202",
+      "chapter_id": 23,
+      "day": 68,
+      "slot": "09:00 EST",
+      "title": "Why Emperor Caligula Nearly Made His Horse A Senator #shorts",
+      "hook_badge": "DUMB HISTORY #4",
+      "palette": "violet_brain",
+      "description": "Incitatus had a marble stall, an ivory manger, gold-flecked oats, and honestly better policy Restraint than most politicians. #shorts #history #animation #rome",
+      "pinned_comment": "Be honest: would you vote for a horse in a purple blanket over most modern candidates?",
+      "tags": ["shorts", "animation", "caligula", "roman empire", "weird history", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "smirk",
+          "sfx": "pop",
+          "visual": "title_card",
+          "visual_data": {
+            "headline": "SENATOR INCITATUS",
+            "sub": "Platform: Oats, naps & zero corruption"
+          },
+          "line": "Roman Emperor Caligula despised his own Senate so intensely that he built his favorite racehorse a marble stable, draped him in purple, and threatened to appoint the stallion consul."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "manic",
+          "sfx": "kaching",
+          "visual": "receipt",
+          "visual_data": {
+            "title": "HORSE VILLA PERKS",
+            "items": [
+              ["Ivory Manger", "Included"],
+              ["18 Servants", "On Staff"],
+              ["Gold-Leaf Oats", "Daily"]
+            ],
+            "total": "ULTIMATE TROLL"
+          },
+          "line": "This horse threw dinner parties in a furnished house with eighteen servants while actual Roman aristocrats had to toast his hooves!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "ding",
+          "visual": "red_flag",
+          "visual_data": {
+            "title": "IMPERIAL ROAST",
+            "quote": "\"My horse could do your job.\""
+          },
+          "line": "Historians say Caligula wasn't even confused—it was a deliberate power-move humiliating senators by proving a literal barn animal could replace them."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "wide_shock",
+          "sfx": "buzz",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "ROMAN SENATE",
+            "right": "SHINY PONY",
+            "winner": "right"
+          },
+          "line": "Horse never raise taxes, horse never start civil war, horse just chew hay! Grug vote horse every election!"
+        },
+        {
+          "speaker": "milo",
+          "pose": "shrug",
+          "expression": "deadpan",
+          "sfx": "whoosh",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "PETTINESS SCORE",
+            "value": "100%",
+            "label": "S-TIER TROLLING"
+          },
+          "line": "And modern politics only starts making uncomfortable sense when you remember..."
+        }
+      ]
+    },
+    {
+      "id": "S203",
+      "chapter_id": 23,
+      "day": 68,
+      "slot": "14:00 EST",
+      "title": "Medieval Courts Put Pigs And Beetles On Criminal Trial #shorts",
+      "hook_badge": "DUMB HISTORY #5",
+      "palette": "slate_teal",
+      "description": "One brilliant French lawyer actually delayed a weevil eviction trial for 8 months by arguing bugs are God's creatures too. #shorts #history #animation #law",
+      "pinned_comment": "How hard would you go as a public defender if your client was 40,000 vineyard beetles?",
+      "tags": ["shorts", "animation", "medieval history", "animal trials", "law comedy", "funny"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "mind_blown",
+          "expression": "wide_shock",
+          "sfx": "slap",
+          "visual": "title_card",
+          "visual_data": {
+            "headline": "PEOPLE VS. PORKY",
+            "sub": "14th-century taxpayer money hard at work"
+          },
+          "line": "Medieval European courts used to arrest farm pigs and vineyard weevils, assign them real human defense attorneys, and hold weeks-long criminal trials at taxpayer expense."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "ding",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "1545 WEEVIL CASE",
+            "points": [
+              ["May", "Subpoena Bugs"],
+              ["Aug", "Land Offer"],
+              ["Dec", "Hung Jury"]
+            ]
+          },
+          "line": "In 1545 France, lawyer Bartholomew Chassenée defended crop-eating beetles by arguing court summonses weren't delivered clearly to burrows—and stalled for eight months!"
+        },
+        {
+          "speaker": "grug",
+          "pose": "panic",
+          "expression": "wide_shock",
+          "sfx": "buzz",
+          "visual": "receipt",
+          "visual_data": {
+            "title": "JAILHOUSE HOG",
+            "items": [
+              ["Cell Rations", "Human Rate"],
+              ["Little Waistcoat", "1 Suit"],
+              ["Bail Posted", "Denied"]
+            ],
+            "total": "GUILTY OINK"
+          },
+          "line": "In Falaise, bailiff dress convicted pig in tiny human waistcoat and trousers just to march pig into town square!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "rimshot",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "FRENCH VINEYARD",
+            "right": "BEETLE LAWYER",
+            "winner": "right"
+          },
+          "line": "Meanwhile, the villagers actually offered the weevils a separate plot of land as a legal settlement, which their lawyer rejected as too barren."
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "exhausted",
+          "sfx": "whoosh",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "BILLABLE HOURS",
+            "value": "99%",
+            "label": "BUGS BEAT THE CASE"
+          },
+          "line": "Our legal system looks almost rational until a history book reminds you..."
+        }
+      ]
+    },
+    {
+      "id": "S204",
+      "chapter_id": 23,
+      "day": 68,
+      "slot": "19:30 EST",
+      "title": "1700s Rich People Rented A Single Pineapple To Flex #shorts",
+      "hook_badge": "DUMB HISTORY #6",
+      "palette": "amber_gold",
+      "description": "You didn't eat the $8,000 party pineapple—you carried it under your arm like a prickly Rolex until it rotted. #shorts #history #animation #luxury",
+      "pinned_comment": "What modern status symbol is basically today's equivalent of carrying a rented pineapple to dinner?",
+      "tags": ["shorts", "animation", "pineapple history", "1700s", "weird history", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "price_tag",
+          "visual_data": {
+            "old": "EAT FRUIT",
+            "new": "$8,000 FLEX",
+            "caption": "DO NOT SLICE"
+          },
+          "line": "Eighteenth-century British aristocrats would drop the modern equivalent of eight thousand dollars on one imported pineapple—or rent it for the night—just to cradle it at parties like a spiky Gucci bag."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "manic",
+          "sfx": "pop",
+          "visual": "funnel",
+          "visual_data": {
+            "title": "PINEAPPLE ECONOMY",
+            "steps": [
+              "RENT FOR BALLROOM",
+              "FLEX FOR 4 HOURS",
+              "SELL BEFORE IT ROTS"
+            ]
+          },
+          "line": "Eating an eight-grand Caribbean fruit was financial suicide, bro! You leased that bad boy out to five dinner parties until it smelled like vinegar!"
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "wide_shock",
+          "sfx": "buzz",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "1765 CRIME WATCH",
+            "header": "FRUIT MUGGING!",
+            "body": "Armed bodyguards hired for produce"
+          },
+          "line": "Street thieves literally mugged dukes for tropical fruit! Maids carrying pineapple across London needed bodyguard!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "ding",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "CARRIAGE COST",
+            "right": "1 PINEAPPLE",
+            "winner": "right"
+          },
+          "line": "A Scottish earl even built a forty-five-foot stone pineapple dome on his roof just so neighbors knew he had greenhouse money."
+        },
+        {
+          "speaker": "milo",
+          "pose": "shrug",
+          "expression": "deadpan",
+          "sfx": "whoosh",
+          "visual": "pie_chart",
+          "visual_data": {
+            "title": "STATUS SYMBOLS",
+            "slices": [
+              ["USEFULNESS", 3],
+              ["WEIRD CLOUT", 97]
+            ]
+          },
+          "line": "Sneakerheads flexing plastic tags have nothing on the era when..."
+        }
+      ]
+    },
+    {
+      "id": "S205",
+      "chapter_id": 23,
+      "day": 69,
+      "slot": "09:00 EST",
+      "title": "The 1985 New Coke Meltdown Broke Corporate America #shorts",
+      "hook_badge": "DUMB HISTORY #7",
+      "palette": "crimson_alert",
+      "description": "Coca-Cola spent $4 million on 200,000 taste tests and forgot Americans had an emotional trauma bond with the red can. #shorts #history #marketing #animation",
+      "pinned_comment": "Do you think New Coke was a genuine corporate blunder or an accidental 4D-chess marketing stunt?",
+      "tags": ["shorts", "animation", "new coke", "1985", "marketing fails", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "panic",
+          "expression": "wide_shock",
+          "sfx": "scratch",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "COKE HOTLINE 1985",
+            "header": "40,000 CALLS/DAY",
+            "body": "Grown adults sobbing over corn syrup"
+          },
+          "line": "Coca-Cola tweaking its soda recipe in 1985 triggered forty thousand enraged hotline calls a day, street protests, and suburban dads hoarding basement bunkers of old cans like apocalypse rations."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "wide_shock",
+          "sfx": "buzz",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "FOCUS GROUP LIE",
+            "bars": [
+              ["SIP TEST WIN", 61],
+              ["PUBLIC RAGE", 99]
+            ]
+          },
+          "line": "We ran two hundred thousand blind taste tests! How were we supposed to know customers would treat sweeter cola like a constitutional crisis?!"
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "angry",
+          "sfx": "slap",
+          "visual": "receipt",
+          "visual_data": {
+            "title": "TEXAS HOARDER",
+            "items": [
+              ["Old Coke Cases", "1,000"],
+              ["Cash Dropped", "$1,000"],
+              ["Chill Level", "$0"]
+            ],
+            "total": "SUGAR PANIC"
+          },
+          "line": "One guy in San Antonio spent thousand bucks buying every old case in town! Pour new fizzy brown water into street sewer!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "79-DAY CAVE-IN",
+            "points": [
+              ["Apr 23", "New Coke"],
+              ["May", "Riots"],
+              ["Jul 11", "Classic Back"]
+            ]
+          },
+          "line": "Seventy-nine days later, ABC News actually interrupted daytime television like a moon landing to announce 'Coke Classic' was returning, and sales skyrocketed."
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "deadpan",
+          "sfx": "whoosh",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "SYRUP NOSTALGIA",
+            "value": "100%",
+            "label": "UNDEFEATED"
+          },
+          "line": "Never underestimate caffeinated brand loyalty, because nothing in marketing history tops how..."
+        }
+      ]
+    },
+    {
+      "id": "S206",
+      "chapter_id": 23,
+      "day": 69,
+      "slot": "14:00 EST",
+      "title": "How 3,000 Pet Bunnies Defeated Napoleon Bonaparte #shorts",
+      "hook_badge": "DUMB HISTORY #8",
+      "palette": "cobalt_tech",
+      "description": "His chief of staff bought domesticated farm rabbits instead of wild hares—and they thought Napoleon was carrying lettuce. #shorts #history #napoleon #animation",
+      "pinned_comment": "How much embarrassment does it take to sprint to your imperial carriage while fighting off fluffy bunnies?",
+      "tags": ["shorts", "animation", "napoleon", "funny history", "weird history", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "mind_blown",
+          "expression": "wide_shock",
+          "sfx": "pop",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "EMPEROR NAPOLEON",
+            "right": "3,000 BUNNIES",
+            "winner": "right"
+          },
+          "line": "Right after conquering half of Europe in 1807, Napoleon Bonaparte staged a celebratory rabbit hunt and got physically routed by three thousand starving pet bunnies charging straight up his coat."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "facepalm",
+          "expression": "wide_shock",
+          "sfx": "scratch",
+          "visual": "red_flag",
+          "visual_data": {
+            "title": "PROCUREMENT FAIL",
+            "quote": "\"Tame rabbits? Same thing, right?\""
+          },
+          "line": "His chief of staff Alexandre Berthier cut corners and bought tame farm rabbits instead of wild hares—so when the cages opened, they didn't run away!"
+        },
+        {
+          "speaker": "grug",
+          "pose": "panic",
+          "expression": "manic",
+          "sfx": "buzz",
+          "visual": "equation",
+          "visual_data": {
+            "left": "HUNGRY BUNNIES",
+            "op": "+",
+            "right": "SHORT MAN",
+            "result": "GIANT CABBAGE!"
+          },
+          "line": "Three thousand fluffy bois see Emperor in fancy hat and think 'Cabbage delivery man!' Swarm ankles, climb boots, flank imperial coach!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "smirk",
+          "sfx": "rimshot",
+          "visual": "radar",
+          "visual_data": {
+            "title": "FLANK MANEUVER",
+            "blip": "TWO BUNNY WINGS"
+          },
+          "line": "The rabbits split into two flanking columns, hopped inside his retreating carriage, and chased Europe's scariest general off his lawn."
+        },
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "smirk",
+          "sfx": "whoosh",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "AURA REMAINING",
+            "value": "0%",
+            "label": "DEFEATED BY FLUFF"
+          },
+          "line": "Every conqueror thinks he's invincible right until history records that..."
+        }
+      ]
+    },
+    {
+      "id": "S207",
+      "chapter_id": 23,
+      "day": 69,
+      "slot": "19:30 EST",
+      "title": "London's 1814 Tsunami Of 388,000 Gallons Of Hot Beer #shorts",
+      "hook_badge": "DUMB HISTORY #9",
+      "palette": "slate_teal",
+      "description": "An iron hoop snapped on a 22-foot brewery vat and turned a London street into a 15-foot wave of dark porter. #shorts #history #london #animation",
+      "pinned_comment": "The wildest detail is the court ruling a burst 22-foot wooden beer tank an unavoidable 'Act of God.'",
+      "tags": ["shorts", "animation", "london beer flood", "1814", "weird history", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "panic",
+          "expression": "wide_shock",
+          "sfx": "thud",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "VAT SCALE (FEET)",
+            "bars": [
+              ["2-STORY HOME", 20],
+              ["BEER TANK", 22],
+              ["PORTER WAVE", 15]
+            ]
+          },
+          "line": "A twenty-two-foot-tall wooden vat at London's Horse Shoe Brewery exploded in 1814, unleashing a fifteen-foot tsunami of hot fermenting porter that flattened two brick houses down the street."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "wide_shock",
+          "sfx": "slap",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "OCT 17, 1814",
+            "points": [
+              ["4:30PM", "700lb Hoop Snaps"],
+              ["5:30PM", "Wall Blows Out"],
+              ["5:31PM", "320,000 Gal Wave"]
+            ]
+          },
+          "line": "Seven-hundred-pound iron ring pop off barrel! Clerk write polite note for boss later—one hour later, back wall blast into orbit!"
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "receipt",
+          "visual_data": {
+            "title": "BREWERY BAILOUT",
+            "items": [
+              ["Jury Verdict", "Act of God"],
+              ["Damages Paid", "$0"],
+              ["Tax Refund", "Approved!"]
+            ],
+            "total": "CORPORATE WIN"
+          },
+          "line": "And get this: the court ruled our exploding megavat an 'Act of God,' paid victims zero pence, and Parliament refunded our lost beer taxes!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "ding",
+          "visual": "red_flag",
+          "visual_data": {
+            "title": "AFTERMATH",
+            "quote": "\"Goodbye wooden vats, hello concrete.\""
+          },
+          "line": "That tragedy single-handedly convinced British brewers that holding a million pints of pressurized stout inside oversized wooden buckets was insane."
+        },
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "exhausted",
+          "sfx": "whoosh",
+          "visual": "radar",
+          "visual_data": {
+            "title": "BUILDING CODE",
+            "blip": "NONEXISTENT"
+          },
+          "line": "Industrial engineering safety laws basically didn't exist back when..."
+        }
+      ]
+    }
+  ]
+}

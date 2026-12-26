@@ -1,0 +1,880 @@
+{
+  "chapter_id": 17,
+  "chapter_title": "Adulting, Rent & Homeowner Traps",
+  "full_episode": {
+    "ep_id": "EP17",
+    "youtube_title": "9 Adulting & Housing Traps Nobody Warned Us About (Animated)",
+    "thumbnail_headline": "$26 FOR OLIVE OIL?!",
+    "thumbnail_sub": "9 ADULTING TRAPS EXPOSED",
+    "thumbnail_pose": "coffee_stare",
+    "intro_beats": [
+      {
+        "speaker": "milo",
+        "pose": "coffee_stare",
+        "expression": "deadpan",
+        "sfx": "pop",
+        "visual": "title_card",
+        "visual_data": {
+          "headline": "ADULTING TRAPS 101",
+          "sub": "Paying $2,200/month to fight Tupperware lids"
+        },
+        "line": "Welcome to Ape With WiFi, where today we examine adulthood: that glamorous milestone you begged for at age twelve, which mostly consists of financing olive oil and chasing garbage trucks in wet socks."
+      },
+      {
+        "speaker": "chadwick",
+        "pose": "smug_glasses",
+        "expression": "smirk",
+        "sfx": "kaching",
+        "visual": "price_tag",
+        "visual_data": {
+          "old": "1998 RENT: $550",
+          "new": "$2,450 STUDIO",
+          "caption": "INCLUDES PAINTED-OVER MOTH!"
+        },
+        "line": "Hey, I freshly renovated your apartment! Three thick coats of eggshell latex right over the outlets, hinges, and one load-bearing silverfish!"
+      },
+      {
+        "speaker": "grug",
+        "pose": "caveman_buttons",
+        "expression": "wide_shock",
+        "sfx": "buzz",
+        "visual": "brain_meter",
+        "visual_data": {
+          "title": "GROCERY SHOCK",
+          "value": "99%",
+          "label": "4 ITEMS = $83.40"
+        },
+        "line": "Grug carry all four grocery items in one hand without basket and register demand eighty-three dollars! Did Grug accidentally buy gold ingot?!"
+      },
+      {
+        "speaker": "chloe",
+        "pose": "skeptic_arms",
+        "expression": "deadpan",
+        "sfx": "ding",
+        "visual": "radar",
+        "visual_data": {
+          "title": "ADULTING RADAR",
+          "blip": "9 DOMESTIC NIGHTMARES"
+        },
+        "line": "Move your half-clean jeans off the bedroom chair and sit down. Here's why being a grown-up is a scam."
+      }
+    ],
+    "outro_beats": [
+      {
+        "speaker": "milo",
+        "pose": "pointer",
+        "expression": "exhausted",
+        "sfx": "thud",
+        "visual": "receipt",
+        "visual_data": {
+          "title": "GROWN-UP TAB",
+          "items": [
+            ["8-Sec Plumber", "$260"],
+            ["HOA Grass Fine", "$150"],
+            ["1 Olive Oil", "$24"]
+          ],
+          "total": "$434"
+        },
+        "line": "So if you're currently eating cereal over the sink while nineteen lidless plastic containers wait to ambush your shins, congrats—you're officially thriving."
+      },
+      {
+        "speaker": "grug",
+        "pose": "shrug",
+        "expression": "manic",
+        "sfx": "slap",
+        "visual": "vs_card",
+        "visual_data": {
+          "left": "HOMEOWNERSHIP",
+          "right": "MOSSY HOLLOW LOG",
+          "winner": "right"
+        },
+        "line": "Hollow log have zero HOA retired guy with brass ruler and zero soggy paper straw! Grug moving back to forest!"
+      },
+      {
+        "speaker": "milo",
+        "pose": "smug_glasses",
+        "expression": "smirk",
+        "sfx": "ding",
+        "visual": "vs_card",
+        "visual_data": {
+          "left": "9-WEEK COFFEE INVITE",
+          "right": "SUBSCRIBE NOW",
+          "winner": "right"
+        },
+        "line": "Unlike scheduling coffee with your thirty-year-old friends, hitting subscribe doesn't require four Google Calendar invites and a nine-week waitlist."
+      }
+    ],
+    "description": "Why do landlords fossilize light switches and dead beetles under 14 layers of glossy white latex paint? How did extra-virgin olive oil become a luxury asset class? And why does every kitchen contain 41 Tupperware tubs matched to 4 lids from brands you've never owned?\n\nIn Chapter 17 of Ape With WiFi, Milo, Grug, Chadwick, and Chloe break down 9 painfully relatable adulting & housing traps—from HOA lawn tyrants and soggy 14-second paper straws to the purgatory Bedroom Clothes Chair and 6:15 AM sock sprints after the trash truck.\n\nSubscribe to @ApeWithWiFi for new animated episodes & daily Shorts!\nTagline: 300,000-year-old cave brain. 5G problems.\n\n#animation #adulting #rent #comedy #relatable #apewithwifi",
+    "tags": [
+      "ape with wifi",
+      "adulting humor",
+      "landlord special",
+      "grocery inflation funny",
+      "hoa nightmare",
+      "paper straws comedy",
+      "bedroom clothes chair",
+      "homeowner problems",
+      "animated commentary",
+      "sam onella style"
+    ]
+  },
+  "shorts": [
+    {
+      "id": "S145",
+      "chapter_id": 17,
+      "day": 49,
+      "slot": "09:00 EST",
+      "title": "The 'Landlord Special': Painting White Latex Over Dead Bugs #shorts",
+      "hook_badge": "ADULTING TRAP #1",
+      "palette": "amber_gold",
+      "description": "Why repair drywall when 17 thick coats of glossy eggshell latex can entomb light switches, hair, and a 2014 housefly like Jurassic amber? #shorts #animation #renting #comedy",
+      "pinned_comment": "What is the craziest object you've ever found permanently painted into an apartment wall?",
+      "tags": ["shorts", "animation", "landlord special", "apartments", "rent", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "deadpan",
+          "sfx": "scratch",
+          "visual": "receipt",
+          "visual_data": {
+            "title": "LUXURY STUDIO",
+            "items": [
+              ["Monthly Rent", "$2,350"],
+              ["Painted Outlet", "FREE"],
+              ["Fossil Beetle", "INCL."]
+            ],
+            "total": "$2,350"
+          },
+          "line": "Touring a twenty-three-hundred-dollar 'newly renovated' apartment where the landlord roller-painted thick white latex straight over every outlet, door hinge, and one deceased beetle."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "WALL COMPOSITION",
+            "bars": [
+              ["ACTUAL DRYWALL", 12],
+              ["40 YRS GLOSS LATEX", 88]
+            ]
+          },
+          "line": "Hey, why waste masking tape when five gallons of landlord beige turns stray hairs and light switches into structural load-bearing stucco?!"
+        },
+        {
+          "speaker": "grug",
+          "pose": "panic",
+          "expression": "angry",
+          "sfx": "slap",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "SWITCH TORQUE",
+            "value": "98 LBS",
+            "label": "CRUNCHES LIKE EGGSHELL"
+          },
+          "line": "Grug need crowbar just to crack bedroom light switch loose! And don't hang poster with command strip—whole living room peel off like banana!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "squint",
+          "sfx": "rimshot",
+          "visual": "red_flag",
+          "visual_data": {
+            "title": "MOVE-OUT BILL",
+            "quote": "\"-$1,800 deposit for 1 thumbtack hole\""
+          },
+          "line": "Best part: they entombed a dime into your windowsill like Pompeii, yet they'll keep your entire security deposit over one microscopic pinprick."
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "exhausted",
+          "sfx": "whoosh",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "EVERY LEASE END",
+            "points": [
+              ["Yr 1", "22% Rent Hike"],
+              ["Move", "Lose Deposit"],
+              ["Next", "New Coat!"]
+            ]
+          },
+          "line": "Then they hike your rent twelve percent, forcing you straight back out into..."
+        }
+      ]
+    },
+    {
+      "id": "S146",
+      "chapter_id": 17,
+      "day": 49,
+      "slot": "14:00 EST",
+      "title": "When Buying Olive Oil And Eggs Feels Like Taking Out A Mortgage #shorts",
+      "hook_badge": "ADULTING TRAP #2",
+      "palette": "emerald_money",
+      "description": "Carrying four items to self-checkout without a basket and somehow owing $74.80 while the machine yells about bagging areas. #shorts #animation #inflation #groceries",
+      "pinned_comment": "Which everyday grocery item's current price tag genuinely makes you gasp out loud in the aisle?",
+      "tags": ["shorts", "animation", "grocery prices", "inflation", "olive oil", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "mind_blown",
+          "expression": "wide_shock",
+          "sfx": "slap",
+          "visual": "receipt",
+          "visual_data": {
+            "title": "QUICK RUN",
+            "items": [
+              ["Olive Oil", "$24"],
+              ["Berries + Eggs", "$19"],
+              ["Deodorant", "$13"]
+            ],
+            "total": "$56"
+          },
+          "line": "Walking into the grocery store without a basket for four survival basics and watching the self-checkout screen hit fifty-six dollars because olive oil now trades like weapons-grade uranium."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "wide_shock",
+          "sfx": "buzz",
+          "visual": "price_tag",
+          "visual_data": {
+            "old": "2019: $7.99",
+            "new": "$23.99 OIL",
+            "caption": "LOCKED IN PLEXIGLASS!"
+          },
+          "line": "Why pressed tree juice locked behind plastic security cage next to razor blades?! Grug need Klarna payment plan to sauté one onion!"
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "CHIP BAG VOLUME",
+            "bars": [
+              ["ACTUAL POTATOES", 18],
+              ["NITROGEN AIR", 82]
+            ]
+          },
+          "line": "Plus, wait till you open our seven-dollar 'Family Size' chips—now featuring eleven heroic Doritos cushioned inside four liters of artisanal air!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "pop",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "SELF-CHECKOUT",
+            "header": "THEFT SUSPECTED!",
+            "body": "Unexpected item in bagging area. Staff alerted."
+          },
+          "line": "And while you're getting robbed, the robot scale accuses you of shoplifting parsley because your canvas tote breathed wrong."
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "exhausted",
+          "sfx": "whoosh",
+          "visual": "radar",
+          "visual_data": {
+            "title": "CHECKING ACCOUNT",
+            "blip": "CRITICAL HIT"
+          },
+          "line": "Three days later your fridge is empty again, and there you are..."
+        }
+      ]
+    },
+    {
+      "id": "S147",
+      "chapter_id": 17,
+      "day": 49,
+      "slot": "19:30 EST",
+      "title": "Paper Straws Dissolving Into Wet Cardboard In 14 Seconds #shorts",
+      "hook_badge": "ADULTING TRAP #3",
+      "palette": "slate_teal",
+      "description": "Wrapping a dissolving toilet-paper tube inside a giant single-use plastic cup while a billionaire's private jet idles for 40 minutes. #shorts #animation #comedy #relatable",
+      "pinned_comment": "How many sips do you usually survive before a paper straw welds itself completely shut?",
+      "tags": ["shorts", "animation", "paper straws", "iced coffee", "satire", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "angry",
+          "sfx": "scratch",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "STRAW LIFESPAN",
+            "points": [
+              ["0s", "Crisp Tube"],
+              ["14s", "Wet Oatmeal"],
+              ["30s", "Welded Shut"]
+            ]
+          },
+          "line": "Taking two sips of a seven-dollar iced coffee before your eco-friendly paper straw collapses into soggy papier-mâché paste glued directly onto a giant plastic lid."
+        },
+        {
+          "speaker": "grug",
+          "pose": "panic",
+          "expression": "manic",
+          "sfx": "buzz",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "SUCTION VACUUM",
+            "value": "400 PSI",
+            "label": "CHEEKS IMPLODING"
+          },
+          "line": "Grug sucking milkshake through wet toilet-paper roll like collapsed lung! Zero smoothie moving—only warm cardboard pulp on tongue!"
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "ding",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "MY PRIVATE JET TRIP",
+            "right": "YOUR SOGGY STRAW",
+            "winner": "left"
+          },
+          "line": "Keep chewing that wet notebook paper, champ! You just offset zero-point-zero-zero-one seconds of my fifteen-minute private jet hop to Coachella!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "squint",
+          "sfx": "rimshot",
+          "visual": "equation",
+          "visual_data": {
+            "left": "PAPER STRAW",
+            "op": "+",
+            "right": "PLASTIC CUP",
+            "result": "COSPLAY ECOLOGY"
+          },
+          "line": "Peak corporate theater is wrapping an individually plastic-sealed paper straw into a twenty-four-ounce disposable plastic dome cup."
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "exhausted",
+          "sfx": "whoosh",
+          "visual": "radar",
+          "visual_data": {
+            "title": "MORNING JOY",
+            "blip": "DISSOLVED"
+          },
+          "line": "You rip the lid off, spill cold brew on your shirt, and vow never again—right before..."
+        }
+      ]
+    },
+    {
+      "id": "S148",
+      "chapter_id": 17,
+      "day": 50,
+      "slot": "09:00 EST",
+      "title": "Paying An HOA $340/Month To Get Fined Over Grass Height #shorts",
+      "hook_badge": "ADULTING TRAP #4",
+      "palette": "crimson_alert",
+      "description": "Buying a $480,000 house just so retired Gary in golf shorts can measure your dandelions with digital calipers at 6:45 AM. #shorts #animation #hoa #homeowner",
+      "pinned_comment": "What is the pettiest HOA violation letter you or a neighbor have ever received?",
+      "tags": ["shorts", "animation", "hoa", "homeowner", "suburbs", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "mind_blown",
+          "expression": "angry",
+          "sfx": "slap",
+          "visual": "receipt",
+          "visual_data": {
+            "title": "HOA CITATION",
+            "items": [
+              ["Monthly Dues", "$340"],
+              ["Grass +0.3 in", "$100"],
+              ["Bin Out 6:04PM", "$75"]
+            ],
+            "total": "$515"
+          },
+          "line": "Saving for ten years to buy your own house, then paying a Homeowners Association three hundred forty dollars a month so a retired guy named Gary can fine you."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "angry",
+          "sfx": "buzz",
+          "visual": "red_flag",
+          "visual_data": {
+            "title": "BYLAW 44-B",
+            "quote": "\"Approved beige #3 only. Beige #4 = lien.\""
+          },
+          "line": "My digital brass caliper clocked your front fescue at three-point-four inches, neighbor! Plus your trash bin lingered on the curb nine minutes past sundown!"
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "scratch",
+          "visual": "equation",
+          "visual_data": {
+            "left": "MY LAND",
+            "op": "+",
+            "right": "GARY'S CLIPBOARD",
+            "result": "SERFDOM WITH WIFI"
+          },
+          "line": "Grug pay bank thirty-year mortgage for dirt, yet golf-cart dictator forbid Grug from planting tomato bush on Grug's own dirt?!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "pop",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "PROPERTY VALUES",
+            "right": "TINY FIEFDOM COSPLAY",
+            "winner": "right"
+          },
+          "line": "It's literally paying a monthly subscription to be bullied by people who peaked as fourth-grade hall monitors."
+        },
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "exhausted",
+          "sfx": "whoosh",
+          "visual": "radar",
+          "visual_data": {
+            "title": "6:45 AM LAWN",
+            "blip": "GARY SPOTTED"
+          },
+          "line": "Which makes the American Dream a hilarious plot twist that starts with..."
+        }
+      ]
+    },
+    {
+      "id": "S149",
+      "chapter_id": 17,
+      "day": 50,
+      "slot": "14:00 EST",
+      "title": "The Kitchen Tupperware Avalanche With Zero Matching Lids #shorts",
+      "hook_badge": "ADULTING TRAP #5",
+      "palette": "violet_brain",
+      "description": "37 orange-stained plastic bowls, 29 orphaned square lids from brands never manufactured on Earth, and 0 matching pairs. #shorts #animation #kitchen #relatable",
+      "pinned_comment": "Do you actually organize your food containers, or do you cram them in and slam the cabinet door fast?",
+      "tags": ["shorts", "animation", "tupperware", "kitchen humor", "adulting", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "panic",
+          "expression": "wide_shock",
+          "sfx": "thud",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "CABINET CENSUS",
+            "bars": [
+              ["STAINED TUBS", 94],
+              ["MATCHING LIDS", 3]
+            ]
+          },
+          "line": "Cracking open your lower kitchen cabinet for one leftover bowl and triggering a forty-piece plastic Tupperware avalanche where zero lids fit a single container you own."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "angry",
+          "sfx": "slap",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "GEOMETRY RAGE",
+            "value": "100%",
+            "label": "ROUND TUB / HEXAGON LID"
+          },
+          "line": "Where square blue lid come from?! Grug only buy round bowls! And why every clear tub permanently stained radioactive spaghetti orange?!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "pop",
+          "visual": "equation",
+          "visual_data": {
+            "left": "MISSING SOCK",
+            "op": "=",
+            "right": "ORPHAN LID",
+            "result": "LAUNDRY PORTAL"
+          },
+          "line": "Quantum physics hasn't proven it yet, but every dryer sock you lose reincarnates inside your kitchen cabinet as a warped margarine lid from 2017."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "rimshot",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "THROW THEM OUT",
+            "right": "SHOVE & SLAM DOOR",
+            "winner": "right"
+          },
+          "line": "Don't sort them now! Just wrap your soup bowl in tin foil, punt the plastic pile inside, and slam the hinge before gravity reacts!"
+        },
+        {
+          "speaker": "milo",
+          "pose": "shrug",
+          "expression": "smirk",
+          "sfx": "whoosh",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "BOOBY TRAP SET",
+            "points": [
+              ["9PM", "Slam Door"],
+              ["Next Night", "Forget Trap"],
+              ["9:01PM", "Ambushed!"]
+            ]
+          },
+          "line": "Setting a spring-loaded booby trap for Future You, who walks straight back into..."
+        }
+      ]
+    },
+    {
+      "id": "S150",
+      "chapter_id": 17,
+      "day": 50,
+      "slot": "19:30 EST",
+      "title": "Scheduling One 40-Minute Coffee With Adult Friends Takes 9 Weeks #shorts",
+      "hook_badge": "ADULTING TRAP #6",
+      "palette": "cobalt_tech",
+      "description": "Trying to find a Tuesday afternoon between four 30-year-olds feels like negotiating the Treaty of Versailles, and then everyone secretly hopes someone cancels. #shorts #animation #adultfriendships #comedy",
+      "pinned_comment": "Be honest: how thrilling is the dopamine rush when plans you scheduled 6 weeks ago get canceled cleanly?",
+      "tags": ["shorts", "animation", "adult friendships", "introvert humor", "millennial", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "exhausted",
+          "sfx": "ding",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "GROUP TEXT",
+            "header": "COFFEE SOON?!",
+            "body": "Next open slot: Nov 19, 2028 at 2:15 PM."
+          },
+          "line": "Texting three adult friends 'Let's grab coffee soon!' and launching a nine-week diplomatic summit across four Google Calendars like you're coordinating a NATO spacewalk."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "pop",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "AVAILABILITY",
+            "points": [
+              ["Week 2", "Dentist"],
+              ["Week 6", "Dog's Birthday"],
+              ["Week 9", "22-Min Window"]
+            ]
+          },
+          "line": "Sorry bro, October's slammed with a Costco run and two weddings—how are you looking on the third Thursday of February between two-fifteen and two-forty?"
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "buzz",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "CANCEL DOPAMINE",
+            "value": "100%",
+            "label": "SWEATPANTS VICTORY"
+          },
+          "line": "Then when day finally arrive, friend text 'raincheck?' and Grug slam DOPAMINE button so hard skull rattle! Sweet couch freedom!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "rimshot",
+          "visual": "pie_chart",
+          "visual_data": {
+            "title": "ADULT FRIENDSHIP",
+            "slices": [
+              ["SENDING REELS", 97],
+              ["SEEING FACES", 3]
+            ]
+          },
+          "line": "In kindergarten you became best friends in eight seconds over a cool stick; at thirty, friendship is just trading unhinged memes until retirement."
+        },
+        {
+          "speaker": "milo",
+          "pose": "shrug",
+          "expression": "smirk",
+          "sfx": "whoosh",
+          "visual": "funnel",
+          "visual_data": {
+            "title": "THE CYCLE",
+            "steps": [
+              "MISS YOUR FRIENDS",
+              "BOOK 2 MONTHS OUT",
+              "PRAY THEY CANCEL"
+            ]
+          },
+          "line": "Then two days later you feel lonely on the couch and catch yourself..."
+        }
+      ]
+    },
+    {
+      "id": "S151",
+      "chapter_id": 17,
+      "day": 51,
+      "slot": "09:00 EST",
+      "title": "Every Bedroom Has 'The Chair' For Half-Clean Clothes #shorts",
+      "hook_badge": "ADULTING TRAP #7",
+      "palette": "violet_brain",
+      "description": "Worn for 90 minutes to Target: too tainted for the clean closet hangers, too pure for the laundry hamper. Welcome to Clothing Purgatory. #shorts #animation #relatable #psychology",
+      "pinned_comment": "Is yours a bedroom chair, a treadmill, or the corner of your floor—and what does the pile look like in the dark?",
+      "tags": ["shorts", "animation", "clothes chair", "bedroom", "relatable humor", "psychology"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "deadpan",
+          "sfx": "pop",
+          "visual": "funnel",
+          "visual_data": {
+            "title": "LAUNDRY PURGATORY",
+            "steps": [
+              "WORN FOR 45 MINS",
+              "TOO TAINTED FOR CLOSET",
+              "THE BEDROOM CHAIR"
+            ]
+          },
+          "line": "Owning a perfectly good bedroom accent chair whose sole biological purpose is holding jeans that are too dirty for the clean closet, yet too clean for the hamper."
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "squint",
+          "sfx": "ding",
+          "visual": "pie_chart",
+          "visual_data": {
+            "title": "THE CHAIR PILE",
+            "slices": [
+              ["OUTSIDE GERMS?", 50],
+              ["STILL HAS 3 WEARS", 50]
+            ]
+          },
+          "line": "You wore that hoodie to the pharmacy for nineteen minutes—putting it back against fresh shirts feels illegal, and washing it wastes detergent."
+        },
+        {
+          "speaker": "grug",
+          "pose": "panic",
+          "expression": "wide_shock",
+          "sfx": "scratch",
+          "visual": "radar",
+          "visual_data": {
+            "title": "3:00 AM VISION",
+            "blip": "7-FOOT DEMON CROUCHING"
+          },
+          "line": "Until three in morning when seven-layer hoodie mountain morph into terrifying hunched Victorian gargoyle staring at Grug from corner!"
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "FOLD & HANG UP",
+            "right": "DUMP ON BED -> BACK TO CHAIR",
+            "winner": "right"
+          },
+          "line": "Pro tip: transfer the entire pile onto your mattress while you sit at your desk, then scoop it back onto the chair at bedtime forever!"
+        },
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "smirk",
+          "sfx": "whoosh",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "TIMES SAT ON",
+            "value": "0",
+            "label": "SINCE PURCHASE IN 2021"
+          },
+          "line": "It's the universal law of human habitats that starts the day you begin..."
+        }
+      ]
+    },
+    {
+      "id": "S152",
+      "chapter_id": 17,
+      "day": 51,
+      "slot": "14:00 EST",
+      "title": "Paying A Plumber $260 To Turn One Valve For 8 Seconds #shorts",
+      "hook_badge": "ADULTING TRAP #8",
+      "palette": "emerald_money",
+      "description": "$12 for turning the brass hex nut a quarter-inch left; $248 for knowing WHICH brass hex nut doesn't flood your living room. #shorts #animation #homeowner #comedy",
+      "pinned_comment": "Have you ever tried fixing a '5-minute YouTube DIY repair' yourself and accidentally doubled the professional bill?",
+      "tags": ["shorts", "animation", "plumber", "diy fail", "homeowner", "money"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "wide_shock",
+          "sfx": "kaching",
+          "visual": "receipt",
+          "visual_data": {
+            "title": "EMERGENCY PLUMBER",
+            "items": [
+              ["Truck Roll Fee", "$140"],
+              ["8-Sec Wrench", "$119"],
+              ["Rubber Washer", "$1"]
+            ],
+            "total": "$260"
+          },
+          "line": "Handing a plumber two hundred sixty dollars after watching him crawl under your kitchen sink, twist one brass valve for eight seconds, sigh loudly, and stand back up."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "buzz",
+          "visual": "equation",
+          "visual_data": {
+            "left": "$260",
+            "op": "/",
+            "right": "8 SECONDS",
+            "result": "$117,000 / HOUR"
+          },
+          "line": "THAT HUNDRED-SEVENTEEN-THOUSAND DOLLAR HOURLY WAGE! Next time Grug watch four-minute YouTube tutorial and twist pipe himself!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "slap",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "DIY ATTEMPT",
+            "points": [
+              ["0m", "Confident Grip"],
+              ["2m", "Snap PVC Pipe"],
+              ["4m", "Indoor Geyser"]
+            ]
+          },
+          "line": "Last time you tried a 'five-minute YouTube fix,' you sheared off the shutoff stem and turned our hallway into SeaWorld on a Sunday."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "rimshot",
+          "visual": "price_tag",
+          "visual_data": {
+            "old": "PRO FIX: $260",
+            "new": "$740 AFTER DIY",
+            "caption": "'YOU TRIED FIRST' SURCHARGE"
+          },
+          "line": "Look, turning the wrench costs ten bucks—knowing which pipe won't baptize your drywall costs two-fifty, and fixing your DIY costs triple!"
+        },
+        {
+          "speaker": "milo",
+          "pose": "shrug",
+          "expression": "exhausted",
+          "sfx": "whoosh",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "YOUR EGO",
+            "right": "COPPER PLUMBING",
+            "winner": "right"
+          },
+          "line": "Which is why true maturity is swallowing your pride, hiding your wrench, and..."
+        }
+      ]
+    },
+    {
+      "id": "S153",
+      "chapter_id": 17,
+      "day": 51,
+      "slot": "19:30 EST",
+      "title": "Sprinting Down The Driveway In Socks Chasing The 6:15AM Trash Truck #shorts",
+      "hook_badge": "ADULTING TRAP #9",
+      "palette": "crimson_alert",
+      "description": "No alarm clock on Earth hits your nervous system faster than hydraulic brakes hissing outside while your bin is still behind the garage. #shorts #animation #comedy #relatable",
+      "pinned_comment": "Have you ever done the 6AM pajama walk-of-shame while the garbage driver watched you in the side mirror?",
+      "tags": ["shorts", "animation", "garbage day", "morning panic", "suburbs", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "panic",
+          "expression": "wide_shock",
+          "sfx": "buzz",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "6:14 AM ADRENALINE",
+            "value": "500%",
+            "label": "HYDRAULIC BRAKE HISS!"
+          },
+          "line": "Bolting upright out of a dead sleep at six-fourteen AM because you heard the hydraulic hiss of the garbage truck and realized your bin is still inside the garage."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "slap",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "4-SECOND SCRAMBLE",
+            "points": [
+              ["0s", "Skip Shoes"],
+              ["2s", "Wet Dew Socks"],
+              ["4s", "110dB Wheel Rumble"]
+            ]
+          },
+          "line": "NO TIME FOR SHOES OR PANTS DIGNITY! Grug drag plastic bin down wet asphalt in mismatch socks sounding like Boeing 747 takeoff!"
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "rimshot",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "NORMAL WEEK: 10:30 AM",
+            "right": "WEEK YOU FORGET: 6:02 AM",
+            "winner": "right"
+          },
+          "line": "Notice how when you roll the cans out Wednesday night, the truck arrives at noon—forget once, and we teleport to your curb at dawn!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "pop",
+          "visual": "red_flag",
+          "visual_data": {
+            "title": "STAKES IF YOU LOSE",
+            "quote": "\"7 more days of warm salmon packaging\""
+          },
+          "line": "And if those taillights pull away while you're waving in plaid boxers, you live with last Tuesday's shrimp shells until next Thursday."
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "exhausted",
+          "sfx": "whoosh",
+          "visual": "radar",
+          "visual_data": {
+            "title": "NEXT THURSDAY",
+            "blip": "FORGOT AGAIN"
+          },
+          "line": "You swear you'll set a Wednesday reminder alarm, which guarantees next week starts with you..."
+        }
+      ]
+    }
+  ]
+}

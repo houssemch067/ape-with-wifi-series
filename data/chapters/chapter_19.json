@@ -1,0 +1,883 @@
+{
+  "chapter_id": 19,
+  "chapter_title": "Cognitive Biases Making You Lose Arguments",
+  "full_episode": {
+    "ep_id": "EP19",
+    "youtube_title": "9 Cognitive Biases Making You Lose Every Argument (Animated)",
+    "thumbnail_headline": "BRAIN RIGGED?!",
+    "thumbnail_sub": "9 BIASES SABOTAGING YOU",
+    "thumbnail_pose": "mind_blown",
+    "intro_beats": [
+      {
+        "speaker": "milo",
+        "pose": "pointer",
+        "expression": "deadpan",
+        "sfx": "pop",
+        "visual": "title_card",
+        "visual_data": {
+          "headline": "RIGGED BY YOUR SKULL",
+          "sub": "9 factory glitches masquerading as logic"
+        },
+        "line": "Welcome to Ape With WiFi, where today we explore how your brain pretends to be an objective Supreme Court justice while secretly running on spite, sunk costs, and Google Page Six."
+      },
+      {
+        "speaker": "grug",
+        "pose": "caveman_buttons",
+        "expression": "manic",
+        "sfx": "buzz",
+        "visual": "brain_meter",
+        "visual_data": {
+          "title": "OBJECTIVE LOGIC",
+          "value": "4%",
+          "label": "VIBES OVERRIDE ACTIVE"
+        },
+        "line": "Grug not biased! Grug carefully weigh all evidence that already agree with Grug and throw rest into volcano!"
+      },
+      {
+        "speaker": "chadwick",
+        "pose": "smug_glasses",
+        "expression": "smirk",
+        "sfx": "kaching",
+        "visual": "funnel",
+        "visual_data": {
+          "title": "PROFIT PIPELINE",
+          "steps": [
+            "WEAR NICE BLAZER",
+            "ANCHOR HIGH PRICE",
+            "CASH OUT"
+          ]
+        },
+        "line": "And thank goodness you do, Milo! Half of casinos, HR departments, and crypto podcasts would go bankrupt by Tuesday if humans suddenly learned probability."
+      },
+      {
+        "speaker": "chloe",
+        "pose": "skeptic_arms",
+        "expression": "deadpan",
+        "sfx": "ding",
+        "visual": "radar",
+        "visual_data": {
+          "title": "DELUSION RADAR",
+          "blip": "94 TABS OPEN"
+        },
+        "line": "Close at least twelve of your ninety-four Chrome tabs and pay attention. Here are nine cognitive biases making you lose arguments to yourself."
+      }
+    ],
+    "outro_beats": [
+      {
+        "speaker": "milo",
+        "pose": "coffee_stare",
+        "expression": "exhausted",
+        "sfx": "thud",
+        "visual": "receipt",
+        "visual_data": {
+          "title": "EGO TAX BILL",
+          "items": [
+            ["Miserable Club", "$15"],
+            ["Roulette 'Due'", "$200"],
+            ["Lowball Salary", "$14K"]
+          ],
+          "total": "$14,215"
+        },
+        "line": "So the next time your brain whispers that black is mathematically due or that you definitely predicted a stock crash, remember a caveman is driving the meat mech."
+      },
+      {
+        "speaker": "grug",
+        "pose": "panic",
+        "expression": "wide_shock",
+        "sfx": "slap",
+        "visual": "equation",
+        "visual_data": {
+          "left": "CAVE BRAIN",
+          "op": "+",
+          "right": "DEBATE",
+          "result": "PAGE 6 BLOG"
+        },
+        "line": "Grug knew all nine biases before watching video! Grug predicted entire episode last week!"
+      },
+      {
+        "speaker": "milo",
+        "pose": "shrug",
+        "expression": "smirk",
+        "sfx": "ding",
+        "visual": "vs_card",
+        "visual_data": {
+          "left": "94 OPEN TABS",
+          "right": "SUBSCRIBE FREE",
+          "winner": "right"
+        },
+        "line": "Sure you did, buddy. Hit subscribe before hindsight bias convinces you that you already clicked it."
+      }
+    ],
+    "description": "Why do you scroll past 47 peer-reviewed studies to find one sketchy blog on Google Page 6 that agrees with you? Why do you suffer through a miserable party just because you paid a $15 cover? And why does keeping 94 Chrome tabs open feel productive while melting your laptop fan?\n\nIn Chapter 19 of Ape With WiFi, Milo, Grug, Chadwick, and Chloe break down 9 cognitive biases hijacking your decisions—from Confirmation Bias, the Halo Effect, and Survivorship Bias to the Gambler's Fallacy, Salary Anchoring, and the Zeigarnik Effect.\n\nSubscribe to @ApeWithWiFi for new animated episodes & daily Shorts!\nTagline: 300,000-year-old cave brain. 5G problems.\n\n#animation #comedy #psychology #cognitivebiases #behavioraleconomics #apewithwifi",
+    "tags": [
+      "ape with wifi",
+      "cognitive biases",
+      "psychology animation",
+      "confirmation bias",
+      "sunk cost fallacy",
+      "survivorship bias",
+      "gamblers fallacy",
+      "behavioral economics",
+      "funny animation",
+      "sam onella style"
+    ]
+  },
+  "shorts": [
+    {
+      "id": "S163",
+      "chapter_id": 19,
+      "day": 55,
+      "slot": "09:00 EST",
+      "title": "Scrolling To Google Page 6 Until One Blog Agrees With You #shorts",
+      "hook_badge": "BRAIN GLITCH #1",
+      "palette": "violet_brain",
+      "description": "Confirmation bias turns 'doing your own research' into hunting down one guy from 2011 who validates your bad habits. #shorts #animation #psychology #comedy",
+      "pinned_comment": "Be honest: what's the furthest Google page you've ever dug into just to win a petty argument?",
+      "tags": ["shorts", "animation", "confirmation bias", "psychology", "comedy", "google"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "squint",
+          "sfx": "scratch",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "TRUSTED SOURCES",
+            "bars": [
+              ["47 PHDS", 6],
+              ["1 WEIRD BLOG", 99]
+            ]
+          },
+          "line": "Skipping forty-seven peer-reviewed medical studies on Google just to reach Page Six, where a guy named CrystalWizard99 finally agrees that iced coffee counts as an electrolyte."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "buzz",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "BORING DOCTORS",
+            "right": "WIZARD BLOG",
+            "winner": "right"
+          },
+          "line": "Scientists mean! Scientists say Grug need eight hours sleep and leafy greens! Wizard blog say four espressos unlock third eye! Grug trust Wizard!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "pop",
+          "visual": "equation",
+          "visual_data": {
+            "left": "YOUR OPINION",
+            "op": "+",
+            "right": "PAGE 6",
+            "result": "FAKE SCIENCE"
+          },
+          "line": "That's confirmation bias: you aren't researching the truth, you're just shopping for an alibi in a courtroom inside your own skull."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "rimshot",
+          "visual": "red_flag",
+          "visual_data": {
+            "title": "SOURCE CITED",
+            "quote": "\"TrustMeBro.blogspot.biz\""
+          },
+          "line": "Hey, if the facts refuse to match my vibe, that sounds like a skill issue for science."
+        },
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "exhausted",
+          "sfx": "whoosh",
+          "visual": "radar",
+          "visual_data": {
+            "title": "EGO SHIELD",
+            "blip": "100% LOCKED"
+          },
+          "line": "So you screenshot one sketchy typo-ridden paragraph like a Supreme Court verdict right after..."
+        }
+      ]
+    },
+    {
+      "id": "S164",
+      "chapter_id": 19,
+      "day": 55,
+      "slot": "14:00 EST",
+      "title": "Staying At A Miserable Party Just Because You Paid $15 Cover #shorts",
+      "hook_badge": "BRAIN GLITCH #2",
+      "palette": "crimson_alert",
+      "description": "The sunk-cost fallacy is why we torture ourselves for 3 hours trying to avenge fifteen dollars that are already gone. #shorts #animation #comedy #psychology",
+      "pinned_comment": "What's the worst movie, meal, or event you forced yourself to finish just because you paid for it?",
+      "tags": ["shorts", "animation", "sunk cost", "psychology", "party", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "exhausted",
+          "sfx": "thud",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "NIGHT OUT MATH",
+            "points": [
+              ["10PM", "Pay $15 Cover"],
+              ["11PM", "Hate Music"],
+              ["1AM", "Still Trapped"]
+            ]
+          },
+          "line": "Standing in a sticky basement club at one in the morning while a DJ plays airhorn remixes at surgical volume, purely because you paid a fifteen-dollar cover."
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "slap",
+          "visual": "equation",
+          "visual_data": {
+            "left": "LOST $15",
+            "op": "+",
+            "right": "MISERY",
+            "result": "STILL BROKE"
+          },
+          "line": "The fifteen dollars is already gone, Milo. Torturing your eardrums for two extra hours won't resurrect Andrew Jackson back into your wallet."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "angry",
+          "sfx": "buzz",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "STUBBORN PRIDE",
+            "value": "98%",
+            "label": "MUST GET MONEY WORTH"
+          },
+          "line": "No! If Grug go home now, fifteen shiny dollars win! Grug must suffer by subwoofer until Grug extract full monetary value!"
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "receipt",
+          "visual_data": {
+            "title": "CLUB HOSTAGE",
+            "items": [
+              ["Door Cover", "$15"],
+              ["Cup Of Tap Water", "$9"],
+              ["Coat Check", "$8"]
+            ],
+            "total": "$32"
+          },
+          "line": "Plus, we're charging nine bucks for lukewarm tap water in a plastic cup to really lock in your emotional investment."
+        },
+        {
+          "speaker": "milo",
+          "pose": "shrug",
+          "expression": "deadpan",
+          "sfx": "whoosh",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "WARM BED",
+            "right": "AVENGING $15",
+            "winner": "right"
+          },
+          "line": "That's the sunk-cost fallacy: throwing away a good night's sleep to avenge lost cash by..."
+        }
+      ]
+    },
+    {
+      "id": "S165",
+      "chapter_id": 19,
+      "day": 55,
+      "slot": "19:30 EST",
+      "title": "The Halo Effect: Why Scammers Always Wear Tailored Blazers #shorts",
+      "hook_badge": "BRAIN GLITCH #3",
+      "palette": "amber_gold",
+      "description": "Give a fraudster good posture and a tiny espresso cup and our caveman brains immediately hallucinate an ethics degree. #shorts #animation #scams #psychology",
+      "pinned_comment": "Why does a rolled-up blazer sleeve with a matte-black podcast mic instantly make red flags invisible?",
+      "tags": ["shorts", "animation", "halo effect", "psychology", "scammers", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "mind_blown",
+          "expression": "wide_shock",
+          "sfx": "pop",
+          "visual": "funnel",
+          "visual_data": {
+            "title": "HALO SCAM KIT",
+            "steps": [
+              "NAVY BLAZER",
+              "TINY ESPRESSO",
+              "WIRE FRAUD"
+            ]
+          },
+          "line": "Handing your life savings to a twenty-three-year-old crypto founder with zero revenue just because he wore a tailored navy blazer and held a tiny espresso cup."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "pie_chart",
+          "visual_data": {
+            "title": "INVESTOR DUE DILIGENCE",
+            "slices": [
+              ["JAWLINE", 82],
+              ["MATH", 18]
+            ]
+          },
+          "line": "Notice the rolled sleeves and matte-black microphone, folks. Would a guy with cheekbones this symmetrical ever flee to Dubai with your liquidity?"
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "ding",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "SHINY PELT TRUST",
+            "value": "97%",
+            "label": "CRITICAL THINKING OFF"
+          },
+          "line": "Tall man have shiny hair and crisp collar! In Pleistocene savanna, shiny pelt mean trustworthy mammoth hunter! Grug wire pension immediately!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "squint",
+          "sfx": "scratch",
+          "visual": "red_flag",
+          "visual_data": {
+            "title": "HALO EFFECT",
+            "quote": "\"Good hair = honest accountant\""
+          },
+          "line": "It's the Halo Effect: your brain sees good posture and automatically hallucinates an ethics degree and a clean FBI file."
+        },
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "exhausted",
+          "sfx": "whoosh",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "NETFLIX DOCS",
+            "header": "NEW SERIES!",
+            "body": "The Espresso Ponzi King (6 Episodes)"
+          },
+          "line": "And six months later a Netflix fraud documentary has to explain why you ended up..."
+        }
+      ]
+    },
+    {
+      "id": "S166",
+      "chapter_id": 19,
+      "day": 56,
+      "slot": "09:00 EST",
+      "title": "Survivorship Bias: Taking Career Advice From Lottery Winners #shorts",
+      "hook_badge": "BRAIN GLITCH #4",
+      "palette": "emerald_money",
+      "description": "Nobody writes a bestselling airport book called 'I Quit My Job For A Garage Startup And Moved Back With My Mom.' #shorts #animation #comedy #psychology",
+      "pinned_comment": "What's the most delusional piece of 'billionaire morning routine' advice you've ever heard?",
+      "tags": ["shorts", "animation", "survivorship bias", "psychology", "money", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "deadpan",
+          "sfx": "slap",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "GARAGE DROPOUTS",
+            "bars": [
+              ["BILLIONAIRES", 4],
+              ["SELLING MOWERS", 99]
+            ]
+          },
+          "line": "Taking career advice from a billionaire who dropped out of college in a garage, while ignoring the four million other garage dropouts currently selling used lawnmowers."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "manic",
+          "sfx": "kaching",
+          "visual": "receipt",
+          "visual_data": {
+            "title": "SELF-MADE SECRET",
+            "items": [
+              ["Cold Plunge", "$0"],
+              ["Grind Mindset", "$0"],
+              ["Uncle's Loan", "$300K"]
+            ],
+            "total": "$300K"
+          },
+          "line": "Step one: quit your day job today! Step two: manifest disruptor synergy! Step three: borrow a small three-hundred-thousand-dollar seed check from your uncle!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "rimshot",
+          "visual": "radar",
+          "visual_data": {
+            "title": "MISSING DATA",
+            "blip": "99.9% BANKRUPT"
+          },
+          "line": "Nobody interviews the bankrupt guys living behind an Applebee's because 'I Bet Everything On Artisanal Beanie Babies And Lost' doesn't sell airport paperbacks."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "wide_shock",
+          "sfx": "buzz",
+          "visual": "price_tag",
+          "visual_data": {
+            "old": "401K PLAN",
+            "new": "$5 SCRATCHER",
+            "caption": "TV WINNER SAID NEVER QUIT!"
+          },
+          "line": "Lottery winner on TV say 'Never give up on scratch-offs!' Grug liquidate emergency fund for gas-station cardboard!"
+        },
+        {
+          "speaker": "milo",
+          "pose": "shrug",
+          "expression": "smirk",
+          "sfx": "whoosh",
+          "visual": "equation",
+          "visual_data": {
+            "left": "1 FLUKE",
+            "op": "+",
+            "right": "TED TALK",
+            "result": "BAD ADVICE"
+          },
+          "line": "That's survivorship bias: mistaking a lightning strike for a repeatable business plan and blindly..."
+        }
+      ]
+    },
+    {
+      "id": "S167",
+      "chapter_id": 19,
+      "day": 56,
+      "slot": "14:00 EST",
+      "title": "Gambler's Fallacy: 'Red Hit 6 Times So Black Is Due!' #shorts",
+      "hook_badge": "BRAIN GLITCH #5",
+      "palette": "crimson_alert",
+      "description": "A plastic roulette ball does not keep a diary or care about your February rent. #shorts #animation #psychology #comedy",
+      "pinned_comment": "Have you ever watched someone say 'it's mathematically due!' right before losing twice as fast?",
+      "tags": ["shorts", "animation", "gamblers fallacy", "vegas", "psychology", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "panic",
+          "expression": "wide_shock",
+          "sfx": "scratch",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "ROULETTE BOARD",
+            "points": [
+              ["SPIN 4", "Red Again"],
+              ["SPIN 6", "Red Again"],
+              ["BRAIN", "BLACK IS DUE!"]
+            ]
+          },
+          "line": "Staring at a Vegas roulette wheel that just landed on red six times in a row and whispering, 'Black is mathematically due,' like the plastic ball owes you rent."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "buzz",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "COSMIC JUSTICE",
+            "value": "100%",
+            "label": "RENT MONEY DEPLOYED"
+          },
+          "line": "Universe crave balance! Red hogging spotlight too long! Black waiting backstage with steel chair! Grug put February rent on black!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "thud",
+          "visual": "pie_chart",
+          "visual_data": {
+            "title": "BALL MEMORY",
+            "slices": [
+              ["ZERO MEMORY", 100],
+              ["OWES YOU", 0]
+            ]
+          },
+          "line": "A brass wheel does not have a diary, Grug. Spin number seven has the exact same ruthless house edge as spin number one."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "receipt",
+          "visual_data": {
+            "title": "CASINO CHANDELIER",
+            "items": [
+              ["'It's Due' Bet", "$400"],
+              ["ATM Fee", "$12"],
+              ["Free Soda", "$0"]
+            ],
+            "total": "$412"
+          },
+          "line": "Actually, casinos installed giant glowing 'Recent Spins' scoreboards specifically to bait amateur statisticians into financing our chandelier budget."
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "exhausted",
+          "sfx": "whoosh",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "BANK ALERT",
+            "header": "SPIN #7: RED",
+            "body": "Checking balance: $3.14"
+          },
+          "line": "Red hits a seventh time, your ATM limit weeps, and yet ten minutes later you're back..."
+        }
+      ]
+    },
+    {
+      "id": "S168",
+      "chapter_id": 19,
+      "day": 56,
+      "slot": "19:30 EST",
+      "title": "How The Salary Anchoring Trap Tricks You Into Underpaying Yourself #shorts",
+      "hook_badge": "BRAIN GLITCH #6",
+      "palette": "slate_teal",
+      "description": "Whoever drops the first number sets the gravitational pull of the negotiation—even if that number is insulting. #shorts #animation #career #psychology",
+      "pinned_comment": "Have you ever found out a newer coworker made way more than you for the exact same job?",
+      "tags": ["shorts", "animation", "salary negotiation", "anchoring bias", "career", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "mind_blown",
+          "expression": "wide_shock",
+          "sfx": "slap",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "OFFICE PAYROLL",
+            "bars": [
+              ["YOUR OFFER", 48],
+              ["YOUR RAISE", 51],
+              ["FERN INTERN", 65]
+            ]
+          },
+          "line": "Walking out of a job interview proud that you negotiated forty-eight thousand dollars up to fifty-one, before discovering the intern who waters the lobby ferns makes sixty-five."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "price_tag",
+          "visual_data": {
+            "old": "$48K ANCHOR",
+            "new": "$51K DEAL!",
+            "caption": "BUDGET WAS ACTUALLY $72K"
+          },
+          "line": "Classic anchoring, champ! I toss out a disrespectful lowball number first so your brain orbits my basement instead of the actual market rate."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "ding",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "NEGOTIATOR EGO",
+            "value": "95%",
+            "label": "WON $3K COUPON!"
+          },
+          "line": "Boss man say forty-eight! Grug counter fifty-one! Three thousand extra berries! Grug master wolf of Wall Street!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "squint",
+          "sfx": "pop",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "YOUR VICTORY",
+            "right": "HR ANCHOR TRAP",
+            "winner": "right"
+          },
+          "line": "You didn't win a raise; you just fought tooth and nail for a slightly shinier coupon inside his discount bin."
+        },
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "exhausted",
+          "sfx": "whoosh",
+          "visual": "funnel",
+          "visual_data": {
+            "title": "ANCHOR GRAVITY",
+            "steps": [
+              "LOWBALL OFFER",
+              "TINY BUMP",
+              "UNDERPAID"
+            ]
+          },
+          "line": "Whoever drops the first number sets gravitational pull for the entire room, leaving you..."
+        }
+      ]
+    },
+    {
+      "id": "S169",
+      "chapter_id": 19,
+      "day": 57,
+      "slot": "09:00 EST",
+      "title": "The Bystander Effect In A 30-Person Work Group Chat #shorts",
+      "hook_badge": "BRAIN GLITCH #7",
+      "palette": "cobalt_tech",
+      "description": "Ask 1 coworker for help and it gets fixed; ask 30 coworkers with @here and 29 immediately pretend to be potted plants. #shorts #animation #workhumor #psychology",
+      "pinned_comment": "How long do you wait in a group chat hoping literally anyone else replies to an urgent message first?",
+      "tags": ["shorts", "animation", "bystander effect", "slack", "office humor", "psychology"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "deadpan",
+          "sfx": "buzz",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "WORK SLACK (30)",
+            "header": "@HERE URGENT!!",
+            "body": "Server on fire! Seen by 29. Replies: 0"
+          },
+          "line": "Watching an urgent 'Can SOMEONE fix the broken checkout server?!' message sit untouched in a thirty-person Slack channel for four hours while everyone prays Karen from QA types first."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "wide_shock",
+          "sfx": "scratch",
+          "visual": "radar",
+          "visual_data": {
+            "title": "STEALTH MODE",
+            "blip": "0 MOVEMENT"
+          },
+          "line": "Thirty apes around campfire! If Grug stay completely motionless like houseplant, maybe problem hunt different ape!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "pop",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "CHANCE OF HELP",
+            "bars": [
+              ["ASK 1 PERSON", 92],
+              ["ASK 30 PEOPLE", 7]
+            ]
+          },
+          "line": "Psychologists call it the Bystander Effect: ask one person and they move; ask thirty people and twenty-nine suddenly develop temporary blindness."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "rimshot",
+          "visual": "red_flag",
+          "visual_data": {
+            "title": "FRIDAY 4:58 PM",
+            "quote": "\"Team, quick favor for SOMEONE!\""
+          },
+          "line": "Pro manager tip: I tag @here at four-fifty-eight PM on Friday so everyone shares equal trauma and zero accountability."
+        },
+        {
+          "speaker": "milo",
+          "pose": "shrug",
+          "expression": "exhausted",
+          "sfx": "whoosh",
+          "visual": "equation",
+          "visual_data": {
+            "left": "30 ADULTS",
+            "op": "+",
+            "right": "GROUP CHAT",
+            "result": "ZERO REPLIES"
+          },
+          "line": "Diffusion of responsibility turns thirty salaried adults into silent digital statues..."
+        }
+      ]
+    },
+    {
+      "id": "S170",
+      "chapter_id": 19,
+      "day": 57,
+      "slot": "14:00 EST",
+      "title": "Hindsight Bias: 'I Totally Knew That Stock Would Crash!' #shorts",
+      "hook_badge": "BRAIN GLITCH #8",
+      "palette": "amber_gold",
+      "description": "Everyone turns into Nostradamus 48 hours after the chart turns red and they quietly delete their rocket-emoji tweets. #shorts #animation #investing #psychology",
+      "pinned_comment": "Who in your life claims they 'saw it coming all along' after literally every sports game or market crash?",
+      "tags": ["shorts", "animation", "hindsight bias", "stocks", "psychology", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "squint",
+          "sfx": "scratch",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "COWORKER MEMORY",
+            "points": [
+              ["TUE", "Buy At Peak!"],
+              ["THU", "Down 74%"],
+              ["FRI", "I Knew It!"]
+            ]
+          },
+          "line": "Listening to your coworker announce, 'Oh, it was so obvious that tech stock was gonna crash,' forty-eight hours after he quietly stopped bragging about buying it at the peak."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "pop",
+          "visual": "red_flag",
+          "visual_data": {
+            "title": "DELETED TWEET",
+            "quote": "\"MORTGAGING HOUSE FOR DOGECOIN 2.0\""
+          },
+          "line": "Look, the macro headwinds were crystal clear in retrospect! Ignore my deleted tweets with seventeen rocket emojis from Tuesday."
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "slap",
+          "visual": "pie_chart",
+          "visual_data": {
+            "title": "ACTUAL FORESIGHT",
+            "slices": [
+              ["PURE GUESSING", 96],
+              ["PROPHECY", 4]
+            ]
+          },
+          "line": "Hindsight bias rewrites your memory right after the scoreboard lights up so you never have to admit you were guessing like a golden retriever."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "ding",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "RETRO GENIUS",
+            "value": "100%",
+            "label": "MEMORY EDITED LIVE"
+          },
+          "line": "Once Grug see thunder strike tree, Grug remember predicting exact lightning bolt whole week!"
+        },
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "exhausted",
+          "sfx": "whoosh",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "HUMILITY",
+            "right": "FAKE PROPHECY",
+            "winner": "right"
+          },
+          "line": "Your brain edits its own history books to protect your ego, leaving everyone at lunch..."
+        }
+      ]
+    },
+    {
+      "id": "S171",
+      "chapter_id": 19,
+      "day": 57,
+      "slot": "19:30 EST",
+      "title": "Why You Keep 94 Chrome Tabs Open For 'Later' (Zeigarnik Effect) #shorts",
+      "hook_badge": "BRAIN GLITCH #9",
+      "palette": "violet_brain",
+      "description": "Closing that sourdough starter recipe tab from 2023 feels like admitting defeat, even if your laptop sounds like a jet engine. #shorts #animation #relatable #psychology",
+      "pinned_comment": "Look at your browser right now—how many open tabs are staring back at you?",
+      "tags": ["shorts", "animation", "zeigarnik effect", "chrome tabs", "adhd humor", "psychology"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "panic",
+          "expression": "wide_shock",
+          "sfx": "buzz",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "CHROME RAM",
+            "header": "94 TABS OPEN",
+            "body": "Laptop fan cleared for runway takeoff."
+          },
+          "line": "Refusing to close ninety-four microscopic Chrome tabs until the icons shrink into unrecognizable pixel crumbs and your laptop fan sounds like a Boeing 737 on takeoff."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "slap",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "TAB HOARDING",
+            "value": "99%",
+            "label": "DO NOT CLICK LITTLE X!"
+          },
+          "line": "Tab forty-two have sourdough starter recipe from 2023! If Grug click little X, future sourdough Milo die forever!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "pop",
+          "visual": "equation",
+          "visual_data": {
+            "left": "OPEN TAB",
+            "op": "+",
+            "right": "ZERO WORK",
+            "result": "FAKE PROGRESS"
+          },
+          "line": "It's the Zeigarnik Effect: unfinished tasks hijack your working memory like unpaid parking tickets, so leaving tabs open fakes progress without doing actual work."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "funnel",
+          "visual_data": {
+            "title": "RAM MELTDOWN",
+            "steps": [
+              "SAVE FOR LATER",
+              "NEVER READ IT",
+              "CRASH REBOOT"
+            ]
+          },
+          "line": "That's why productivity apps sell tab-organizers for your tab-organizers—turning procrastination into six gigabytes of RAM anxiety."
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "exhausted",
+          "sfx": "whoosh",
+          "visual": "pie_chart",
+          "visual_data": {
+            "title": "YOUR 94 TABS",
+            "slices": [
+              ["ACTUALLY READ", 3],
+              ["EMOTIONAL HOARD", 97]
+            ]
+          },
+          "line": "Instead of reading a single article, you hoard digital homework for an imaginary Saturday by..."
+        }
+      ]
+    }
+  ]
+}

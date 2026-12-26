@@ -1,0 +1,862 @@
+{
+  "chapter_id": 29,
+  "chapter_title": "Brain Hacks That Actually Work On Lazy Apes",
+  "full_episode": {
+    "ep_id": "EP29",
+    "youtube_title": "9 Brain Hacks That Actually Work On Lazy Procrastinators (Animated)",
+    "thumbnail_headline": "OUTSMART YOUR BRAIN!",
+    "thumbnail_sub": "9 LAZY APE CHEAT CODES",
+    "thumbnail_pose": "mind_blown",
+    "intro_beats": [
+      {
+        "speaker": "milo",
+        "pose": "pointer",
+        "expression": "smirk",
+        "sfx": "pop",
+        "visual": "title_card",
+        "visual_data": {
+          "headline": "LAZY APE HACKS 101",
+          "sub": "Zero 4AM ice baths required"
+        },
+        "line": "Welcome to Ape With WiFi, where today we throw out fake hustle-bro willpower and use real behavioral psychology to outsmart the lazy toddler living inside your skull."
+      },
+      {
+        "speaker": "chadwick",
+        "pose": "smug_glasses",
+        "expression": "manic",
+        "sfx": "slap",
+        "visual": "red_flag",
+        "visual_data": {
+          "title": "HUSTLE MYTH",
+          "quote": "\"Plunge into frozen gravel at 3:45 AM!\""
+        },
+        "line": "Wait, Milo, you don't want my nine-hundred-dollar Notion habit tracker or raw bull-liver smoothies?!"
+      },
+      {
+        "speaker": "grug",
+        "pose": "caveman_buttons",
+        "expression": "deadpan",
+        "sfx": "buzz",
+        "visual": "brain_meter",
+        "visual_data": {
+          "title": "WILLPOWER TANK",
+          "value": "4%",
+          "label": "COUCH GRAVITY TOO STRONG"
+        },
+        "line": "Willpower bounce right off Grug! Only way Grug move is sneaky bribery and hiding cookies on tall shelf!"
+      },
+      {
+        "speaker": "chloe",
+        "pose": "skeptic_arms",
+        "expression": "smirk",
+        "sfx": "ding",
+        "visual": "radar",
+        "visual_data": {
+          "title": "SCIENCE CHECK",
+          "blip": "9 REAL TRICKS"
+        },
+        "line": "Stop fighting three hundred thousand years of lazy genetics and start exploiting them. Let's go."
+      }
+    ],
+    "outro_beats": [
+      {
+        "speaker": "milo",
+        "pose": "pointer",
+        "expression": "smirk",
+        "sfx": "ding",
+        "visual": "equation",
+        "visual_data": {
+          "left": "TINY FRICTION",
+          "op": ">",
+          "right": "FAKE GRINDSET",
+          "result": "ACTUAL PROGRESS"
+        },
+        "line": "So stop waiting for magical Tuesday motivation—hide your phone in the kitchen, bribe yourself with trashy podcasts, and build systems dumb enough for a sleepy primate."
+      },
+      {
+        "speaker": "grug",
+        "pose": "caveman_buttons",
+        "expression": "manic",
+        "sfx": "pop",
+        "visual": "brain_meter",
+        "visual_data": {
+          "title": "CAVEMAN STATUS",
+          "value": "100%",
+          "label": "SUCCESSFULLY BAMBOOZLED"
+        },
+        "line": "Grug put on one running shoe as trick and accidentally jogged two miles! Sorcery!"
+      },
+      {
+        "speaker": "milo",
+        "pose": "shrug",
+        "expression": "smirk",
+        "sfx": "kaching",
+        "visual": "vs_card",
+        "visual_data": {
+          "left": "OVERTHINKING",
+          "right": "SUBSCRIBE FREE",
+          "winner": "right"
+        },
+        "line": "Use the two-second rule on that subscribe button right now before Grug gets distracted by a shiny tab."
+      }
+    ],
+    "description": "Why does willpower always lose at 9:30 PM, yet hiding your phone in the kitchen raises your IQ overnight? Why does a 10-minute email take 4 hours when your afternoon is empty?\n\nIn Chapter 29 of Ape With WiFi, Milo, Grug, Chadwick, and Chloe break down 9 real behavioral-psychology brain hacks built for lazy humans—from the 2-Minute Friction Trick, Ulysses Pacts, and Ghrelin grocery defense to 3AM Zeigarnik brain-dumps, Temptation Bundling, and automated savings.\n\nSubscribe to @ApeWithWiFi for daily animated Shorts & full episodes!\nTagline: 300,000-year-old cave brain. 5G problems.\n\n#animation #comedy #psychology #productivity #brainhacks #apewithwifi",
+    "tags": [
+      "ape with wifi",
+      "brain hacks",
+      "psychology tricks",
+      "stop procrastinating",
+      "parkinsons law",
+      "zeigarnik effect",
+      "behavioral economics",
+      "temptation bundling",
+      "animated commentary",
+      "sam onella style"
+    ]
+  },
+  "shorts": [
+    {
+      "id": "S253",
+      "chapter_id": 29,
+      "day": 85,
+      "slot": "09:00 EST",
+      "title": "The 2-Minute Trick That Scams Your Brain Into Starting Work #shorts",
+      "hook_badge": "LAZY APE HACK #1",
+      "palette": "violet_brain",
+      "description": "Your brain hates starting huge projects, so lie to it like you're sneaking a dog into the vet. #shorts #animation #psychology #productivity",
+      "pinned_comment": "What task have you been putting off all week that actually takes 90 seconds to start?",
+      "tags": ["shorts", "animation", "procrastination", "2 minute rule", "psychology", "brain hacks"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "smirk",
+          "sfx": "pop",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "\"CLEAN HOUSE\"",
+            "right": "\"WASH 1 FORK\"",
+            "winner": "right"
+          },
+          "line": "Lying directly to your own caveman brain by promising you will only open the Google Doc and type one terrible sentence before quitting."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "wide_shock",
+          "sfx": "buzz",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "THREAT ALARM",
+            "value": "3%",
+            "label": "ONE FORK NOT SCARY"
+          },
+          "line": "'Write twenty-page tax report' sound like mammoth attack—Grug hide! 'Open laptop lid for ninety seconds' sound harmless—Grug fall for trap!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "smirk",
+          "sfx": "ding",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "ENERGY COST",
+            "bars": [
+              ["STARTING", 92],
+              ["KEEPING GOING", 18]
+            ]
+          },
+          "line": "Neuroscience shows ninety percent of procrastination friction is ignition; once you tie both sneakers, momentum hijacks the wheel."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "manic",
+          "sfx": "slap",
+          "visual": "red_flag",
+          "visual_data": {
+            "title": "HUSTLE FAIL",
+            "quote": "\"Do 4 hours on Day 1 or quit!\""
+          },
+          "line": "Wait, so instead of planning a militant three-hour gym routine I abandon by Wednesday, I just put on shorts?"
+        },
+        {
+          "speaker": "milo",
+          "pose": "shrug",
+          "expression": "smirk",
+          "sfx": "whoosh",
+          "visual": "funnel",
+          "visual_data": {
+            "title": "CAVEMAN BAIT",
+            "steps": [
+              "TINY 2-MIN LIE",
+              "FRICTION DROPS",
+              "TASK FINISHED"
+            ]
+          },
+          "line": "Outsmarting procrastination almost always comes down to..."
+        }
+      ]
+    },
+    {
+      "id": "S254",
+      "chapter_id": 29,
+      "day": 85,
+      "slot": "14:00 EST",
+      "title": "Why A Face-Down Phone On Your Desk Still Lowers Your IQ #shorts",
+      "hook_badge": "LAZY APE HACK #2",
+      "palette": "cobalt_tech",
+      "description": "Even turned face-down on silent, your phone burns background RAM just persuading your brain NOT to grab it. #shorts #animation #psychology #focus",
+      "pinned_comment": "Try tossing your phone in another room for 30 minutes today—how many phantom pocket reaches did you catch?",
+      "tags": ["shorts", "animation", "focus hack", "phone addiction", "psychology", "study tips"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "mind_blown",
+          "expression": "wide_shock",
+          "sfx": "ding",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "TEST SCORE IQ",
+            "bars": [
+              ["PHONE ON DESK", 62],
+              ["OTHER ROOM", 94]
+            ]
+          },
+          "line": "Banishing your smartphone to the kitchen counter while you work because UT Austin researchers proved a silent, face-down phone on your desk still measurably drains your IQ."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "buzz",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "BACKGROUND RAM",
+            "value": "42%",
+            "label": "STARING AT BLACK GLASS"
+          },
+          "line": "Glowing candy rectangle three inches from hand! Half of Grug brain busy wrestling Grug hand not to tap it!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "pop",
+          "visual": "equation",
+          "visual_data": {
+            "left": "RESISTING PHONE",
+            "op": "=",
+            "right": "CPU THROTTLED",
+            "result": "BRAIN DRAIN"
+          },
+          "line": "It's like trying to diet with a warm glazed donut taped to your keyboard—resisting it burns your working memory."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "rimshot",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "FOCUS APP",
+            "header": "$9.99/MONTH",
+            "body": "Unlock phone to check your focus streak!"
+          },
+          "line": "And I bought three productivity apps on my phone to stop checking my phone, which just made me check my phone!"
+        },
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "smirk",
+          "sfx": "whoosh",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "WILLPOWER",
+            "right": "KITCHEN DRAWER",
+            "winner": "right"
+          },
+          "line": "Doubling your focus span for zero dollars is literally as dumb as..."
+        }
+      ]
+    },
+    {
+      "id": "S255",
+      "chapter_id": 29,
+      "day": 85,
+      "slot": "19:30 EST",
+      "title": "How 20 Seconds Of Laziness Beats Any Bad Habit (Ulysses Pact) #shorts",
+      "hook_badge": "LAZY APE HACK #3",
+      "palette": "amber_gold",
+      "description": "Weaponize your own laziness against your worst impulses by making bad habits mildly annoying to reach. #shorts #animation #psychology #habits",
+      "pinned_comment": "What annoying 20-second barrier actually stopped you from impulse-scrolling or impulse-buying?",
+      "tags": ["shorts", "animation", "ulysses pact", "atomic habits", "psychology", "self improvement"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "smirk",
+          "sfx": "pop",
+          "visual": "equation",
+          "visual_data": {
+            "left": "BAD IMPULSE",
+            "op": "+",
+            "right": "20s ANNOYANCE",
+            "result": "HABIT DIES"
+          },
+          "line": "Weaponizing your own monumental laziness through a Ulysses Pact—where daytime-you booby-traps nighttime-you with twenty seconds of mild inconvenience."
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "ding",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "20-SEC BARRIER",
+            "points": [
+              ["0s", "Crave Scroll"],
+              ["8s", "Need Password"],
+              ["15s", "\"Ugh, Nevermind\""]
+            ]
+          },
+          "line": "Delete saved credit cards from shopping sites, log out of social apps, and unplug the console after playing."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "exhausted",
+          "sfx": "thud",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "WALK TO WALLET",
+            "right": "STAY UNDER BLANKET",
+            "winner": "right"
+          },
+          "line": "Midnight Grug want forty-dollar LED frog hat! Website ask for sixteen-digit card across cold bedroom! Grug too cozy—go sleep!"
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "angry",
+          "sfx": "kaching",
+          "visual": "price_tag",
+          "visual_data": {
+            "old": "1-CLICK BUY",
+            "new": "FIND WALLET",
+            "caption": "SAVED $1,400 THIS YEAR"
+          },
+          "line": "Hey! Silicon Valley spent billions inventing one-click checkout specifically so your brain couldn't wake up in time!"
+        },
+        {
+          "speaker": "milo",
+          "pose": "shrug",
+          "expression": "smirk",
+          "sfx": "rimshot",
+          "visual": "radar",
+          "visual_data": {
+            "title": "SLOTH SHIELD",
+            "blip": "100% EFFECTIVE"
+          },
+          "line": "You never needed iron discipline when you could win simply by..."
+        }
+      ]
+    },
+    {
+      "id": "S256",
+      "chapter_id": 29,
+      "day": 86,
+      "slot": "09:00 EST",
+      "title": "Why Grocery Shopping Hungry Turns Into A $240 Snack Heist #shorts",
+      "hook_badge": "LAZY APE HACK #4",
+      "palette": "crimson_alert",
+      "description": "Walk into Trader Joe's on an empty stomach and the hunger hormone ghrelin takes the steering wheel like a raccoon in a bakery. #shorts #animation #comedy #psychology",
+      "pinned_comment": "What is the most unhinged item hungry-you ever threw into a grocery cart with zero meal plan?",
+      "tags": ["shorts", "animation", "grocery shopping", "psychology", "money saving", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "panic",
+          "expression": "wide_shock",
+          "sfx": "scratch",
+          "visual": "receipt",
+          "visual_data": {
+            "title": "5:30 PM GROCERY",
+            "items": [
+              ["3 Party Cakes", "$42"],
+              ["7 Cheese Wheels", "$64"],
+              ["Actual Dinner", "$0"]
+            ],
+            "total": "$218"
+          },
+          "line": "Walking into a grocery store on an empty stomach at five-thirty P.M. and letting the hunger hormone ghrelin hijack your cart like an escaped Trash Panda."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "buzz",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "FAMINE MODE",
+            "value": "100%",
+            "label": "GRAB ALL SUGAR & FAT"
+          },
+          "line": "Hypothalamus convinced winter famine starting tonight! Ignore broccoli—load family-size garlic knots, waffle cones, and mystery jerky!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "pop",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "IMPULSE SPEND",
+            "bars": [
+              ["ATE APPLE 1ST", 18],
+              ["SHOPPED HUNGRY", 89]
+            ]
+          },
+          "line": "Studies show hungry shoppers spend up to sixty percent more—and somehow still own zero ingredients that combine into an actual meal."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "radar",
+          "visual_data": {
+            "title": "BAKERY VENT",
+            "blip": "CINNAMON GAS ON"
+          },
+          "line": "Why do you think supermarkets pump warm rotisserie-chicken and cinnamon-roll air right toward the entrance doors?"
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "exhausted",
+          "sfx": "thud",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "$1 BANANA FIRST",
+            "right": "$90 JUNK TAX",
+            "winner": "left"
+          },
+          "line": "Eating one boring spoonful of peanut butter beforehand saves you from..."
+        }
+      ]
+    },
+    {
+      "id": "S257",
+      "chapter_id": 29,
+      "day": 86,
+      "slot": "14:00 EST",
+      "title": "Why Writing Tasks On Paper Stops 3AM Brain Panic Instantly #shorts",
+      "hook_badge": "LAZY APE HACK #5",
+      "palette": "slate_teal",
+      "description": "Your brain screams unfinished chores at 3:14 AM because of the Zeigarnik Effect—unless you trick it with cheap paper. #shorts #animation #psychology #sleep",
+      "pinned_comment": "Why does our brain wait until our head hits the pillow to remember an email from 2022?",
+      "tags": ["shorts", "animation", "zeigarnik effect", "overthinking", "sleep hack", "psychology"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "panic",
+          "expression": "wide_shock",
+          "sfx": "buzz",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "BRAIN 3:14 AM",
+            "header": "WAKE UP NOW!",
+            "body": "You forgot dentist + passport expires!"
+          },
+          "line": "Keeping a cheap notepad beside your bed to dump unfinished chores onto paper, which instantly mutes the three A.M. Zeigarnik alarm screaming inside your skull."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "scratch",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "OPEN TAB PANIC",
+            "value": "99%",
+            "label": "REPLAYING TASK ON LOOP"
+          },
+          "line": "If Grug stop repeating 'buy dish soap, email Kevin' every twelve seconds in dark, Grug afraid Grug forget forever!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "smirk",
+          "sfx": "ding",
+          "visual": "equation",
+          "visual_data": {
+            "left": "OPEN LOOP",
+            "op": "->",
+            "right": "INK ON PAPER",
+            "result": "ALARM SHUT OFF"
+          },
+          "line": "Psychologist Bluma Zeigarnik proved your brain treats unscheduled tasks like a smoke detector—writing a specific time to handle it closes the loop."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "wide_shock",
+          "sfx": "slap",
+          "visual": "red_flag",
+          "visual_data": {
+            "title": "DON'T USE PHONE",
+            "quote": "\"Opened Notes app -> 90m on Reels\""
+          },
+          "line": "Wait, why paper? Because last night I unlocked my phone to type one reminder and accidentally watched raccoon carpentry until sunrise."
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "smirk",
+          "sfx": "pop",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "3AM SPIRAL",
+            "right": "$2 NOTEPAD",
+            "winner": "right"
+          },
+          "line": "Falling asleep twenty minutes faster genuinely comes down to..."
+        }
+      ]
+    },
+    {
+      "id": "S258",
+      "chapter_id": 29,
+      "day": 86,
+      "slot": "19:30 EST",
+      "title": "Why A 10-Minute Email Takes 4 Hours When You're Free All Day #shorts",
+      "hook_badge": "LAZY APE HACK #6",
+      "palette": "amber_gold",
+      "description": "Parkinson's Law: give yourself 6 hours for one slide deck and your brain will spend 5 hours and 45 minutes picking font sizes. #shorts #animation #psychology #adhd",
+      "pinned_comment": "How much faster do you magically work when your laptop battery hits 7% and you forgot the charger?",
+      "tags": ["shorts", "animation", "parkinsons law", "procrastination", "productivity", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "squint",
+          "sfx": "pop",
+          "visual": "pie_chart",
+          "visual_data": {
+            "title": "4-HOUR EMAIL",
+            "slices": [
+              ["FONT TWEAKING", 45],
+              ["SNACK TRIPS", 50],
+              ["ACTUAL TYPING", 5]
+            ]
+          },
+          "line": "Giving yourself an entire empty Saturday to send one ten-minute email and watching Parkinson's Law inflate that tiny chore into a four-hour psychological hostage standoff."
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "ding",
+          "visual": "equation",
+          "visual_data": {
+            "left": "WORK",
+            "op": "=",
+            "right": "TIME ALLOWED",
+            "result": "GAS EXPANSION"
+          },
+          "line": "Work expands like gas to fill whatever container you give it—give a task six hours, it takes six hours."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "buzz",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "7% BATTERY MODE",
+            "value": "400%",
+            "label": "GOD-TIER TYPING SPEED"
+          },
+          "line": "Yet put Grug on laptop at six percent battery with no charger—Grug finish whole project in eleven minutes flat!"
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "rimshot",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "FAKE DEADLINE",
+            "points": [
+              ["00:00", "Start 15m Timer"],
+              ["09:00", "Pure Focus"],
+              ["14:30", "Sent & Free!"]
+            ]
+          },
+          "line": "Set an aggressive fifteen-minute kitchen timer or book coffee right after, and suddenly you stop debating whether 'Best' sounds passive-aggressive."
+        },
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "smirk",
+          "sfx": "whoosh",
+          "visual": "radar",
+          "visual_data": {
+            "title": "FREE DAY TRAP",
+            "blip": "DANGER ZONE"
+          },
+          "line": "Nothing destroys an entire weekend faster than..."
+        }
+      ]
+    },
+    {
+      "id": "S259",
+      "chapter_id": 29,
+      "day": 87,
+      "slot": "09:00 EST",
+      "title": "Bribing Yourself Onto The Treadmill With Trashy Drama (Temptation Bundling) #shorts",
+      "hook_badge": "LAZY APE HACK #7",
+      "palette": "violet_brain",
+      "description": "Lock your favorite trashy reality show behind folding laundry or walking on a treadmill, and watch Grug beg to do cardio. #shorts #animation #psychology #fitness",
+      "pinned_comment": "What guilty-pleasure show or podcast could genuinely bribe you into doing cardio or dishes?",
+      "tags": ["shorts", "animation", "temptation bundling", "workout motivation", "psychology", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "smirk",
+          "sfx": "ding",
+          "visual": "equation",
+          "visual_data": {
+            "left": "BORING CHORE",
+            "op": "+",
+            "right": "TRASHY GOSSIP",
+            "result": "DOPAMINE BRIBE"
+          },
+          "line": "Locking your favorite unhinged celebrity-divorce podcast strictly behind the gym treadmill through Temptation Bundling so your brain starts begging to do cardio."
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "smirk",
+          "sfx": "pop",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "GYM ATTENDANCE",
+            "bars": [
+              ["PURE GRIT", 24],
+              ["BUNDLED DRAMA", 78]
+            ]
+          },
+          "line": "Wharton economist Katy Milkman tested this by locking cliffhanger audiobooks inside the campus gym—attendance jumped fifty-one percent."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "buzz",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "CLIFFHANGER FUEL",
+            "value": "99%",
+            "label": "MUST HEAR EPISODE 4"
+          },
+          "line": "Grug hate folding laundry! But Grug ONLY allowed to watch trashy wedding meltdown show while folding socks! Suddenly Grug fold everything!"
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "wide_shock",
+          "sfx": "rimshot",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "DISCIPLINE",
+            "right": "PETTY DRAMA",
+            "winner": "right"
+          },
+          "line": "Bro, I accidentally walked four miles on incline twelve just to find out who stole the bride's catering deposit!"
+        },
+        {
+          "speaker": "milo",
+          "pose": "shrug",
+          "expression": "smirk",
+          "sfx": "whoosh",
+          "visual": "funnel",
+          "visual_data": {
+            "title": "BRAIN HOSTAGE",
+            "steps": [
+              "PICK ADDICTION",
+              "PAIR WITH CHORE",
+              "FREE ABS"
+            ]
+          },
+          "line": "Tricking a dopamine-starved primate into healthy habits starts with..."
+        }
+      ]
+    },
+    {
+      "id": "S260",
+      "chapter_id": 29,
+      "day": 87,
+      "slot": "14:00 EST",
+      "title": "Why You Must Hide Money Before Your Caveman Brain Sees It #shorts",
+      "hook_badge": "LAZY APE HACK #8",
+      "palette": "emerald_money",
+      "description": "'I'll save whatever is left at the end of the month' has a 0% survival rate in human history. #shorts #animation #personalfinance #psychology",
+      "pinned_comment": "Be honest: if an extra $200 sits visible in your checking account on Friday, does it survive until Monday?",
+      "tags": ["shorts", "animation", "saving money", "personal finance", "behavioral economics", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "funnel",
+          "visual_data": {
+            "title": "PAYDAY SIPHON",
+            "steps": [
+              "PAYCHECK HITS",
+              "AUTO-HIDE 15%",
+              "SPEND THE REST"
+            ]
+          },
+          "line": "Setting an automated payday transfer to siphon savings into a separate bank eight seconds before your caveman brain even checks your checking balance."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "buzz",
+          "visual": "equation",
+          "visual_data": {
+            "left": "VISIBLE $300",
+            "op": "=",
+            "right": "FREE TACO MONEY",
+            "result": "$0 SAVED"
+          },
+          "line": "If Grug see extra three hundred dollars in checking app, Grug brain scream 'WE RICH, ORDER SWORD ON INTERNET!'"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "pop",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "SAVINGS RATE",
+            "bars": [
+              ["SAVE LEFTOVERS", 6],
+              ["AUTO-DEFAULT", 88]
+            ]
+          },
+          "line": "Nobel winner Richard Thaler proved default-bias runs human finance: promising to 'save whatever's left on the thirtieth' never leaves a dime."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "ding",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "HIDDEN VAULT",
+            "header": "NO DEBIT CARD",
+            "body": "Transfer takes 3 business days."
+          },
+          "line": "Put it in an online high-yield account with no debit card, and your own laziness won't wait three business days to raid it."
+        },
+        {
+          "speaker": "milo",
+          "pose": "shrug",
+          "expression": "smirk",
+          "sfx": "rimshot",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "BUDGET GUILT",
+            "right": "INVISIBLE CASH",
+            "winner": "right"
+          },
+          "line": "Building actual wealth without budgeting spreadsheets begins by..."
+        }
+      ]
+    },
+    {
+      "id": "S261",
+      "chapter_id": 29,
+      "day": 87,
+      "slot": "19:30 EST",
+      "title": "Why A Boring 10-Minute Walk Reboots Overthinking Instantly #shorts",
+      "hook_badge": "LAZY APE HACK #9",
+      "palette": "slate_teal",
+      "description": "You don't hate your whole life at 3 PM—you're just an indoor mammal that hasn't seen optic flow or oxygen since breakfast. #shorts #animation #psychology #mentalhealth",
+      "pinned_comment": "Do you call it a 'stupid little mental health walk' even when you grudgingly admit it works every single time?",
+      "tags": ["shorts", "animation", "mental health walk", "overthinking", "neuroscience", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "deadpan",
+          "sfx": "pop",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "9 HUSTLE VIDEOS",
+            "right": "10-MIN WALK",
+            "winner": "right"
+          },
+          "line": "Taking an aggressively boring ten-minute walk outside with zero headphones because forward optic flow quiets an overthinking amygdala faster than forty motivational videos."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "angry",
+          "sfx": "slap",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "INDOOR ZOO CAGE",
+            "value": "97%",
+            "label": "ENCLOSURE ENRICHMENT: 0"
+          },
+          "line": "Grug sit hunched in dim drywall cube for seven hours staring at glowing glass and wonder why skull feel like microwave!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "smirk",
+          "sfx": "ding",
+          "visual": "equation",
+          "visual_data": {
+            "left": "WALKING",
+            "op": "+",
+            "right": "PASSING TREES",
+            "result": "LOWER CORTISOL"
+          },
+          "line": "When trees and sidewalks physically move past your peripheral vision, it signals your nervous system that you aren't trapped or cornered."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "squint",
+          "sfx": "rimshot",
+          "visual": "red_flag",
+          "visual_data": {
+            "title": "ANNOYING TRUTH",
+            "quote": "\"Ugh, the stupid little walk worked\""
+          },
+          "line": "Honestly, the most infuriating part of adulthood is stomping outside furious and realizing six minutes later we're basically golden retrievers."
+        },
+        {
+          "speaker": "milo",
+          "pose": "shrug",
+          "expression": "smirk",
+          "sfx": "whoosh",
+          "visual": "radar",
+          "visual_data": {
+            "title": "BRAIN REBOOT",
+            "blip": "SUNLIGHT FOUND"
+          },
+          "line": "Half your existential crises evaporate within minutes of..."
+        }
+      ]
+    }
+  ]
+}

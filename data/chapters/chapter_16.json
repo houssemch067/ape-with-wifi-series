@@ -1,0 +1,881 @@
+{
+  "chapter_id": 16,
+  "chapter_title": "School, Exams & Academic Trauma",
+  "full_episode": {
+    "ep_id": "EP16",
+    "youtube_title": "9 School & College Scams That Broke Our Brains (Animated)",
+    "thumbnail_headline": "$290 FOR PAPER?!",
+    "thumbnail_sub": "9 ACADEMIC TRAUMAS EXPOSED",
+    "thumbnail_pose": "panic",
+    "intro_beats": [
+      {
+        "speaker": "milo",
+        "pose": "pointer",
+        "expression": "deadpan",
+        "sfx": "pop",
+        "visual": "title_card",
+        "visual_data": {
+          "headline": "ACADEMIC TRAUMA 101",
+          "sub": "16 years of Scantrons, zero clue what an escrow is"
+        },
+        "line": "Welcome to Ape With WiFi, where today we revisit the education system: sixteen magical years of raising your hand for permission to pee so you can graduate owing the price of a Toyota Supra."
+      },
+      {
+        "speaker": "grug",
+        "pose": "caveman_buttons",
+        "expression": "manic",
+        "sfx": "buzz",
+        "visual": "brain_meter",
+        "visual_data": {
+          "title": "USEFUL LIFE SKILLS",
+          "value": "0%",
+          "label": "MITOCHONDRIA LOCKED IN"
+        },
+        "line": "Ask Grug how mortgage amortization work—blank stare! Ask Grug powerhouse of cell—Grug scream answer in zero-point-two seconds!"
+      },
+      {
+        "speaker": "chadwick",
+        "pose": "smug_glasses",
+        "expression": "smirk",
+        "sfx": "kaching",
+        "visual": "price_tag",
+        "visual_data": {
+          "old": "9TH EDITION",
+          "new": "$290 LOOSE-LEAF",
+          "caption": "SWAPPED PAGE 42 & 43!"
+        },
+        "line": "Hey, higher learning isn't cheap! Especially when I authored the required textbook, removed the spine, and locked homework behind a ninety-dollar scratch-off code!"
+      },
+      {
+        "speaker": "chloe",
+        "pose": "skeptic_arms",
+        "expression": "deadpan",
+        "sfx": "ding",
+        "visual": "radar",
+        "visual_data": {
+          "title": "PTSD RADAR",
+          "blip": "9 EXAM NIGHTMARES"
+        },
+        "line": "Grab a number-two pencil and try not to bubble four C's in a row. Class is in session."
+      }
+    ],
+    "outro_beats": [
+      {
+        "speaker": "milo",
+        "pose": "coffee_stare",
+        "expression": "exhausted",
+        "sfx": "thud",
+        "visual": "receipt",
+        "visual_data": {
+          "title": "SEMESTER BILL",
+          "items": [
+            ["Unbound Pages", "$290"],
+            ["4AM Espresso", "$74"],
+            ["Loan Interest", "$9,400"]
+          ],
+          "total": "$9,764"
+        },
+        "line": "And that's why fifteen years after graduation, you still bolt upright at three AM convinced you forgot to attend a Tuesday geometry class all semester."
+      },
+      {
+        "speaker": "grug",
+        "pose": "panic",
+        "expression": "wide_shock",
+        "sfx": "slap",
+        "visual": "vs_card",
+        "visual_data": {
+          "left": "STUDYING 20 MINS",
+          "right": "SCRUBBING OVEN GROUT",
+          "winner": "right"
+        },
+        "line": "At least Grug's kitchen baseboards spotless every finals week! Cave shine like diamond while GPA burn!"
+      },
+      {
+        "speaker": "milo",
+        "pose": "shrug",
+        "expression": "smirk",
+        "sfx": "ding",
+        "visual": "vs_card",
+        "visual_data": {
+          "left": "HOMEWORK PORTAL",
+          "right": "SUBSCRIBE FREE",
+          "winner": "right"
+        },
+        "line": "Hit subscribe before the bell rings—mostly because unlike your seventh-grade history teacher, I actually let the bell dismiss you."
+      }
+    ],
+    "description": "Why does painting 96% of a textbook neon yellow feel exactly like studying while storing zero bytes in your brain? Why does bubbling four 'C' answers in a row on a Scantron feel illegal? And how is selling a $290 unbound stack of three-hole-punched paper not a felony?\n\nIn Chapter 16 of Ape With WiFi, Milo, Grug, Chadwick, and Chloe relive 9 universal school & college traumas—from ghosted group projects and 4AM Red Bull amnesia to procrastination deep-cleaning and compound student loan math.\n\nSubscribe to @ApeWithWiFi for new animated episodes & daily Shorts!\nTagline: 300,000-year-old cave brain. 5G problems.\n\n#animation #schoolhumor #college #comedy #psychology #apewithwifi",
+    "tags": [
+      "ape with wifi",
+      "school memes animated",
+      "college scams",
+      "textbook scam",
+      "group project funny",
+      "scantron anxiety",
+      "procrastination cleaning",
+      "student loans comedy",
+      "animated commentary",
+      "sam onella style"
+    ]
+  },
+  "shorts": [
+    {
+      "id": "S136",
+      "chapter_id": 16,
+      "day": 46,
+      "slot": "09:00 EST",
+      "title": "Highlighting 96% Of Your Textbook Page In Neon Yellow #shorts",
+      "hook_badge": "SCHOOL TRAUMA #1",
+      "palette": "amber_gold",
+      "description": "If everything on page 84 is radioactive yellow, nothing on page 84 is highlighted—you just own a damp coloring book. #shorts #animation #studying #comedy",
+      "pinned_comment": "Be honest: did you ever buy a 12-pack of pastel highlighters just to procrastinate actually reading?",
+      "tags": ["shorts", "animation", "studying", "highlighter", "school comedy", "psychology"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "deadpan",
+          "sfx": "scratch",
+          "visual": "pie_chart",
+          "visual_data": {
+            "title": "PAGE 84 SURFACE",
+            "slices": [
+              ["NEON YELLOW", 96],
+              ["WHITE PAPER", 4]
+            ]
+          },
+          "line": "Uncapping a fresh neon-yellow marker to highlight 'only the key exam definitions' and somehow painting ninety-six percent of the page until the paper curls like wet bacon."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "pop",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "FAKE PRODUCTIVITY",
+            "value": "100%",
+            "label": "ZERO WORDS READ"
+          },
+          "line": "First sentence look important—SQUEAK! Second sentence explain first sentence—SQUEAK! Glowing marker fume give Grug instant scholar dopamine!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "squint",
+          "sfx": "rimshot",
+          "visual": "equation",
+          "visual_data": {
+            "left": "ALL HIGHLIGHTED",
+            "op": "=",
+            "right": "NONE HIGHLIGHTED",
+            "result": "ADULT COLORING BOOK"
+          },
+          "line": "You literally left three un-highlighted words on the entire chapter, and two of them are 'however' and 'the.'"
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "receipt",
+          "visual_data": {
+            "title": "STUDY HAUL",
+            "items": [
+              ["24 Pastel Pens", "$38"],
+              ["Washi Tape", "$16"],
+              ["Facts Learned", "$0"]
+            ],
+            "total": "$54"
+          },
+          "line": "Don't stop now! Switch to pastel pink for sub-clauses so your brain stays utterly vacant in three gorgeous aesthetic colors!"
+        },
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "exhausted",
+          "sfx": "whoosh",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "EVERY EXAM EVE",
+            "points": [
+              ["8PM", "Color Page"],
+              ["9PM", "Retain 0%"],
+              ["10PM", "Next Chapter"]
+            ]
+          },
+          "line": "Then you flip the soggy sheet, retain zero facts, and start..."
+        }
+      ]
+    },
+    {
+      "id": "S137",
+      "chapter_id": 16,
+      "day": 46,
+      "slot": "14:00 EST",
+      "title": "Every Group Project Is 1 Hostage Carrying 3 Ghosts #shorts",
+      "hook_badge": "SCHOOL TRAUMA #2",
+      "palette": "crimson_alert",
+      "description": "Group projects don't teach teamwork—they teach one anxious kid how to rebuild 24 slides at 1:40 AM while 'Tyler' sends a thumbs-up emoji. #shorts #animation #school #comedy",
+      "pinned_comment": "Were you the 2AM slide-builder, the font picker, or the person who materialized 4 minutes before presenting?",
+      "tags": ["shorts", "animation", "group project", "college", "relatable comedy", "school"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "exhausted",
+          "sfx": "buzz",
+          "visual": "pie_chart",
+          "visual_data": {
+            "title": "SLIDE DECK LABOR",
+            "slices": [
+              ["YOU AT 2AM", 98],
+              ["TYLER'S FONT", 2]
+            ]
+          },
+          "line": "Being assigned a four-person group presentation where three teammates evaporate into the Bermuda Triangle for two weeks, leaving you solo-writing twenty-six slides at two AM."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "ding",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "GROUP CHAT 1:48AM",
+            "header": "TYLER",
+            "body": "Yo looks sick bro, put my name on Slide 1!"
+          },
+          "line": "Yo, sorry my grandma's Wi-Fi died since October! I dragged one blurry watermarked stock photo onto Slide Four, so we're basically co-captains!"
+        },
+        {
+          "speaker": "grug",
+          "pose": "panic",
+          "expression": "angry",
+          "sfx": "slap",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "EYE TWITCH",
+            "value": "99%",
+            "label": "TYLER GETS SAME 'A'"
+          },
+          "line": "Next morning Tyler read Grug's bullet points aloud like hostage seeing English words for very first time—and professor give whole tribe ninety-four!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "pop",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "TEACHING TEAMWORK",
+            "right": "CORPORATE SIMULATOR",
+            "winner": "right"
+          },
+          "line": "Honestly, doing ninety-eight percent of the work while a guy in aviators takes half the credit is the only realistic job prep college offers."
+        },
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "deadpan",
+          "sfx": "whoosh",
+          "visual": "funnel",
+          "visual_data": {
+            "title": "NEXT SEMESTER",
+            "steps": [
+              "TEACHER PICKS PODS",
+              "3 GHOSTS VANISH",
+              "2AM SOLO GRIND"
+            ]
+          },
+          "line": "Which makes next semester feel like Groundhog Day the moment you end up..."
+        }
+      ]
+    },
+    {
+      "id": "S138",
+      "chapter_id": 16,
+      "day": 46,
+      "slot": "19:30 EST",
+      "title": "Knowing Mitochondria By Heart While Understanding 0% Of Taxes #shorts",
+      "hook_badge": "SCHOOL TRAUMA #3",
+      "palette": "emerald_money",
+      "description": "Thank heavens I memorized the angles of an isosceles trapezoid instead of what a W-4 withholding bracket does before the IRS audits me. #shorts #animation #taxes #school",
+      "pinned_comment": "What weirdly specific useless fact from 8th grade is still permanently burned into your skull?",
+      "tags": ["shorts", "animation", "mitochondria", "adulting", "taxes", "school satire"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "shrug",
+          "expression": "wide_shock",
+          "sfx": "scratch",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "BRAIN STORAGE",
+            "bars": [
+              ["CELL ORGANELLES", 99],
+              ["TAX BRACKETS", 2]
+            ]
+          },
+          "line": "Graduating twelve years of mandatory schooling able to scream 'MITOCHONDRIA IS THE POWERHOUSE OF THE CELL' on command while staring at an IRS W-2 form in tears."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "buzz",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "CREDIT APR MATH",
+            "right": "HOT CROSS BUNS FLUTE",
+            "winner": "right"
+          },
+          "line": "Grug trained three winters on plastic recorder flute and igneous rock chart! Nobody warn Grug what 'deductible' or 'escrow' mean!"
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "IRS QUIZ",
+            "header": "GUESS YOUR TAX!",
+            "body": "We already know the number. Guess wrong = jail."
+          },
+          "line": "Plus, the government already knows what you owe, refuses to tell you, and fines you if your long-division guess misses by twelve bucks!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "squint",
+          "sfx": "rimshot",
+          "visual": "red_flag",
+          "visual_data": {
+            "title": "HONEST TRUTH",
+            "quote": "\"You'd have doodled through Tax Class too.\""
+          },
+          "line": "Let's be real, Milo: even if high school taught mortgage APR at nine AM, sixteen-year-old you would've drawn cool S's in your binder."
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "deadpan",
+          "sfx": "whoosh",
+          "visual": "equation",
+          "visual_data": {
+            "left": "PARABOLAS",
+            "op": "+",
+            "right": "ADULTHOOD",
+            "result": "PANIC GOOGLING"
+          },
+          "line": "Fair point, though it still hurts every April fifteenth after..."
+        }
+      ]
+    },
+    {
+      "id": "S139",
+      "chapter_id": 16,
+      "day": 47,
+      "slot": "09:00 EST",
+      "title": "Teachers Saying 'The Bell Doesn't Dismiss You, I Do' #shorts",
+      "hook_badge": "SCHOOL TRAUMA #4",
+      "palette": "slate_teal",
+      "description": "Then what is the 110-decibel synchronized wall gong wired to the atomic clock FOR, Brenda?! #shorts #animation #teachers #schoolcomedy",
+      "pinned_comment": "Did your next-period teacher ever believe 'Mr. Henderson held us past the bell' as an excuse?",
+      "tags": ["shorts", "animation", "teachers", "high school", "bell", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "angry",
+          "sfx": "ding",
+          "visual": "red_flag",
+          "visual_data": {
+            "title": "POWER TRIP #1",
+            "quote": "\"The bell doesn't dismiss you. I DO.\""
+          },
+          "line": "Zipping your backpack one millisecond before the afternoon bell rings, triggering your teacher's tiny Napoleonic sleeper code: 'Excuse me—the bell doesn't dismiss you, I DO.'"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "squint",
+          "sfx": "pop",
+          "visual": "equation",
+          "visual_data": {
+            "left": "110dB WALL GONG",
+            "op": "-",
+            "right": "DISMISSAL",
+            "result": "DECORATIVE NOISE?"
+          },
+          "line": "Okay, then why did the school board wire an ear-splitting brass siren to the atomic clock—purely for ambient jazz percussion?"
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "buzz",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "4-MINUTE PASSING",
+            "points": [
+              ["0:00", "Held Hostage"],
+              ["2:30", "Sprint 1/2 Mile"],
+              ["4:01", "Tardy Detention"]
+            ]
+          },
+          "line": "And every time someone whispers, I add thirty seconds! Good luck sprinting across three annexes and stopping at your locker in ninety seconds!"
+        },
+        {
+          "speaker": "grug",
+          "pose": "panic",
+          "expression": "wide_shock",
+          "sfx": "slap",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "8:00:01 AM BELL",
+            "right": "2:55:00 PM BELL",
+            "winner": "left"
+          },
+          "line": "Funny how morning bell magically sacred law when Grug one toe outside doorway at eight-oh-one, yet afternoon bell optional suggestion!"
+        },
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "exhausted",
+          "sfx": "whoosh",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "ZIPPER FEAR",
+            "value": "94%",
+            "label": "STILL FLINCH AT 30"
+          },
+          "line": "Even ten years out of high school, your shoulders tense up merely..."
+        }
+      ]
+    },
+    {
+      "id": "S140",
+      "chapter_id": 16,
+      "day": 47,
+      "slot": "14:00 EST",
+      "title": "Pulling A 4AM All-Nighter Just To Forget Your Own Name On Q1 #shorts",
+      "hook_badge": "SCHOOL TRAUMA #5",
+      "palette": "violet_brain",
+      "description": "Trading REM sleep for three lukewarm cans of energy drink so your hippocampus formats itself like a corrupted USB stick at 8:02 AM. #shorts #animation #exams #college",
+      "pinned_comment": "What's the weirdest hallucination or brain-fart you've ever had during an 8AM final after zero sleep?",
+      "tags": ["shorts", "animation", "all nighter", "finals week", "brain glitch", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "mind_blown",
+          "expression": "manic",
+          "sfx": "buzz",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "CRAM TRAJECTORY",
+            "points": [
+              ["4:00AM", "3rd Red Bull"],
+              ["7:55AM", "Vibrating"],
+              ["8:01AM", "Disk Wiped"]
+            ]
+          },
+          "line": "Chugging three warm energy drinks at four AM to cram twelve weeks of organic chemistry, only to sit down at the exam and misspell your own first name."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "wide_shock",
+          "sfx": "scratch",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "RAM AVAILABLE",
+            "value": "0 KB",
+            "label": "HEARING COLORS"
+          },
+          "line": "Sleep-deprived Grug skip REM save-file step! Question One ask today's date and Grug hear dial-up modem screeching inside skull!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "pop",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "EXAM RETENTION",
+            "bars": [
+              ["8HRS SLEEP", 82],
+              ["4AM CAFFEINE JITTERS", 9]
+            ]
+          },
+          "line": "Neuroscience literally proves your hippocampus deletes uncommitted memories without sleep, so you pulled an all-nighter to show up legally concussed."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "rimshot",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "BRAIN.EXE",
+            "header": "FUN SONG!",
+            "body": "Now playing: Wii Shop Theme on loop."
+          },
+          "line": "Zero chemistry formulas found, bro—but great news, we're blasting six seconds of the Macarena at maximum volume for the next two hours!"
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "exhausted",
+          "sfx": "whoosh",
+          "visual": "funnel",
+          "visual_data": {
+            "title": "EVERY MIDTERM",
+            "steps": [
+              "SWEAR TO START EARLY",
+              "PROCRASTINATE 13 DAYS",
+              "4AM PANIC BREW"
+            ]
+          },
+          "line": "You vow you'll study early next time, yet fourteen days later you're..."
+        }
+      ]
+    },
+    {
+      "id": "S141",
+      "chapter_id": 16,
+      "day": 47,
+      "slot": "19:30 EST",
+      "title": "The Pure Terror Of Getting Four 'C' Answers In A Row #shorts",
+      "hook_badge": "SCHOOL TRAUMA #6",
+      "palette": "crimson_alert",
+      "description": "Question 14 is definitely C, which makes FIVE C's in a vertical column, so obviously one of us has lost our mind. #shorts #animation #exams #psychology",
+      "pinned_comment": "When you got four C's in a row, did you trust the math or erase #3 out of pure superstition?",
+      "tags": ["shorts", "animation", "scantron", "multiple choice", "test anxiety", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "panic",
+          "expression": "wide_shock",
+          "sfx": "scratch",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "SCANTRON PARANOIA",
+            "value": "100%",
+            "label": "C - C - C - C - ?!"
+          },
+          "line": "Bubbling four consecutive 'C' answers on a multiple-choice Scantron sheet and suddenly doubting every math rule you've ever known when Question Fifteen also works out to C."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "buzz",
+          "visual": "red_flag",
+          "visual_data": {
+            "title": "FORBIDDEN TOTEM",
+            "quote": "\"Five C's straight anger Test Gods!\""
+          },
+          "line": "Straight vertical line of graphite dots feel illegal! Grug erase third 'C' and pick 'B' purely for balanced aesthetic zig-zag!"
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "manic",
+          "sfx": "ding",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "RANDOMIZER",
+            "right": "SADISTIC PROFESSOR",
+            "winner": "right"
+          },
+          "line": "Confession: once a semester I make all twenty answers 'B' except Question Nineteen just to hear thirty erasers squeaking in psychological agony!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "pop",
+          "visual": "equation",
+          "visual_data": {
+            "left": "GAMBLER FALLACY",
+            "op": "+",
+            "right": "#2 PENCIL",
+            "result": "-15 POINTS"
+          },
+          "line": "It's textbook gambler's fallacy: Question Fourteen has zero memory of Question Thirteen, so you just sabotaged three right answers for symmetry."
+        },
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "exhausted",
+          "sfx": "whoosh",
+          "visual": "radar",
+          "visual_data": {
+            "title": "CONFIDENCE",
+            "blip": "SHATTERED"
+          },
+          "line": "And no amount of statistics saves your palms from sweating the instant you find yourself..."
+        }
+      ]
+    },
+    {
+      "id": "S142",
+      "chapter_id": 16,
+      "day": 48,
+      "slot": "09:00 EST",
+      "title": "Paying $14,000 On A $30,000 Student Loan And Owing $31,200 #shorts",
+      "hook_badge": "SCHOOL TRAUMA #7",
+      "palette": "emerald_money",
+      "description": " letting an 18-year-old who had to ask to use the bathroom yesterday sign a 7.4% daily-compounding mortgage on their own brain. #shorts #animation #studentloans #money",
+      "pinned_comment": "How crazy is it that an 18-year-old can't rent a car at Hertz, yet can sign for $90,000 in un-bankruptable debt?",
+      "tags": ["shorts", "animation", "student loans", "personal finance", "debt", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "mind_blown",
+          "expression": "wide_shock",
+          "sfx": "slap",
+          "visual": "receipt",
+          "visual_data": {
+            "title": "LOAN PORTAL",
+            "items": [
+              ["Borrowed 2019", "$30,000"],
+              ["Paid So Far", "-$14,000"],
+              ["New Interest", "+$15,200"]
+            ],
+            "total": "$31,200"
+          },
+          "line": "Logging into your student loan portal after dutifully sending three hundred dollars every month for four years, only to discover your thirty-thousand-dollar balance grew to thirty-one thousand."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "RENT A COROLLA (AGE 25)",
+            "right": "$120K DEBT (AGE 17)",
+            "winner": "right"
+          },
+          "line": "Look, at eighteen we wouldn't trust you to rent a Nissan Versa, so naturally we handed you ninety grand at seven percent compounding daily!"
+        },
+        {
+          "speaker": "grug",
+          "pose": "panic",
+          "expression": "angry",
+          "sfx": "buzz",
+          "visual": "equation",
+          "visual_data": {
+            "left": "30,000",
+            "op": "-",
+            "right": "14,000",
+            "result": "31,200?!"
+          },
+          "line": "WHAT KIND OF DARK SORCERY SUBTRACTION IS THIS?! Grug shovel money into pit and pit get deeper!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "pop",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "YOUR $300 PAYMENT",
+            "bars": [
+              ["INTEREST EATEN", 96],
+              ["ACTUAL PRINCIPAL", 4]
+            ]
+          },
+          "line": "Ninety-six percent of your minimum payment evaporates on accrued interest, meaning at this pace you'll celebrate debt freedom four years after your funeral."
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "exhausted",
+          "sfx": "whoosh",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "MONTHLY RITUAL",
+            "points": [
+              ["1st", "Auto-Pay Hits"],
+              ["2nd", "Interest Adds"],
+              ["30th", "Check Portal"]
+            ]
+          },
+          "line": "So you close the browser tab for another month until curiosity tricks you into..."
+        }
+      ]
+    },
+    {
+      "id": "S143",
+      "chapter_id": 16,
+      "day": 48,
+      "slot": "14:00 EST",
+      "title": "Paying $290 For A Professor's Own Unbound Loose-Leaf Textbook #shorts",
+      "hook_badge": "SCHOOL TRAUMA #8",
+      "palette": "amber_gold",
+      "description": "It doesn't even come with a cover or a binder, AND the bookstore offers $4.50 buyback at the end of December. #shorts #animation #college #textbooks",
+      "pinned_comment": "What's the smallest buyback insult your campus bookstore ever offered you for a $200+ book?",
+      "tags": ["shorts", "animation", "college textbooks", "scams", "university", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "angry",
+          "sfx": "scratch",
+          "visual": "receipt",
+          "visual_data": {
+            "title": "CAMPUS BOOKSTORE",
+            "items": [
+              ["Loose Paper", "$210"],
+              ["Quiz Code", "$80"],
+              ["Cover/Spine", "NOT INCL."]
+            ],
+            "total": "$290"
+          },
+          "line": "Shelling out two hundred ninety dollars for a shrink-wrapped brick of unbound, three-hole-punched paper written by your own professor—who didn't even include the binder."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "funnel",
+          "visual_data": {
+            "title": "EDITION RACKET",
+            "steps": [
+              "SWAP CHAPTER 4 & 5",
+              "LOCK QUIZZES TO CODE",
+              "KILL USED RESALE"
+            ]
+          },
+          "line": "Sorry, last fall's Eleventh Edition won't work! I changed one pie chart on page sixty and bundled a single-use homework code worth twenty percent of your grade!"
+        },
+        {
+          "speaker": "grug",
+          "pose": "panic",
+          "expression": "wide_shock",
+          "sfx": "thud",
+          "visual": "price_tag",
+          "visual_data": {
+            "old": "PAID $290",
+            "new": "$3.50 BACK",
+            "caption": "DEC BUYBACK OFFER"
+          },
+          "line": "Paper rings rip on week two! Then in December bookstore offer Grug three dollars fifty cents credit because Twelfth Edition dropping Monday!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "squint",
+          "sfx": "rimshot",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "MAFIA EXTORTION",
+            "right": "ACADEMIC PUBLISHING",
+            "winner": "right"
+          },
+          "line": "Even actual mobsters include a hardcover when they shake you down for three hundred bucks."
+        },
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "exhausted",
+          "sfx": "whoosh",
+          "visual": "radar",
+          "visual_data": {
+            "title": "SYLLABUS DAY",
+            "blip": "WALLET DOOMED"
+          },
+          "line": "Yet every single January, syllabus week opens with a fresh freshman..."
+        }
+      ]
+    },
+    {
+      "id": "S144",
+      "chapter_id": 16,
+      "day": 48,
+      "slot": "19:30 EST",
+      "title": "Deep-Cleaning Your Entire Kitchen To Avoid Studying 20 Minutes #shorts",
+      "hook_badge": "SCHOOL TRAUMA #9",
+      "palette": "violet_brain",
+      "description": "Nothing makes dusty refrigerator coils and alphabetizing spice jars look urgent quite like an essay due at 11:59 PM. #shorts #animation #procrastination #psychology",
+      "pinned_comment": "What is the most weirdly specific chore you suddenly HAD to finish the night before a huge deadline?",
+      "tags": ["shorts", "animation", "procrastination", "studying", "adhd humor", "psychology"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "panic",
+          "expression": "manic",
+          "sfx": "pop",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "20-MIN ESSAY OUTLINE",
+            "right": "SCRUB FRIDGE GASKETS",
+            "winner": "right"
+          },
+          "line": "Opening your laptop to write one twenty-minute essay outline and suddenly deciding you cannot type a single word until you scrub behind the stove with a toothbrush."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "buzz",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "NOBLE EXCUSE",
+            "value": "99%",
+            "label": "ALPHABETIZING PAPRIKA"
+          },
+          "line": "If Grug watch cartoons, Grug feel guilty! If Grug alphabetize spice rack and wash ceiling fan blades, Grug responsible adult hero!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "ding",
+          "visual": "equation",
+          "visual_data": {
+            "left": "EXAM ANXIETY",
+            "op": "+",
+            "right": "BLEACH SPRAY",
+            "result": "PRODUCTIVE COWARDICE"
+          },
+          "line": "Psychologists call it productive procrastination: hijacking household chores to farm guilt-free dopamine while your actual deadline catches fire."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "rimshot",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "CANVAS PORTAL",
+            "header": "11:42 PM",
+            "body": "0 of 2,000 words submitted. Good luck!"
+          },
+          "line": "Hey, your grout lines could host open-heart surgery! Too bad your paper's due in seventeen minutes and all you've typed is your name in Times New Roman."
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "exhausted",
+          "sfx": "whoosh",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "FINALS WEEK",
+            "points": [
+              ["6PM", "Spotless Sink"],
+              ["11PM", "Zero Words"],
+              ["Next Day", "Repeat!"]
+            ]
+          },
+          "line": "At least your apartment sparkles right up until tomorrow night finds you..."
+        }
+      ]
+    }
+  ]
+}

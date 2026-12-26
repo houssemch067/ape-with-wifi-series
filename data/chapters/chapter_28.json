@@ -1,0 +1,857 @@
+{
+  "chapter_id": 28,
+  "chapter_title": "Office Politics, Slack & Remote-Work Theater",
+  "full_episode": {
+    "ep_id": "EP28",
+    "youtube_title": "9 Corporate & Remote-Work Rituals That Make Zero Sense (Animated)",
+    "thumbnail_headline": "FAKE BUSY 101?!",
+    "thumbnail_sub": "CORPORATE THEATER EXPOSED",
+    "thumbnail_pose": "coffee_stare",
+    "intro_beats": [
+      {
+        "speaker": "milo",
+        "pose": "coffee_stare",
+        "expression": "deadpan",
+        "sfx": "pop",
+        "visual": "title_card",
+        "visual_data": {
+          "headline": "SLACK THEATER 101",
+          "sub": "Looking busy while accomplishing nothing"
+        },
+        "line": "Welcome to Ape With WiFi, where today we study the modern corporate habitat: eight hours of performing productivity so a little status dot stays bright green."
+      },
+      {
+        "speaker": "chadwick",
+        "pose": "smug_glasses",
+        "expression": "smirk",
+        "sfx": "ding",
+        "visual": "red_flag",
+        "visual_data": {
+          "title": "SYNERGY ALERT",
+          "quote": "\"Let's circle back and double-click that\""
+        },
+        "line": "Whoa, let's take that offline, Milo! We aren't wasting everyone's lives—we're aligning cross-functional stakeholders before Friday's mandatory virtual trivia!"
+      },
+      {
+        "speaker": "grug",
+        "pose": "caveman_buttons",
+        "expression": "manic",
+        "sfx": "buzz",
+        "visual": "brain_meter",
+        "visual_data": {
+          "title": "TEAMS DOT PANIC",
+          "value": "99%",
+          "label": "YELLOW DOT = TREASON"
+        },
+        "line": "Grug finish spreadsheet in twenty minutes! Spend next six hours nudging plastic mouse with wooden spoon so boss not hunt Grug!"
+      },
+      {
+        "speaker": "chloe",
+        "pose": "skeptic_arms",
+        "expression": "deadpan",
+        "sfx": "rimshot",
+        "visual": "radar",
+        "visual_data": {
+          "title": "BS DETECTOR",
+          "blip": "OVERLOADED"
+        },
+        "line": "Unmute your mic, smile like a hostage, and pray nobody hits Reply-All."
+      }
+    ],
+    "outro_beats": [
+      {
+        "speaker": "milo",
+        "pose": "pointer",
+        "expression": "exhausted",
+        "sfx": "thud",
+        "visual": "pie_chart",
+        "visual_data": {
+          "title": "40-HOUR WEEK",
+          "slices": [
+            ["ACTUAL WORK", 14],
+            ["ZOOM HAIR CHECK", 38],
+            ["EMAIL WARFARE", 48]
+          ]
+        },
+        "line": "So whether you're decoding 'warm regards' like a war declaration or sneaking out at five P.M. like a prison break, remember: everyone else is faking it too."
+      },
+      {
+        "speaker": "grug",
+        "pose": "panic",
+        "expression": "wide_shock",
+        "sfx": "slap",
+        "visual": "phone_alert",
+        "visual_data": {
+          "app": "SLACK",
+          "header": "BOSS TYPING...",
+          "body": "\"Hey, quick sync at 4:58 PM?\""
+        },
+        "line": "Hearing Slack knock-brush sound on Saturday make Grug throw laptop straight into volcano!"
+      },
+      {
+        "speaker": "milo",
+        "pose": "shrug",
+        "expression": "smirk",
+        "sfx": "ding",
+        "visual": "vs_card",
+        "visual_data": {
+          "left": "FRIDAY 4PM ZOOM",
+          "right": "SUBSCRIBE FREE",
+          "winner": "right"
+        },
+        "line": "Per my last reminder, hit subscribe right now—no annual review, no icebreakers, and your camera can stay off forever."
+      }
+    ],
+    "description": "Why does your entire career depend on keeping a 6-pixel Microsoft Teams dot green? What does 'Per my last email' translate to in street fighting? And why do companies pay consultants $3 million to delete one capital letter from their logo?\n\nIn Chapter 28 of Ape With WiFi, Milo, Grug, Chadwick, and Chloe expose 9 absurd corporate and remote-work rituals—from 300-person Reply-All apocalypses and rigged '3 out of 5' annual reviews to staring at your own hair on Zoom and escaping the office at 5:00 PM like a fugitive.\n\nSubscribe to @ApeWithWiFi for daily animated Shorts & full episodes!\nTagline: 300,000-year-old cave brain. 5G problems.\n\n#animation #comedy #corporatehumor #remotework #officepolitics #apewithwifi",
+    "tags": [
+      "ape with wifi",
+      "corporate humor",
+      "remote work comedy",
+      "microsoft teams green dot",
+      "per my last email",
+      "office politics satire",
+      "zoom meetings funny",
+      "animated commentary",
+      "sam onella style",
+      "workplace comedy"
+    ]
+  },
+  "shorts": [
+    {
+      "id": "S244",
+      "chapter_id": 28,
+      "day": 82,
+      "slot": "09:00 EST",
+      "title": "Jiggling Your Mouse Every 4 Minutes So Teams Stays Green #shorts",
+      "hook_badge": "GREEN DOT CULT #1",
+      "palette": "emerald_money",
+      "description": "You finished your actual job at 10:40 AM, yet you're handcuffed to your kitchen counter babysitting six green pixels. #shorts #animation #comedy #remotework",
+      "pinned_comment": "What's the most creative contraption you've heard of someone using to keep their Teams status green?",
+      "tags": ["shorts", "animation", "microsoft teams", "remote work", "wfh", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "panic",
+          "expression": "wide_shock",
+          "sfx": "buzz",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "TEAMS STATUS",
+            "header": "YELLOW DOT!",
+            "body": "Idle 5m. Management assumes treason."
+          },
+          "line": "Sprinting across your apartment with half a sandwich in your mouth just to slap your laptop trackpad before Microsoft Teams flips your little green dot to yellow."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "scratch",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "MOUSE VIGILANCE",
+            "value": "100%",
+            "label": "PEED TOO SLOW = FIRED?"
+          },
+          "line": "Grug finish all quarterly reports before noon! Still chained to desk tapping Shift key every four minutes like lab rat guarding shiny emerald!"
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "ding",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "ACTUAL OUTPUT",
+            "right": "6 GREEN PIXELS",
+            "winner": "right"
+          },
+          "line": "Look, results don't matter if your icon says 'Away' at two-fifteen—how else do I know you're actively synergizing?"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "pop",
+          "visual": "equation",
+          "visual_data": {
+            "left": "OPTICAL MOUSE",
+            "op": "+",
+            "right": "TICKING WATCH",
+            "result": "EMPLOYEE OF YEAR"
+          },
+          "line": "Half the remote workforce literally rests their mouse on an analog wristwatch just to outsmart middle management."
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "exhausted",
+          "sfx": "whoosh",
+          "visual": "radar",
+          "visual_data": {
+            "title": "IDLE TIMER",
+            "blip": "03:59... MOVE!"
+          },
+          "line": "Modern white-collar cardio consists almost entirely of..."
+        }
+      ]
+    },
+    {
+      "id": "S245",
+      "chapter_id": 28,
+      "day": 82,
+      "slot": "14:00 EST",
+      "title": "What Passive-Aggressive Corporate Emails Actually Mean #shorts",
+      "hook_badge": "EMAIL WARFARE #2",
+      "palette": "crimson_alert",
+      "description": "In an office inbox, 'Per my last email' is a folding steel chair and 'Regards' with no adjective is a duel at dawn. #shorts #animation #comedy #officehumor",
+      "pinned_comment": "Drop your favorite polite corporate phrase and what it REALLY translates to in plain English!",
+      "tags": ["shorts", "animation", "corporate lingo", "per my last email", "office humor", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "smirk",
+          "sfx": "slap",
+          "visual": "equation",
+          "visual_data": {
+            "left": "\"PER MY LAST\"",
+            "op": "=",
+            "right": "CAN YOU READ",
+            "result": "LEGAL VIOLENCE"
+          },
+          "line": "Typing 'Per my last email, as attached below' because HR gets weird if you write 'Can you read, Greg, or are you eating crayons at your desk?'"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "squint",
+          "sfx": "pop",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "HOSTILITY LEVEL",
+            "bars": [
+              ["BEST!", 10],
+              ["REGARDS.", 68],
+              ["CC'ING BOSS", 100]
+            ]
+          },
+          "line": "Every corporate inbox is Victorian blood sport: 'Just circling back' means do your job, and dropping 'Warm' before 'Regards' is a warning shot."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "ding",
+          "visual": "red_flag",
+          "visual_data": {
+            "title": "NUCLEAR OPTION",
+            "quote": "\"Looping in Sarah for visibility!\""
+          },
+          "line": "And when I want to publicly execute someone at ten A.M., I hit 'Looping in your director for visibility!' with a smiley face."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "angry",
+          "sfx": "buzz",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "RAGE FILTER",
+            "value": "98%",
+            "label": "DELETE SWEAR WORDS"
+          },
+          "line": "Grug type furious three-paragraph battle cry, delete whole thing, and send 'Sounds great, thanks for flagging!'"
+        },
+        {
+          "speaker": "milo",
+          "pose": "shrug",
+          "expression": "deadpan",
+          "sfx": "rimshot",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "BAR FIGHT",
+            "right": "OUTLOOK THREAD",
+            "winner": "right"
+          },
+          "line": "Nothing packs more cold-blooded psychological venom than..."
+        }
+      ]
+    },
+    {
+      "id": "S246",
+      "chapter_id": 28,
+      "day": 82,
+      "slot": "19:30 EST",
+      "title": "300 Coworkers Hitting Reply-All To Say 'Stop Replying All' #shorts",
+      "hook_badge": "INBOX APOCALYPSE #3",
+      "palette": "amber_gold",
+      "description": "One guy accidentally emails 14,000 employees, and 300 geniuses try to put out the fire with gasoline. #shorts #animation #comedy #corporate",
+      "pinned_comment": "Have you ever witnessed a company-wide Reply-All meltdown live while eating popcorn?",
+      "tags": ["shorts", "animation", "reply all", "email storm", "office comedy", "funny"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "mind_blown",
+          "expression": "wide_shock",
+          "sfx": "buzz",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "OUTLOOK (412)",
+            "header": "ALL-STAFF DL",
+            "body": "\"PLEASE REMOVE ME FROM THIS LIST!!\""
+          },
+          "line": "Watching someone accidentally email a twelve-thousand-person company distribution list, followed immediately by three hundred geniuses hitting Reply-All to scream, 'Please stop replying all!'"
+        },
+        {
+          "speaker": "grug",
+          "pose": "panic",
+          "expression": "manic",
+          "sfx": "scratch",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "REPLY-ALL STORM",
+            "points": [
+              ["9:01", "1 Mistake"],
+              ["9:07", "84 'Remove Me'"],
+              ["9:19", "Server Melts"]
+            ]
+          },
+          "line": "Inbox dinging like Vegas slot machine! Brenda in Tulsa hit Reply-All to twelve thousand strangers demanding to be unsubscribed!"
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "pop",
+          "visual": "red_flag",
+          "visual_data": {
+            "title": "HERO COMPLEX",
+            "quote": "\"Guys, use BCC!\" (Sent to Everyone)"
+          },
+          "line": "Then Gary from accounting replies-all in bold red font to lecture everyone on how Reply-All works, instantly spawning forty more replies."
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "smirk",
+          "sfx": "ding",
+          "visual": "pie_chart",
+          "visual_data": {
+            "title": "COMPANY MORALE",
+            "slices": [
+              ["IT CRYING", 15],
+              ["BOOMERS TYPING", 25],
+              ["EATING POPCORN", 60]
+            ]
+          },
+          "line": "Honestly, once someone starts replying-all with cat memes before IT kills the server, it's the most united the company gets all year."
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "smirk",
+          "sfx": "whoosh",
+          "visual": "radar",
+          "visual_data": {
+            "title": "PRODUCTIVITY",
+            "blip": "ZERO FOR 2 HRS"
+          },
+          "line": "No spectacle in corporate life beats grabbing snacks and..."
+        }
+      ]
+    },
+    {
+      "id": "S247",
+      "chapter_id": 28,
+      "day": 83,
+      "slot": "09:00 EST",
+      "title": "Paying Consultants $3M To Make The Logo Lowercase Arial #shorts",
+      "hook_badge": "REBRAND SCAM #4",
+      "palette": "violet_brain",
+      "description": "'No money for raises this year,' says the CEO unveiling a $3.4 million rebrand that just deleted one capital letter. #shorts #animation #comedy #graphicdesign",
+      "pinned_comment": "Which real-world brand downgrade made you scream 'somebody got paid millions for THAT'?",
+      "tags": ["shorts", "animation", "rebrand", "consultants", "graphic design", "corporate satire"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "angry",
+          "sfx": "kaching",
+          "visual": "receipt",
+          "visual_data": {
+            "title": "AGENCY INVOICE",
+            "items": [
+              ["Delete Serif", "$1.2M"],
+              ["Lowercase 'e'", "$1.4M"],
+              ["Vibe Deck", "$0.8M"]
+            ],
+            "total": "$3.4M"
+          },
+          "line": "Executives announcing there's zero budget for cost-of-living raises right before paying an external branding agency three million dollars to rewrite the company logo in lowercase Arial."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "ding",
+          "visual": "title_card",
+          "visual_data": {
+            "headline": "b l a n d .",
+            "sub": "87-page PDF explaining one period"
+          },
+          "line": "Milo, we didn't just press Caps-Lock off—our eighty-slide brand manifesto harnessed geometric empathy and forward-leaning negative space!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "rimshot",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "SOULFUL LOGO",
+            "right": "OATMILK FONT",
+            "winner": "right"
+          },
+          "line": "You murdered a recognizable mascot and turned us into every direct-to-consumer mattress startup from 2019."
+        },
+        {
+          "speaker": "grug",
+          "pose": "mind_blown",
+          "expression": "wide_shock",
+          "sfx": "slap",
+          "visual": "price_tag",
+          "visual_data": {
+            "old": "STAFF BONUS",
+            "new": "$0.00",
+            "caption": "SPENT ON LOWERCASE FONT"
+          },
+          "line": "Grug could type company name in Microsoft Paint during lunch break for twelve dollars and free burrito!"
+        },
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "exhausted",
+          "sfx": "thud",
+          "visual": "radar",
+          "visual_data": {
+            "title": "MORALE METER",
+            "blip": "CRATERED"
+          },
+          "line": "Nothing radicalizes an entire office faster than..."
+        }
+      ]
+    },
+    {
+      "id": "S248",
+      "chapter_id": 28,
+      "day": 83,
+      "slot": "14:00 EST",
+      "title": "Mandatory Friday 4PM 'Virtual Fun' Icebreakers On Zoom #shorts",
+      "hook_badge": "FORCED FUN #5",
+      "palette": "cobalt_tech",
+      "description": "Nothing boosts employee morale like holding 28 exhausted adults hostage at 4:15 PM Friday to play 'Two Truths and a Lie.' #shorts #animation #comedy #zoom",
+      "pinned_comment": "If someone asks you for a 'fun fact about yourself' in a meeting, what is your go-to escape line?",
+      "tags": ["shorts", "animation", "icebreakers", "mandatory fun", "zoom meeting", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "exhausted",
+          "sfx": "buzz",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "CALENDAR",
+            "header": "FRI 4:00 PM",
+            "body": "Mandatory Virtual Fun & Icebreakers!"
+          },
+          "line": "Getting hit with a mandatory Friday four P.M. calendar invite titled 'Virtual Fun Hour!' where twenty-six hostages must share two truths, a lie, and their spirit vegetable."
+        },
+        {
+          "speaker": "grug",
+          "pose": "panic",
+          "expression": "manic",
+          "sfx": "scratch",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "MEMORY WIPE",
+            "value": "100%",
+            "label": "FORGOT OWN HOBBIES"
+          },
+          "line": "Circle getting closer to Grug! Grug forget every fact about own life! Panic-blurt 'I enjoy... lukewarm tap water and blinking!'"
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "pop",
+          "visual": "ipad_tip",
+          "visual_data": {
+            "title": "BOOST MORALE?",
+            "opt1": "QUIZ GAME",
+            "opt2": "BREAKOUTS",
+            "opt3": "NO ESCAPE"
+          },
+          "line": "Come on team, cameras on! Next we're splitting into randomized breakout rooms with strangers from legal to build a digital vision board!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "angry",
+          "sfx": "slap",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "ZOOM TRIVIA",
+            "right": "LEAVE AT 4PM",
+            "winner": "right"
+          },
+          "line": "Want an actual morale booster that costs zero dollars? Cancel the call and let everyone go outside while the sun is still alive."
+        },
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "deadpan",
+          "sfx": "thud",
+          "visual": "funnel",
+          "visual_data": {
+            "title": "FRIDAY SOUL DRAIN",
+            "steps": [
+              "SURVIVE WEEK",
+              "BREAKOUT ROOM",
+              "FAKE WIFI DROP"
+            ]
+          },
+          "line": "Every human will instantly unplug their own router to avoid..."
+        }
+      ]
+    },
+    {
+      "id": "S249",
+      "chapter_id": 28,
+      "day": 83,
+      "slot": "19:30 EST",
+      "title": "'Nobody Gets A 5 Out Of 5' Annual Review Gaslighting #shorts",
+      "hook_badge": "RAISE CAP SCAM #6",
+      "palette": "crimson_alert",
+      "description": "You did three people's jobs after layoffs, saved Q3, and scored a '3: Meets Expectations' because 5 is reserved for Levitating Jesus. #shorts #animation #comedy #work",
+      "pinned_comment": "Has a manager ever hit you with 'I don't give 5s because there's always room to grow'?",
+      "tags": ["shorts", "animation", "annual review", "corporate gaslighting", "pay raise", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "angry",
+          "sfx": "slap",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "REVIEW MATH",
+            "bars": [
+              ["YOUR WORK", 98],
+              ["INFLATION", 65],
+              ["YOUR RAISE", 12]
+            ]
+          },
+          "line": "Doing the workload of three laid-off coworkers all year only for your manager to smile during your annual review and say, 'Well, nobody gets a five out of five.'"
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "red_flag",
+          "visual_data": {
+            "title": "RATING: 3 / 5",
+            "quote": "\"Always room for growth! (+1.8% raise)\""
+          },
+          "line": "See, a five means you walked on water while inventing cold fusion, so we gave you a solid 'Three: Meets Expectations' and a two-percent merit bump!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "squint",
+          "sfx": "pop",
+          "visual": "equation",
+          "visual_data": {
+            "left": "2% RAISE",
+            "op": "-",
+            "right": "5% INFLATION",
+            "result": "3% PAY CUT"
+          },
+          "line": "Wait—if five is mathematically unreachable, why is it on the rubric? And why did doing triple my job description equal 'meets expectations'?"
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "deadpan",
+          "sfx": "ding",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "110% EFFORT",
+            "right": "EXACTLY 3/5",
+            "winner": "right"
+          },
+          "line": "Message received loud and clear! Next year boss paying for 'Three' effort, boss getting strictly 'Three' effort!"
+        },
+        {
+          "speaker": "milo",
+          "pose": "shrug",
+          "expression": "deadpan",
+          "sfx": "rimshot",
+          "visual": "radar",
+          "visual_data": {
+            "title": "LINKEDIN TAB",
+            "blip": "OPENING NOW"
+          },
+          "line": "Nothing updates a resume at lightning speed quite like..."
+        }
+      ]
+    },
+    {
+      "id": "S250",
+      "chapter_id": 28,
+      "day": 84,
+      "slot": "09:00 EST",
+      "title": "Zoom Meetings Where You Spend 92% Of It Staring At Yourself #shorts",
+      "hook_badge": "MIRROR MEETING #7",
+      "palette": "slate_teal",
+      "description": "Imagine dragging a bathroom mirror into an in-person conference room and staring at your own bangs for 45 minutes. #shorts #animation #comedy #zoom",
+      "pinned_comment": "Do you hide Self-View on video calls, or can you physically not stop checking your own lighting?",
+      "tags": ["shorts", "animation", "zoom call", "remote work", "psychology", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "shrug",
+          "expression": "squint",
+          "sfx": "pop",
+          "visual": "pie_chart",
+          "visual_data": {
+            "title": "ZOOM EYE TRACKER",
+            "slices": [
+              ["MY OWN HAIR", 92],
+              ["COWORKERS", 6],
+              ["Q4 SLIDES", 2]
+            ]
+          },
+          "line": "Joining a forty-five-minute camera-on Zoom meeting and spending ninety-two percent of the call staring exclusively at your own tiny rectangle like a hypnotized parakeet."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "buzz",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "NOD CALIBRATION",
+            "value": "96%",
+            "label": "IS LEFT EYEBROW WEIRD?"
+          },
+          "line": "Do Grug always look like Victorian ghost under overhead bulb?! Tilt chin two millimeters! Practice thoughtful nodding face while hearing zero words!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "rimshot",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "REAL OFFICE",
+            "right": "45-MIN MIRROR",
+            "winner": "right"
+          },
+          "line": "Imagine carrying a vanity mirror into a live boardroom and fixing your side-part while the VP announces layoffs."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "scratch",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "ZOOM CALL",
+            "header": "YOUR TURN!",
+            "body": "\"Milo, what do you think of Option B?\""
+          },
+          "line": "Then someone says your name and you panic-unmute like, 'Yeah, totally agree, super impactful!' praying Option B wasn't firing yourself."
+        },
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "exhausted",
+          "sfx": "whoosh",
+          "visual": "radar",
+          "visual_data": {
+            "title": "RETENTION",
+            "blip": "0% ABSORBED"
+          },
+          "line": "Human vanity completely hijacks your prefrontal cortex upon..."
+        }
+      ]
+    },
+    {
+      "id": "S251",
+      "chapter_id": 28,
+      "day": 84,
+      "slot": "14:00 EST",
+      "title": "'Open Brainstorming' Where Everyone Praises The Boss's Bad Idea #shorts",
+      "hook_badge": "YES-MAN THEATER #8",
+      "palette": "amber_gold",
+      "description": "'There are no bad ideas!' says the VP right before pitching an idea that will bankrupt Q2 while nine adults clap like seals. #shorts #animation #comedy #officepolitics",
+      "pinned_comment": "What's the dumbest executive 'brainstorm' idea you had to nod along to with a straight face?",
+      "tags": ["shorts", "animation", "brainstorming", "boss humor", "corporate satire", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "deadpan",
+          "sfx": "pop",
+          "visual": "funnel",
+          "visual_data": {
+            "title": "OPEN BRAINSTORM",
+            "steps": [
+              "\"NO BAD IDEAS!\"",
+              "BOSS SPEAKS FIRST",
+              "EVERYONE CLAPS"
+            ]
+          },
+          "line": "Sitting in an 'open, no-hierarchy brainstorm' where the VP pitches a catastrophic first idea and eight grown professionals immediately pretend he just discovered penicillin."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "manic",
+          "sfx": "ding",
+          "visual": "title_card",
+          "visual_data": {
+            "headline": "AI TOASTER NFT!",
+            "sub": "VP's shower thought at 6:12 AM"
+          },
+          "line": "Hear me out team—no sacred cows—what if our accounting software pivoted into a gamified metaverse chatbot with surge pricing?!"
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "RENT SURVIVAL",
+            "value": "100%",
+            "label": "PRAISE TRIBE LEADER"
+          },
+          "line": "Idea dumbest rock Grug ever hear! Grug lean forward and say, 'Ooh, love the disruptive energy there, Brad!'"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "squint",
+          "sfx": "slap",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "CAREER FATE",
+            "bars": [
+              ["FLATTER BOSS", 95],
+              ["TELL TRUTH", 8]
+            ]
+          },
+          "line": "Because the one intern naive enough to point out it violates federal law gets labeled 'not a collaborative culture fit.'"
+        },
+        {
+          "speaker": "milo",
+          "pose": "shrug",
+          "expression": "exhausted",
+          "sfx": "rimshot",
+          "visual": "radar",
+          "visual_data": {
+            "title": "SPINE SCANNER",
+            "blip": "LEFT IN CAR"
+          },
+          "line": "Oscar-worthy acting happens every Tuesday morning just from..."
+        }
+      ]
+    },
+    {
+      "id": "S252",
+      "chapter_id": 28,
+      "day": 84,
+      "slot": "19:30 EST",
+      "title": "Leaving Work At Exactly 5:00 PM Feeling Like An Escaped Fugitive #shorts",
+      "hook_badge": "5PM PRISON BREAK #9",
+      "palette": "slate_teal",
+      "description": "Your contract literally says 9-to-5, yet standing up at 5:01 PM feels like crawling through a Shawshank tunnel under searchlights. #shorts #animation #comedy #worklife",
+      "pinned_comment": "Why does carrying a backpack past your coworkers at 5:00 PM sharp feel weirdly illegal?",
+      "tags": ["shorts", "animation", "9 to 5", "office life", "work guilt", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "panic",
+          "expression": "wide_shock",
+          "sfx": "scratch",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "EXIT PROTOCOL",
+            "points": [
+              ["4:59", "Zip Bag Slow"],
+              ["5:01", "Fake Bathroom"],
+              ["5:03", "Sprint To Car"]
+            ]
+          },
+          "line": "Packing your laptop bag at five-oh-one P.M.—the exact hour your legal employment contract ends—yet sneaking toward the elevator like you just robbed the Federal Reserve."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "slap",
+          "visual": "red_flag",
+          "visual_data": {
+            "title": "BOOMER JOKE #1",
+            "quote": "\"Whoa, taking a half-day today?!\""
+          },
+          "line": "Whoa, heading out early, Milo? Must be nice working a half-day while the rest of us grind!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "pop",
+          "visual": "pie_chart",
+          "visual_data": {
+            "title": "5:15 PM GRINDERS",
+            "slices": [
+              ["ZILLOW TABS", 55],
+              ["FANTASY SPORTS", 35],
+              ["ACTUAL WORK", 10]
+            ]
+          },
+          "line": "You arrived at ten-thirty and spent two hours shopping for patio grills, Greg—nobody is fooled by your dramatic five-fifteen sighing."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "buzz",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "STEALTH LEVEL",
+            "value": "99%",
+            "label": "SILENT BACKPACK ZIPPER"
+          },
+          "line": "Nobody want to be first mammal standing up! Whole herd sit frozen waiting for brave sacrifice to break seal!"
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "exhausted",
+          "sfx": "whoosh",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "PAID UNTIL 5",
+            "right": "WEIRD GUILT",
+            "winner": "right"
+          },
+          "line": "Corporate peer pressure is so absurd it turns adults into spies for..."
+        }
+      ]
+    }
+  ]
+}

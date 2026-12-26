@@ -1,0 +1,880 @@
+{
+  "chapter_id": 13,
+  "chapter_title": "Health, Fitness & Sleep Delusions",
+  "full_episode": {
+    "ep_id": "EP13",
+    "youtube_title": "9 Health, Fitness & Sleep Lies We Tell Ourselves Daily (Animated)",
+    "thumbnail_headline": "STARTS MONDAY?!",
+    "thumbnail_sub": "9 HEALTH LIES YOU BELIEVE",
+    "thumbnail_pose": "coffee_stare",
+    "intro_beats": [
+      {
+        "speaker": "milo",
+        "pose": "coffee_stare",
+        "expression": "deadpan",
+        "sfx": "pop",
+        "visual": "title_card",
+        "visual_data": {
+          "headline": "WELLNESS DELUSION",
+          "sub": " shrimp posture & hospice spinach"
+        },
+        "line": "Welcome to Ape With WiFi, where today we celebrate human wellness—a magical ritual where you buy hundred-and-eighty-dollar running shoes, swallow melatonin gummies, and still end up hunched like a boiled shrimp at two A.M."
+      },
+      {
+        "speaker": "grug",
+        "pose": "caveman_buttons",
+        "expression": "manic",
+        "sfx": "buzz",
+        "visual": "brain_meter",
+        "visual_data": {
+          "title": "NIGHT MOTIVATION",
+          "value": "100%",
+          "label": "GONE BY 6:00 AM"
+        },
+        "line": "At midnight Grug plan whole new life: wake five A.M., run marathon, eat raw kale! At six A.M. Grug throw phone across cave!"
+      },
+      {
+        "speaker": "chadwick",
+        "pose": "smug_glasses",
+        "expression": "smirk",
+        "sfx": "kaching",
+        "visual": "price_tag",
+        "visual_data": {
+          "old": "ACTUAL CARDIO",
+          "new": "$180 SHOES",
+          "caption": "SAME DOPAMINE, 0 SWEAT"
+        },
+        "line": "Why actually exercise when buying neon fitness gear gives your brain ninety percent of the accomplishment chemical from the comfort of your couch?"
+      },
+      {
+        "speaker": "chloe",
+        "pose": "skeptic_arms",
+        "expression": "deadpan",
+        "sfx": "ding",
+        "visual": "radar",
+        "visual_data": {
+          "title": "POSTURE CHECK",
+          "blip": "SHRIMP DETECTED"
+        },
+        "line": "Sit up straight while watching this. Yeah, you. Roll the tape."
+      }
+    ],
+    "outro_beats": [
+      {
+        "speaker": "milo",
+        "pose": "pointer",
+        "expression": "exhausted",
+        "sfx": "thud",
+        "visual": "receipt",
+        "visual_data": {
+          "title": "WELLNESS BUDGET",
+          "items": [
+            ["Couch Shoes", "$180"],
+            ["Trash Spinach", "$260"],
+            ["9lb Jug", "$64"]
+          ],
+          "total": "$504"
+        },
+        "line": "Nine everyday health delusions proving that Night-You and Morning-You are two completely unrelated people locked in mutual sabotage."
+      },
+      {
+        "speaker": "grug",
+        "pose": "shrug",
+        "expression": "smirk",
+        "sfx": "pop",
+        "visual": "equation",
+        "visual_data": {
+          "left": "FRIDAY PIZZA",
+          "op": "+",
+          "right": "\"MONDAY!\"",
+          "result": "0 CALORIES"
+        },
+        "line": "Grug unclenching jaw, straightening neck for twelve seconds, and starting clean diet next Monday!"
+      },
+      {
+        "speaker": "milo",
+        "pose": "pointer",
+        "expression": "smirk",
+        "sfx": "ding",
+        "visual": "vs_card",
+        "visual_data": {
+          "left": "7AM BURPEES",
+          "right": "SUBSCRIBE FREE",
+          "winner": "right"
+        },
+        "line": "Drink a glass of water, throw out that liquefied spinach tub in your fridge, and hit subscribe—zero cardio required."
+      }
+    ],
+    "description": "Why does swiping your card for $180 marathon shoes feel just as productive as actually running? Why do we pop melatonin at 10:30 PM and then fight it off on TikTok like a tranquilized bear until 2 AM? And why has every human alive run a refrigerator hospice home for dying bagged spinach?\n\nIn Chapter 13 of Ape With WiFi, Milo, Grug, Chadwick, and Chloe expose 9 Health, Fitness & Sleep Delusions—from 7-alarm snooze sabotage, itchy-face pre-workout scoops, and boiled-shrimp desk posture to 9-pound emotional-support water jugs and 'Diet Starts Monday' binge math.\n\nSubscribe to @ApeWithWiFi for new animated episodes & daily Shorts!\nTagline: 300,000-year-old cave brain. 5G problems.\n\n#animation #comedy #fitnesshumor #sleep #procrastination #psychology #apewithwifi",
+    "tags": [
+      "ape with wifi",
+      "fitness comedy animation",
+      "sleep procrastination funny",
+      "buying spinach meme",
+      "shrimp posture check",
+      "gym january crowds",
+      "diet starts monday",
+      "pre workout beta alanine",
+      "behavioral psychology humor",
+      "nutshell style animation"
+    ]
+  },
+  "shorts": [
+    {
+      "id": "S109",
+      "chapter_id": 13,
+      "day": 37,
+      "slot": "09:00 EST",
+      "title": "Buying $180 Running Shoes Just To Sit On The Couch #shorts",
+      "hook_badge": "HEALTH DELUSION #1",
+      "palette": "emerald_money",
+      "description": "Your caveman brain genuinely cannot tell the difference between buying carbon-plated marathon sneakers and running a 5K. #shorts #animation #fitness #comedy",
+      "pinned_comment": "What piece of expensive fitness gear is currently serving as a $200 coat rack in your bedroom?",
+      "tags": ["shorts", "animation", "comedy", "running", "fitness humor", "shopping"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "deadpan",
+          "sfx": "kaching",
+          "visual": "receipt",
+          "visual_data": {
+            "title": "CARDIO COSPLAY",
+            "items": [
+              ["Carbon Shoes", "$180"],
+              ["Miles Ran", "0.0"],
+              ["Couch Nachos", "$14"]
+            ],
+            "total": "$194"
+          },
+          "line": "Spending a hundred and eighty dollars on aerodynamic carbon-plated marathon shoes because your brain genuinely confuses swiping a credit card with doing cardio."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "pop",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "FAKE ATHLETE",
+            "value": "99%",
+            "label": "DOPAMINE UNLOCKED"
+          },
+          "line": "Grug bought neon foam sneakers! Grug practically Olympic Kenyan runner already! Deserve rest day on sofa with nachos!"
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "ding",
+          "visual": "funnel",
+          "visual_data": {
+            "title": "GEAR TRAP",
+            "steps": [
+              "$180 SHOES",
+              "$80 SHORTS",
+              "0 JOGS"
+            ]
+          },
+          "line": "Bro, you need the eighty-dollar moisture-wicking shorts and a GPS triathlon watch too—can't jog half a block looking amateur!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "rimshot",
+          "visual": "pie_chart",
+          "visual_data": {
+            "title": "SHOE MILEAGE",
+            "slices": [
+              ["TAKEOUT TRIPS", 100],
+              ["ACTUAL RUNS", 0]
+            ]
+          },
+          "line": "Those shoes have logged zero miles of pavement and forty-six trips to the mailbox to pick up takeout."
+        },
+        {
+          "speaker": "milo",
+          "pose": "shrug",
+          "expression": "smirk",
+          "sfx": "whoosh",
+          "visual": "equation",
+          "visual_data": {
+            "left": "CHECKOUT",
+            "op": "=",
+            "right": "WORKOUT",
+            "result": "BRAIN TRICKED"
+          },
+          "line": "Because peak adult fitness delusion is chasing free dopamine hits simply by..."
+        }
+      ]
+    },
+    {
+      "id": "S110",
+      "chapter_id": 13,
+      "day": 37,
+      "slot": "14:00 EST",
+      "title": "Taking Melatonin Then Fighting It On TikTok Until 2AM #shorts",
+      "hook_badge": "HEALTH DELUSION #2",
+      "palette": "violet_brain",
+      "description": "Missing the 20-minute melatonin window turns you into a chemically tranquilized bear watching power-washing videos at 2:14 AM. #shorts #animation #sleep #comedy",
+      "pinned_comment": "What weirdly specific 2 AM video rabbit hole always makes you fight through your own sleep gummies?",
+      "tags": ["shorts", "animation", "melatonin", "sleep schedule", "doomscrolling", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "exhausted",
+          "sfx": "pop",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "20MG MELATONIN",
+            "right": "2AM TIKTOK",
+            "winner": "right"
+          },
+          "line": "Popping two ten-milligram melatonin gummies at ten-thirty P.M. and then aggressively fighting them off like a tranquilized bear by scrolling short-form videos until two A.M."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "buzz",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "EYELID WEIGHT",
+            "value": "90 LBS",
+            "label": "MUST WATCH PART 4"
+          },
+          "line": "Eyelids weigh ninety pounds! Brain screaming go sleep! Wait—man power-washing mossy driveway in Thailand! Must watch part four!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "slap",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "GUMMY WINDOW",
+            "points": [
+              ["10:30", "Chew"],
+              ["11:00", "Fight It"],
+              ["2:15", "Zombie"]
+            ]
+          },
+          "line": "You missed the twenty-minute sleep window, so now you're just chemically sedated AND wide awake watching hydraulic press clips."
+        },
+        {
+          "speaker": "milo",
+          "pose": "mind_blown",
+          "expression": "wide_shock",
+          "sfx": "thud",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "CLOCK",
+            "header": "ALARM IN 1H 42M",
+            "body": "Good luck tomorrow, Victorian ghost."
+          },
+          "line": "At sunrise you finally pass out for ninety minutes and wake up hallucinating like a Victorian ghost."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "whoosh",
+          "visual": "radar",
+          "visual_data": {
+            "title": "SLEEP HYGIENE",
+            "blip": "TOTAL FAILURE"
+          },
+          "line": "Only to swear tonight you'll fix your circadian rhythm right before..."
+        }
+      ]
+    },
+    {
+      "id": "S111",
+      "chapter_id": 13,
+      "day": 37,
+      "slot": "19:30 EST",
+      "title": "Setting 7 Alarms 4 Minutes Apart (Sleep Inertia Sabotage) #shorts",
+      "hook_badge": "HEALTH DELUSION #3",
+      "palette": "crimson_alert",
+      "description": "Trading 75 minutes of actual deep REM sleep for nine consecutive marimba micro-concussions. #shorts #animation #morningroutine #comedy",
+      "pinned_comment": "Screenshot test: how many active morning alarms do you have toggled ON right now?",
+      "tags": ["shorts", "animation", "snooze button", "alarms", "sleep comedy", "relatable"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "panic",
+          "expression": "angry",
+          "sfx": "buzz",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "ALARMS (7 ON)",
+            "header": "06:00 / 06:04 / 06:08",
+            "body": "You won't stand up till 07:15."
+          },
+          "line": "Setting seven separate phone alarms spaced four minutes apart starting at six A.M. even though you have zero intention of standing up before seven-fifteen."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "slap",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "NIGHT GRUG",
+            "right": "6AM GOBLIN",
+            "winner": "right"
+          },
+          "line": "Night-Grug ambitious warrior who drinks green juice at dawn! Morning-Grug feral goblin who smash snooze button with forehead!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "scratch",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "SNOOZE QUALITY",
+            "bars": [
+              ["REAL REM", 5],
+              ["BRAIN FOG", 98]
+            ]
+          },
+          "line": "You didn't gain extra rest—you traded seventy-five minutes of deep REM sleep for nine micro-concussions of marimba ringtone."
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "exhausted",
+          "sfx": "thud",
+          "visual": "equation",
+          "visual_data": {
+            "left": "7 SNOOZES",
+            "op": "+",
+            "right": "1 SOCK",
+            "result": "LATE ANYWAY"
+          },
+          "line": "By alarm number seven you're speed-brushing your teeth in one sock while experiencing clinical sleep inertia."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "whoosh",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "11PM DELUSION",
+            "points": [
+              ["11PM", "Set 6AM"],
+              ["6AM", "Snooze x7"],
+              ["7:18", "Sprint"]
+            ]
+          },
+          "line": "Yet every single night at eleven P.M., delusional optimism talks you right back into..."
+        }
+      ]
+    },
+    {
+      "id": "S112",
+      "chapter_id": 13,
+      "day": 38,
+      "slot": "09:00 EST",
+      "title": "Buying Bagged Spinach Just To Escort It To The Trash #shorts",
+      "hook_badge": "HEALTH DELUSION #4",
+      "palette": "slate_teal",
+      "description": "Every adult refrigerator has one crisper drawer that functions strictly as a dimly lit hospice center for $5 baby spinach. #shorts #animation #groceries #comedy",
+      "pinned_comment": "What vegetable is slowly liquefying in the bottom drawer of your fridge at this exact second?",
+      "tags": ["shorts", "animation", "groceries", "spinach", "adulting comedy", "funny"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "deadpan",
+          "sfx": "pop",
+          "visual": "funnel",
+          "visual_data": {
+            "title": "SPINACH LIFE CYCLE",
+            "steps": [
+              "$5 GROCERY TUB",
+              "CRISPER HOSPICE",
+              "TRASH CAN"
+            ]
+          },
+          "line": "Adopting a five-dollar plastic tub of organic baby spinach every Sunday just to let it decompose in your crisper drawer before escorting it to the trash."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "ding",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "SUNDAY SALAD",
+            "right": "TUESDAY CALZONE",
+            "winner": "right"
+          },
+          "line": "Grocery-store Grug buying leafy greens for healthy salads! Tuesday-night Grug ordering pepperoni calzone and pretending spinach invisible!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "rimshot",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "FRIDGE DECAY",
+            "points": [
+              ["Day 1", "Crisp"],
+              ["Day 5", "Ignored"],
+              ["Day 8", "Swamp"]
+            ]
+          },
+          "line": "You don't eat vegetables; you run a dimly lit hospice center where produce slowly turns into dark green swamp water."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "price_tag",
+          "visual_data": {
+            "old": "FOOD WASTE",
+            "new": "$5 GUILT TAX",
+            "caption": "MORAL HEALTH OFFSET"
+          },
+          "line": "Hey, think of it as a five-dollar weekly 'I Tried Being Healthy' moral carbon offset!"
+        },
+        {
+          "speaker": "milo",
+          "pose": "shrug",
+          "expression": "exhausted",
+          "sfx": "whoosh",
+          "visual": "receipt",
+          "visual_data": {
+            "title": "YEARLY PRODUCE",
+            "items": [
+              ["52 Tubs", "$260"],
+              ["Salads Made", "0"]
+            ],
+            "total": "$260"
+          },
+          "line": "And the circle of agricultural guilt restarts every single Sunday afternoon with you..."
+        }
+      ]
+    },
+    {
+      "id": "S113",
+      "chapter_id": 13,
+      "day": 38,
+      "slot": "14:00 EST",
+      "title": "Taking Itchy-Face Pre-Workout Just To Do 3 Bicep Curls #shorts",
+      "hook_badge": "HEALTH DELUSION #5",
+      "palette": "cobalt_tech",
+      "description": "400mg of caffeine and radioactive beta-alanine fire-ants in your earlobes just to sit on a gym bench scrolling memes. #shorts #animation #gymhumor #comedy",
+      "pinned_comment": "The first time beta-alanine tingles hit your scalp and ears, did you think you were having an allergic reaction?",
+      "tags": ["shorts", "animation", "preworkout", "gym comedy", "fitness", "funny"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "mind_blown",
+          "expression": "manic",
+          "sfx": "buzz",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "EARLOBE ITCH",
+            "value": "400%",
+            "label": "FIRE ANTS IN SCALP"
+          },
+          "line": "Dry-scooping radioactive blue-raspberry pre-workout powder at five P.M. until your ears itch like fire ants, just to do three lukewarm bicep curls and check your phone."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "manic",
+          "sfx": "pop",
+          "visual": "title_card",
+          "visual_data": {
+            "headline": "GOBLIN JUICE X",
+            "sub": "400mg caffeine + battery acid"
+          },
+          "line": "That beta-alanine face-tingle plus four hundred milligrams of caffeine means it's working, bro! Feel your scalp vibrating?!"
+        },
+        {
+          "speaker": "grug",
+          "pose": "panic",
+          "expression": "wide_shock",
+          "sfx": "scratch",
+          "visual": "pie_chart",
+          "visual_data": {
+            "title": "GYM SESSION",
+            "slices": [
+              ["SCROLL PHONE", 88],
+              ["ACTUAL LIFT", 12]
+            ]
+          },
+          "line": "HEARTBEAT SOUND LIKE TECHNO DRUM! SKIN CRAWLING WITH ELECTRIC BEES! Grug sit on bench twenty minutes scrolling memes!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "rimshot",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "ENERGY BALANCE",
+            "bars": [
+              ["CAFFEINE MG", 100],
+              ["CALS BURNED", 9]
+            ]
+          },
+          "line": "You consumed enough synthetic stimulants to jump-start a dead forklift and burned approximately forty-two total calories."
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "wide_shock",
+          "sfx": "whoosh",
+          "visual": "radar",
+          "visual_data": {
+            "title": "4:00 AM BED",
+            "blip": "HEART DOING EDM"
+          },
+          "line": "Now your eyeballs won't stop vibrating until four A.M., all thanks to..."
+        }
+      ]
+    },
+    {
+      "id": "S114",
+      "chapter_id": 13,
+      "day": 38,
+      "slot": "19:30 EST",
+      "title": "Shrimp-Posture Check: Straighten Your Spine Right Now #shorts",
+      "hook_badge": "HEALTH DELUSION #6",
+      "palette": "amber_gold",
+      "description": "Be honest: your shoulders just dropped three inches reading this title. Enjoy your 19 seconds of good posture! #shorts #animation #posture #relatable",
+      "pinned_comment": "Caught in 4K: on a scale from 1 to Boiled Cocktail Shrimp, how curved was your spine when this started?",
+      "tags": ["shorts", "animation", "posture check", "desk job", "relatable comedy", "funny"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "squint",
+          "sfx": "scratch",
+          "visual": "radar",
+          "visual_data": {
+            "title": "SPINE SCANNER",
+            "blip": "45° BOILED SHRIMP"
+          },
+          "line": "Sitting at your desk folded at a forty-five-degree angle like a boiled cocktail shrimp until a random video mentions posture and your spine snaps upright."
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "smirk",
+          "sfx": "ding",
+          "visual": "phone_alert",
+          "visual_data": {
+            "app": "BODY OS",
+            "header": "CAUGHT IN 4K",
+            "body": "Unclench your jaw too, gargoyle."
+          },
+          "line": "Yeah, I just saw your shoulders drop three inches right now. Unclench your jaw and drink water too, gargoyle."
+        },
+        {
+          "speaker": "grug",
+          "pose": "panic",
+          "expression": "wide_shock",
+          "sfx": "thud",
+          "visual": "equation",
+          "visual_data": {
+            "left": "9H LAPTOP",
+            "op": "+",
+            "right": "TINY FONT",
+            "result": "CASHEW SPINE"
+          },
+          "line": "Grug neck craned six inches toward glowing monitor for nine hours! Vertebrae shaped like crooked cashew nut!"
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "price_tag",
+          "visual_data": {
+            "old": "SIT STRAIGHT",
+            "new": "$900 CHAIR",
+            "caption": "SLOUCH IN LUXURY"
+          },
+          "line": "Just buy my nine-hundred-dollar ergonomic mesh throne so you can slouch sideways with lumbar support!"
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "exhausted",
+          "sfx": "whoosh",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "POSTURE TIMER",
+            "points": [
+              ["0s", "Sit Tall"],
+              ["19s", "Forget"],
+              ["20s", "Shrimp"]
+            ]
+          },
+          "line": "You hold heroic military posture for nineteen proud seconds before melting right back into..."
+        }
+      ]
+    },
+    {
+      "id": "S115",
+      "chapter_id": 13,
+      "day": 39,
+      "slot": "09:00 EST",
+      "title": "Lugging A 9-Pound Emotional Support Gallon Water Jug #shorts",
+      "hook_badge": "HEALTH DELUSION #7",
+      "palette": "slate_teal",
+      "description": "Nothing clears out a quiet office meeting faster than dropping a 9-pound steel hydration tank on tile flooring. #shorts #animation #hydration #comedy",
+      "pinned_comment": "Have you ever dropped a metal water bottle in a dead-silent room and heard it echo like a cathedral gong?",
+      "tags": ["shorts", "animation", "water bottle", "office humor", "wellness", "comedy"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "shrug",
+          "expression": "deadpan",
+          "sfx": "thud",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "NORMAL CUP",
+            "right": "9LB STEEL TANK",
+            "winner": "right"
+          },
+          "line": "Lugging around a nine-pound stainless-steel gallon water jug covered in motivational time markers like you're crossing the Sahara Desert instead of answering Slack messages."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "ding",
+          "visual": "title_card",
+          "visual_data": {
+            "headline": "11AM: CRUSH IT!",
+            "sub": "Life coaching printed on plastic"
+          },
+          "line": "Look at the side: '9 AM: Keep Crushing!' '11 AM: Hydrate Champion!' It's basically a life coach with a straw."
+        },
+        {
+          "speaker": "grug",
+          "pose": "panic",
+          "expression": "wide_shock",
+          "sfx": "slap",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "LOUDEST SOUNDS",
+            "bars": [
+              ["JET ENGINE", 75],
+              ["DROPPED JUG", 100]
+            ]
+          },
+          "line": "Metal jug clangs like church bell every time Grug drop it in quiet meeting! Grug pee fourteen times before noon!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "rimshot",
+          "visual": "pie_chart",
+          "visual_data": {
+            "title": "DAILY FLUIDS",
+            "slices": [
+              ["ICED COFFEE", 92],
+              ["ACTUAL WATER", 8]
+            ]
+          },
+          "line": "And somehow by four P.M. you've taken two tiny sips and switched entirely to iced coffee."
+        },
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "smirk",
+          "sfx": "whoosh",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "EMOTIONAL BOND",
+            "value": "100%",
+            "label": "CANNOT LEAVE HOME"
+          },
+          "line": "Yet tomorrow morning you still won't leave the house without..."
+        }
+      ]
+    },
+    {
+      "id": "S116",
+      "chapter_id": 13,
+      "day": 39,
+      "slot": "14:00 EST",
+      "title": "January 2nd Gym Crowds vs February 3rd Ghost Town #shorts",
+      "hook_badge": "HEALTH DELUSION #8",
+      "palette": "crimson_alert",
+      "description": "Every gym's entire business model relies on selling 8,000 January memberships for a room that holds 90 humans. #shorts #animation #gym #newyear #comedy",
+      "pinned_comment": "What is the wildest thing you've ever witnessed someone doing with gym equipment during the first week of January?",
+      "tags": ["shorts", "animation", "gym", "new years resolution", "fitness comedy", "funny"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "panic",
+          "expression": "wide_shock",
+          "sfx": "buzz",
+          "visual": "bar_chart",
+          "visual_data": {
+            "title": "GYM OCCUPANCY",
+            "bars": [
+              ["JAN 2ND", 100],
+              ["FEB 3RD", 7]
+            ]
+          },
+          "line": "Walking into the gym on January second to find forty-seven new resolution warriors waiting in line for one cable pulley like Black Friday at Best Buy."
+        },
+        {
+          "speaker": "grug",
+          "pose": "mind_blown",
+          "expression": "angry",
+          "sfx": "scratch",
+          "visual": "radar",
+          "visual_data": {
+            "title": "SQUAT RACK",
+            "blip": "GUY IN JEANS"
+          },
+          "line": "Zero dumbbells left! Guy in jeans curling in squat rack! Three teenagers filming tripod TikTok on bench press!"
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "kaching",
+          "visual": "funnel",
+          "visual_data": {
+            "title": "GYM ECONOMICS",
+            "steps": [
+              "SELL 8,000 PLANS",
+              "FIT 90 PEOPLE",
+              "HIDE CANCEL FORM"
+            ]
+          },
+          "line": "We love January! Sell eight thousand annual contracts for forty-nine bucks a month when our building legally holds ninety people."
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "ding",
+          "visual": "timeline",
+          "visual_data": {
+            "title": "RESOLUTION LIFESPAN",
+            "points": [
+              ["Jan 2", "Packed"],
+              ["Jan 19", "Half Gone"],
+              ["Feb 3", "4 Guys"]
+            ]
+          },
+          "line": "Just survive thirty-one days—by February third it's back to four regulars and a tumbleweed rolling past the treadmills."
+        },
+        {
+          "speaker": "milo",
+          "pose": "coffee_stare",
+          "expression": "exhausted",
+          "sfx": "whoosh",
+          "visual": "vs_card",
+          "visual_data": {
+            "left": "FEB PEACE",
+            "right": "NEXT JAN 2",
+            "winner": "right"
+          },
+          "line": "Until the calendar flips twelve months later and you brace yourself for..."
+        }
+      ]
+    },
+    {
+      "id": "S117",
+      "chapter_id": 13,
+      "day": 39,
+      "slot": "19:30 EST",
+      "title": "The 'Diet Starts Monday' Friday-Night Binge Loophole #shorts",
+      "hook_badge": "HEALTH DELUSION #9",
+      "palette": "amber_gold",
+      "description": "Eating an entire family-size lasagna on Saturday night strictly 'so it doesn't tempt me on Monday' is Nobel-level cave math. #shorts #animation #diet #comedy",
+      "pinned_comment": "How many consecutive Mondays has your current 'strict clean-eating era' been rescheduled?",
+      "tags": ["shorts", "animation", "diet starts monday", "food comedy", "psychology", "relatable"],
+      "beats": [
+        {
+          "speaker": "milo",
+          "pose": "pointer",
+          "expression": "manic",
+          "sfx": "pop",
+          "visual": "title_card",
+          "visual_data": {
+            "headline": "MONDAY LOOPHOLE",
+            "sub": "72 hours of lawless eating"
+          },
+          "line": "Declaring 'My strict clean-eating era officially starts Monday morning!' on a Friday afternoon as a legal loophole to eat like a medieval king for seventy-two hours."
+        },
+        {
+          "speaker": "grug",
+          "pose": "caveman_buttons",
+          "expression": "manic",
+          "sfx": "ding",
+          "visual": "brain_meter",
+          "visual_data": {
+            "title": "CAVE LOGIC",
+            "value": "100%",
+            "label": "DESTROY TEMPTATION"
+          },
+          "line": "Must clear all junk food out of kitchen cabinets so Monday-Grug not tempted! Better eat entire family-size lasagna tonight for safety!"
+        },
+        {
+          "speaker": "chloe",
+          "pose": "skeptic_arms",
+          "expression": "deadpan",
+          "sfx": "slap",
+          "visual": "receipt",
+          "visual_data": {
+            "title": "PRE-DIET CLEANSE",
+            "items": [
+              ["Safety Pizza", "3,200"],
+              ["Rescue Cookies", "2,400"],
+              ["Last Nachos", "3,400"]
+            ],
+            "total": "9,000 CAL"
+          },
+          "line": "That isn't meal prep; you consumed nine thousand preventative calories so cookies wouldn't 'go to waste.'"
+        },
+        {
+          "speaker": "milo",
+          "pose": "facepalm",
+          "expression": "exhausted",
+          "sfx": "rimshot",
+          "visual": "red_flag",
+          "visual_data": {
+            "title": "MONDAY 12:04 PM",
+            "quote": "\"Holiday week doesn't count, NEXT Monday!\""
+          },
+          "line": "Then Monday lunchtime hits, someone brings free glazed donuts to the office, and you announce Monday doesn't count after a holiday weekend."
+        },
+        {
+          "speaker": "chadwick",
+          "pose": "smug_glasses",
+          "expression": "smirk",
+          "sfx": "whoosh",
+          "visual": "equation",
+          "visual_data": {
+            "left": "1 DONUT",
+            "op": "=",
+            "right": "WEEK RUINED",
+            "result": "TRY NEXT MONDAY"
+          },
+          "line": "Which conveniently resets your entire fitness master plan right back to..."
+        }
+      ]
+    }
+  ]
+}

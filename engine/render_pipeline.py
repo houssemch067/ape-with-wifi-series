@@ -94,11 +94,13 @@ def render_beats_to_mp4(
             cur_time = f / float(FPS)
 
             if lw != width or lh != height:
-                # Render scaled from logical coordinate canvas
                 ctx = cairo.Context(surface)
+                pal_key = active_beat.get("palette", palette_name) or "slate_teal"
+                b_badge = active_beat.get("hook_badge", hook_badge)
+                _blit_native_scaled_bg(ctx, width, height, lw, lh, pal_key, b_badge)
                 ctx.save()
                 ctx.scale(width / float(lw), height / float(lh))
-                _render_scaled(ctx, lw, lh, active_beat, f, cur_time, active_beat.get("hook_badge", hook_badge), palette_name)
+                _render_scaled(ctx, lw, lh, active_beat, f, cur_time, b_badge, palette_name, width=width, height=height)
                 ctx.restore()
             else:
                 render_scene_frame(
@@ -134,7 +136,27 @@ def render_beats_to_mp4(
     }
 
 
-def _render_scaled(ctx, lw, lh, active_beat, f, cur_time, hook_badge, palette_name):
+_SCALED_BG_CACHE = {}
+
+
+def _blit_native_scaled_bg(ctx, width, height, lw, lh, pal_key, hook_badge):
+    from engine.character_and_props import draw_background
+    badge_txt = (hook_badge or "APE WITH WIFI").upper()
+    key = (width, height, lw, lh, pal_key, badge_txt)
+    nsurf = _SCALED_BG_CACHE.get(key)
+    if nsurf is None:
+        if len(_SCALED_BG_CACHE) > 20:
+            _SCALED_BG_CACHE.clear()
+        nsurf = cairo.ImageSurface(cairo.FORMAT_ARGB32, width, height)
+        nctx = cairo.Context(nsurf)
+        nctx.scale(width / float(lw), height / float(lh))
+        draw_background(nctx, lw, lh, pal_key, badge_txt, 0)
+        _SCALED_BG_CACHE[key] = nsurf
+    ctx.set_source_surface(nsurf, 0, 0)
+    ctx.paint()
+
+
+def _render_scaled(ctx, lw, lh, active_beat, f, cur_time, hook_badge, palette_name, width=None, height=None):
     from engine.character_and_props import (
         PALETTES,
         draw_background,
@@ -145,7 +167,8 @@ def _render_scaled(ctx, lw, lh, active_beat, f, cur_time, hook_badge, palette_na
 
     pal_key = active_beat.get("palette", palette_name) or "slate_teal"
     pal = PALETTES.get(pal_key, PALETTES["slate_teal"])
-    draw_background(ctx, lw, lh, pal_key, hook_badge, f)
+    if width is None:
+        draw_background(ctx, lw, lh, pal_key, hook_badge, f)
 
     beat_local = max(0, f - active_beat["start_frame"])
     visemes = active_beat["visemes"]
